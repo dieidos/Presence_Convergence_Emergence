@@ -1,0 +1,37 @@
+{
+  "arguments": [
+    "--right171-primes",
+    "check/7_The_E_cycle/72_Alicias_Hand/21_Test_on_the_entire_contour/contour103_second_edges.json"
+  ],
+  "seconds": 0.184,
+  "exit": 0,
+  "output": {
+    "tile": 171,
+    "scale": 1024,
+    "precision_bits": 112,
+    "subdivisions": 16,
+    "real_mass_cutoff": 64,
+    "trials": [
+      {
+        "cutoff": 256,
+        "terms": 70,
+        "right": 393,
+        "left": 329
+      },
+      {
+        "cutoff": 1024,
+        "terms": 198,
+        "right": 528,
+        "left": 464
+      },
+      {
+        "cutoff": 4096,
+        "terms": 604,
+        "right": 590,
+        "left": 526
+      }
+    ],
+    "target": 508,
+    "passed": true
+  }
+}

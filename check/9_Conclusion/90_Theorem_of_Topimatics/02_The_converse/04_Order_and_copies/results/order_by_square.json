@@ -1,0 +1,70 @@
+{
+  "disk": {
+    "sigma": "1/2",
+    "height": "113/8",
+    "radius": "1/8"
+  },
+  "zeta": {
+    "count": 1,
+    "panels_per_arc": 2048
+  },
+  "xi_squared": {
+    "count": 2,
+    "panels_per_arc": 2048
+  },
+  "epsilon": "1/16384",
+  "xi_squared_plus_epsilon_squared": {
+    "count": 2,
+    "panels_per_arc": 2048,
+    "distinct_points": 2,
+    "order_per_point": 1,
+    "mirror_action": "exchange",
+    "proof_on_the_line": "xi(t)^2 + epsilon^2 > 0 (xi real on the critical line)"
+  },
+  "requests": [
+    {
+      "function": "zeta",
+      "disk": {
+        "sigma": "1/2",
+        "height": "113/8",
+        "radius": "1/8"
+      },
+      "copy": 1,
+      "order": 1,
+      "state": "absent"
+    },
+    {
+      "function": "xi^2",
+      "disk": {
+        "sigma": "1/2",
+        "height": "113/8",
+        "radius": "1/8"
+      },
+      "copy": 0,
+      "order": 2,
+      "state": "fixed"
+    },
+    {
+      "function": "xi^2",
+      "disk": {
+        "sigma": "1/2",
+        "height": "113/8",
+        "radius": "1/8"
+      },
+      "copy": 1,
+      "order": 2,
+      "state": "fixed"
+    },
+    {
+      "function": "xi^2",
+      "disk": {
+        "sigma": "1/2",
+        "height": "113/8",
+        "radius": "1/8"
+      },
+      "copy": 2,
+      "order": 2,
+      "state": "absent"
+    }
+  ]
+}

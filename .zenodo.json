@@ -1,0 +1,58 @@
+{
+  "title": "Presence, Convergence, Emergence: the Riemann hypothesis practised by Risen Learning",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "<p>Given a nontrivial zero of the Riemann zeta function specified by its index, what must a computational engine provide for a third party to verify that the zero lies on the critical line? We study a protocol for certifying zeros through receipts and its implementation in Risen Learning. The theory of topimatics relates verification of an individual occurrence to the question of closure over all occurrences. We organise sixteen theorems into three cycles, Presence, Convergence and Emergence. Our results do not rely on the Lean proof of RH developed with Claude and released by L. Alpöge on 20 November 2026 (§ 1.4).</p><p>A verifier recounts the zeros of a rectangle centred on the critical line by the argument principle, from boxes computed from the prime numbers, and concludes by parity. Its soundness is proved for every such rectangle, under the correctness of the boxes; for the binary pieces that its arithmetic test accepts, this correctness is itself proved. An accepted act fixes on the critical line the zero it names: accepted acts fill, zero by zero.</p><p>The Riemann hypothesis (RH) is equivalent to the completeness of the protocol: an accepted act for each zero counted with multiplicity, under the classical premises of acceptance. This equivalence is one of existence, not effective: it amounts to every zero, or its symmetric counterpart 1 − ρ, admitting an isolating rectangle with correct boxes, and the producer is not assumed computable. In this work, this completeness remains open. A second equivalence concerns a public prover, fixed and computable: RH is true if and only if, for each zero counted with multiplicity, there is a finite rank at which this prover gives an accepted act; this rank may depend on the zero (<code>publicProver_kernel_covers_iff_RH</code>) [Proved].</p><p>The symmetry of the zeros covers the critical line without assuming anything: the reflection of a zero is a zero, and their midpoint is on the line. Filling, every zero being this midpoint, is equivalent to RH. No property of the midpoint alone decides whether an arbitrary point of the plane is filled, and, in the abstract framework of topimatics, blessing one block does not in general entail blessing the next (<code>approach_not_closure</code>) [Proved]. As soon as a slice, other than the first, contains two distinct points fixed by the mirror, another mirror, with the same blocks, gives the same readings, in the sense of the restrictions of the mirror, on all the blocks before it and does not bless that slice (<code>education_does_not_reach_next_slice</code>) [Proved]. RH is not provable by filling, in the sense that, by structure alone, no finite number of filled slices closes it [Remark]. The structure of topimatics does not decide the closure, which for ζ is equivalent to RH (§ 8.7) [Proved]. By this structure alone, RH does not follow; through the arithmetic of the prime numbers, it is practised [Remark]. This limitation concerns the axioms of topimatics alone. It is not an unprovability theorem about RH. We thus read RH as an approach (§ 1.1 and § 8.7).</p><p>We also study equivalent forms of RH on Gaussian test functions. For the Weil quadratic form restricted to Gaussian translates of one fixed width, RH is equivalent to its positivity at that single width, its negative index is exactly the number of distinct pairs of zeros off the critical line, and no bound on the sum over primes, uniform in the height, does better than an explicit barrier. A single Gaussian is positive as soon as <i>S</i> ≥ <i>S</i><sub>W</sub> = 0.5384307…, under the published results of Platt–Trudgian and of Trudgian, and certified ball computations.</p><p>Formalised in Lean 4 on Mathlib: the zeros of <code>riemannZeta</code>, with their multiplicity; Mathlib’s statement <code>RiemannHypothesis</code>; the explicit formula for Gaussians, proved.</p><p><strong>This deposit.</strong> The article (in English and in French), its Lean 4 formalisation, and the public computations that can be replayed from this deposit. Contents: <code>paper/</code> (the article, its XeLaTeX sources and its figures), <code>proof/</code> (the Lean proof), <code>check/</code> (the replay of the computations, one folder per statement of the article). The code of the Risen Learning engine is not published: what it does is asked of it through the SDK (Python package <code>risen-learning</code>; TypeScript and Rust in the same repository, <a href=\"https://github.com/dieidos/Risen-Learning\">github.com/dieidos/Risen-Learning</a>); access to the engine is through the Risen Learning library, at <a href=\"https://risen-learning.com/\">risen-learning.com</a>. Source repository: <a href=\"https://github.com/dieidos/Presence_Convergence_Emergence/tree/v1.0.0\">github.com/dieidos/Presence_Convergence_Emergence</a> (tag v1.0.0).</p><p>The article, its sources and figures, and the root files listed in <code>LICENSE</code> are under CC BY 4.0. The Lean proof, scripts, Lean readers and data in <code>proof/</code> and <code>check/</code> are under Apache-2.0.</p><p><em>Designed by a human in France. Assembled with AI.</em></p>",
+  "creators": [
+    {
+      "name": "Jacquemin, Alexis",
+      "affiliation": "Dieidos, Paris, France",
+      "orcid": "0009-0007-6713-5259"
+    }
+  ],
+  "keywords": [
+    "Riemann hypothesis",
+    "Weil explicit formula",
+    "Weil positivity",
+    "Gaussian test functions",
+    "certified computation",
+    "Lean 4",
+    "formalisation",
+    "education of AI",
+    "Risen Learning",
+    "theory of topimatics",
+    "Topimatics",
+    "covering and filling",
+    "reversibility"
+  ],
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/dieidos/Presence_Convergence_Emergence",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://medium.com/@alexjacquemin/what-is-risen-learning-b8634231469e",
+      "relation": "references",
+      "scheme": "url",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "https://github.com/dieidos/Risen-Learning",
+      "relation": "requires",
+      "scheme": "url",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://risen-learning.com/",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ],
+  "access_right": "open",
+  "notes": "The DOI identifies the preprint and its accompanying software. CC BY 4.0 applies to paper/ and the other root files listed in LICENSE. Apache-2.0 applies to proof/ and check/, including scripts, Lean readers and data.",
+  "publication_date": "2026-12-18"
+}

@@ -1,0 +1,61 @@
+cff-version: 1.2.0
+message: "Cite the article below for the combined deposit. CC BY 4.0 covers paper/ and the root files listed in LICENSE. Apache-2.0 covers proof/ and check/, including readers and data."
+title: "Presence, Convergence, Emergence: the Riemann hypothesis practised by Risen Learning"
+type: software
+authors:
+  - family-names: Jacquemin
+    given-names: Alexis
+    affiliation: "Dieidos, Paris, France"
+    orcid: "https://orcid.org/0009-0007-6713-5259"
+    email: contact@dieidos.io
+version: "1.0.0"
+date-released: "2026-12-18"
+doi: "10.5281/zenodo.24686158"
+license:
+  - CC-BY-4.0
+  - Apache-2.0
+repository-code: "https://github.com/dieidos/Presence_Convergence_Emergence"
+keywords:
+  - Riemann hypothesis
+  - Weil explicit formula
+  - Weil positivity
+  - Gaussian test functions
+  - certified computation
+  - Lean 4
+  - formalisation
+  - education of AI
+  - Risen Learning
+  - theory of topimatics
+  - Topimatics
+  - covering and filling
+  - reversibility
+abstract: >-
+  An article, its Lean 4 formalisation, and the public computations that can be replayed from this deposit.
+
+  Given a nontrivial zero of the Riemann zeta function specified by its index, what must a computational engine provide for a third party to verify that the zero lies on the critical line? We study a protocol for certifying zeros through receipts and its implementation in Risen Learning. The theory of topimatics relates verification of an individual occurrence to the question of closure over all occurrences. We organise sixteen theorems into three cycles, Presence, Convergence and Emergence. Our results do not rely on the Lean proof of RH developed with Claude and released by L. Alpöge on 20 November 2026 (§ 1.4).
+
+  A verifier recounts the zeros of a rectangle centred on the critical line by the argument principle, from boxes computed from the prime numbers, and concludes by parity. Its soundness is proved for every such rectangle, under the correctness of the boxes; for the binary pieces that its arithmetic test accepts, this correctness is itself proved. An accepted act fixes on the critical line the zero it names: accepted acts fill, zero by zero.
+
+  The Riemann hypothesis (RH) is equivalent to the completeness of the protocol: an accepted act for each zero counted with multiplicity, under the classical premises of acceptance. This equivalence is one of existence, not effective: it amounts to every zero, or its symmetric counterpart 1 − ρ, admitting an isolating rectangle with correct boxes, and the producer is not assumed computable. In this work, this completeness remains open. A second equivalence concerns a public prover, fixed and computable: RH is true if and only if, for each zero counted with multiplicity, there is a finite rank at which this prover gives an accepted act; this rank may depend on the zero (`publicProver_kernel_covers_iff_RH`) [Proved].
+
+  The symmetry of the zeros covers the critical line without assuming anything: the reflection of a zero is a zero, and their midpoint is on the line. Filling, every zero being this midpoint, is equivalent to RH. No property of the midpoint alone decides whether an arbitrary point of the plane is filled, and, in the abstract framework of topimatics, blessing one block does not in general entail blessing the next (`approach_not_closure`) [Proved]. As soon as a slice, other than the first, contains two distinct points fixed by the mirror, another mirror, with the same blocks, gives the same readings, in the sense of the restrictions of the mirror, on all the blocks before it and does not bless that slice (`education_does_not_reach_next_slice`) [Proved]. RH is not provable by filling, in the sense that, by structure alone, no finite number of filled slices closes it [Remark]. The structure of topimatics does not decide the closure, which for ζ is equivalent to RH (§ 8.7) [Proved]. By this structure alone, RH does not follow; through the arithmetic of the prime numbers, it is practised [Remark]. This limitation concerns the axioms of topimatics alone. It is not an unprovability theorem about RH. We thus read RH as an approach (§ 1.1 and § 8.7).
+
+  We also study equivalent forms of RH on Gaussian test functions. For the Weil quadratic form restricted to Gaussian translates of one fixed width, RH is equivalent to its positivity at that single width, its negative index is exactly the number of distinct pairs of zeros off the critical line, and no bound on the sum over primes, uniform in the height, does better than an explicit barrier. A single Gaussian is positive as soon as S ≥ S_W = 0.5384307…, under the published results of Platt–Trudgian and of Trudgian, and certified ball computations.
+
+  Formalised in Lean 4 on Mathlib: the zeros of `riemannZeta`, with their multiplicity; Mathlib’s statement `RiemannHypothesis`; the explicit formula for Gaussians, proved.
+
+  Designed by a human in France. Assembled with AI.
+preferred-citation:
+  type: article
+  title: "Presence, Convergence, Emergence: the Riemann hypothesis practised by Risen Learning"
+  authors:
+    - family-names: Jacquemin
+      given-names: Alexis
+      affiliation: "Dieidos, Paris, France"
+      orcid: "https://orcid.org/0009-0007-6713-5259"
+      email: contact@dieidos.io
+  publisher:
+    name: Zenodo
+  version: "1.0.0"
+  year: 2026
+  doi: "10.5281/zenodo.24686158"

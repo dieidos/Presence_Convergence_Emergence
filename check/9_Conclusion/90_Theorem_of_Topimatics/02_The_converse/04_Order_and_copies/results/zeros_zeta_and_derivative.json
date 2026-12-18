@@ -1,0 +1,58 @@
+{
+  "anchor": [
+    20,
+    22
+  ],
+  "degree": 120,
+  "prime_cutoff": 200000,
+  "prime_powers": 18120,
+  "precision_bits": 384,
+  "disks": [
+    {
+      "centre": [
+        "3/2",
+        "22"
+      ],
+      "radius": "2",
+      "zeta": {
+        "count": 1,
+        "panels_per_arc": 64
+      },
+      "derivative": {
+        "count": 1,
+        "panels_per_arc": 1024
+      }
+    },
+    {
+      "centre": [
+        "1/2",
+        "21"
+      ],
+      "radius": "1/8",
+      "zeta": {
+        "count": 1,
+        "panels_per_arc": 64
+      },
+      "derivative": {
+        "count": 0,
+        "panels_per_arc": 64
+      }
+    },
+    {
+      "centre": [
+        "5/2",
+        "93/4"
+      ],
+      "radius": "1/8",
+      "zeta": {
+        "count": 0,
+        "panels_per_arc": 64
+      },
+      "derivative": {
+        "count": 1,
+        "panels_per_arc": 64
+      }
+    }
+  ],
+  "number_of_common_points_in_parent_disk": 0
+}

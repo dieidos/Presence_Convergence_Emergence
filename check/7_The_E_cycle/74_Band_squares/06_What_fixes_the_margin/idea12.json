@@ -1,0 +1,2234 @@
+[
+ {
+  "T": 1000.0,
+  "S": 0.6816242469846422,
+  "N": 60,
+  "L": 4,
+  "lam_band": 0.0471284748849496,
+  "lam_W": 0.04657757331048064,
+  "riccati_min_pivot": 0.1528481115933515,
+  "riccati_min_state": 0.07088862133509277,
+  "seq_min_pivot": 0.1528481115933516,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 10,
+    "piv_min": 0.05824362877608604,
+    "sep_diag_min": 0.15562393681231945,
+    "coupling_max": 0.022125618535147388,
+    "lam_complement": 0.15562099029612125
+   },
+   {
+    "level": 1,
+    "eliminated": 4,
+    "piv_min": 0.15562393681231945,
+    "sep_diag_min": 0.5091008588781326,
+    "coupling_max": 3.437969093884863e-06,
+    "lam_complement": 0.5091008588515944
+   },
+   {
+    "level": 2,
+    "eliminated": 2,
+    "piv_min": 0.5795051357560823,
+    "sep_diag_min": 0.5091008588732171,
+    "coupling_max": 1.3169750413940804e-12,
+    "lam_complement": 0.5091008588732172
+   },
+   {
+    "level": 3,
+    "eliminated": 1,
+    "piv_min": 0.5091008588732171,
+    "sep_diag_min": 0.5173170919922503,
+    "coupling_max": 7.043013639347841e-26,
+    "lam_complement": 0.5173170919922503
+   },
+   {
+    "level": 4,
+    "eliminated": 1,
+    "piv_min": 0.936767066633325,
+    "sep_diag_min": 0.5173170919922503,
+    "coupling_max": 0.0,
+    "lam_complement": 0.5173170919922503
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 2.015852356919532e-16,
+  "rel_hier_vs_direct": 0.0
+ },
+ {
+  "T": 1000.0,
+  "S": 0.6816242469846422,
+  "N": 60,
+  "L": 8,
+  "lam_band": 0.0471284748849496,
+  "lam_W": 0.04657757331048064,
+  "riccati_min_pivot": 0.1528481115933515,
+  "riccati_min_state": 0.07088862133509277,
+  "seq_min_pivot": 0.1528481115933516,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 6,
+    "piv_min": 0.047679348693629456,
+    "sep_diag_min": 0.2583878143654201,
+    "coupling_max": 0.00019290117915421142,
+    "lam_complement": 0.2583878143109533
+   },
+   {
+    "level": 1,
+    "eliminated": 2,
+    "piv_min": 0.2583878143654201,
+    "sep_diag_min": 0.5091008588732171,
+    "coupling_max": 9.636588751135492e-10,
+    "lam_complement": 0.5091008588732171
+   },
+   {
+    "level": 2,
+    "eliminated": 1,
+    "piv_min": 0.5091008588732171,
+    "sep_diag_min": 0.5345582505354115,
+    "coupling_max": 2.387635120863569e-21,
+    "lam_complement": 0.5345582505354115
+   },
+   {
+    "level": 3,
+    "eliminated": 1,
+    "piv_min": 0.9071548659552621,
+    "sep_diag_min": 0.5345582505354115,
+    "coupling_max": 0.0,
+    "lam_complement": 0.5345582505354115
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 2.325359190397667e-16,
+  "rel_hier_vs_direct": 1.64427725222465e-16
+ },
+ {
+  "T": 1000.0,
+  "S": 0.6816242469846422,
+  "N": 120,
+  "L": 4,
+  "lam_band": 0.047128474884949936,
+  "lam_W": 0.046577573310480666,
+  "riccati_min_pivot": 0.1528481115933515,
+  "riccati_min_state": 0.07088862133509277,
+  "seq_min_pivot": 0.1528481115933516,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 20,
+    "piv_min": 0.05824362877608604,
+    "sep_diag_min": 0.15562393681231945,
+    "coupling_max": 0.1356155929765731,
+    "lam_complement": 0.15562099029612148
+   },
+   {
+    "level": 1,
+    "eliminated": 9,
+    "piv_min": 0.15562393681231945,
+    "sep_diag_min": 0.42290911717823165,
+    "coupling_max": 2.9739915745869885e-05,
+    "lam_complement": 0.42290911717211366
+   },
+   {
+    "level": 2,
+    "eliminated": 5,
+    "piv_min": 0.5795051357560823,
+    "sep_diag_min": 0.42290911717399593,
+    "coupling_max": 3.3419938500753007e-12,
+    "lam_complement": 0.422909117173996
+   },
+   {
+    "level": 3,
+    "eliminated": 2,
+    "piv_min": 0.5091008588732171,
+    "sep_diag_min": 0.42290911717399593,
+    "coupling_max": 6.97910382531192e-25,
+    "lam_complement": 0.422909117173996
+   },
+   {
+    "level": 4,
+    "eliminated": 1,
+    "piv_min": 0.9367670323706119,
+    "sep_diag_min": 0.42290911717399593,
+    "coupling_max": 1.1908048185778292e-50,
+    "lam_complement": 0.42290911717399593
+   },
+   {
+    "level": 5,
+    "eliminated": 1,
+    "piv_min": 0.42290911717399593,
+    "sep_diag_min": 0.5173170919922503,
+    "coupling_max": 0.0,
+    "lam_complement": 0.5173170919922503
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 2.015852356919532e-16,
+  "rel_hier_vs_direct": 0.0
+ },
+ {
+  "T": 1000.0,
+  "S": 0.6816242469846422,
+  "N": 120,
+  "L": 8,
+  "lam_band": 0.047128474884949936,
+  "lam_W": 0.046577573310480666,
+  "riccati_min_pivot": 0.1528481115933515,
+  "riccati_min_state": 0.07088862133509277,
+  "seq_min_pivot": 0.1528481115933516,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 12,
+    "piv_min": 0.047679348693629456,
+    "sep_diag_min": 0.21737724713054302,
+    "coupling_max": 0.00019290117915421142,
+    "lam_complement": 0.2173772466145702
+   },
+   {
+    "level": 1,
+    "eliminated": 5,
+    "piv_min": 0.2583878143654201,
+    "sep_diag_min": 0.2173772467452797,
+    "coupling_max": 1.2616204533488266e-09,
+    "lam_complement": 0.21737724674528017
+   },
+   {
+    "level": 2,
+    "eliminated": 3,
+    "piv_min": 0.2173772467452797,
+    "sep_diag_min": 0.5345582505354115,
+    "coupling_max": 2.387635120863569e-21,
+    "lam_complement": 0.5345582505354115
+   },
+   {
+    "level": 3,
+    "eliminated": 1,
+    "piv_min": 0.9071548659547237,
+    "sep_diag_min": 0.5345582505354115,
+    "coupling_max": 2.4813522094821753e-43,
+    "lam_complement": 0.5345582505354115
+   },
+   {
+    "level": 4,
+    "eliminated": 1,
+    "piv_min": 1.0918882886266628,
+    "sep_diag_min": 0.5345582505354115,
+    "coupling_max": 0.0,
+    "lam_complement": 0.5345582505354115
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 2.325359190397667e-16,
+  "rel_hier_vs_direct": 1.64427725222465e-16
+ },
+ {
+  "T": 1000.0,
+  "S": 0.6816242469846422,
+  "N": 240,
+  "L": 4,
+  "lam_band": 0.04712847488494989,
+  "lam_W": 0.04657757331048161,
+  "riccati_min_pivot": 0.0765318119789542,
+  "riccati_min_state": 0.06783925933321899,
+  "seq_min_pivot": 0.07653181197895415,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 40,
+    "piv_min": 0.05824362877608604,
+    "sep_diag_min": 0.15562393681231945,
+    "coupling_max": 0.1356155929765731,
+    "lam_complement": 0.15562099029612259
+   },
+   {
+    "level": 1,
+    "eliminated": 19,
+    "piv_min": 0.15562393681231945,
+    "sep_diag_min": 0.15816856991163303,
+    "coupling_max": 2.9739915745869885e-05,
+    "lam_complement": 0.15816856990504483
+   },
+   {
+    "level": 2,
+    "eliminated": 10,
+    "piv_min": 0.15816856991163303,
+    "sep_diag_min": 0.26943640841314653,
+    "coupling_max": 3.389223128440253e-12,
+    "lam_complement": 0.26943640841314676
+   },
+   {
+    "level": 3,
+    "eliminated": 5,
+    "piv_min": 0.399040720598439,
+    "sep_diag_min": 0.26943640841314653,
+    "coupling_max": 2.887361022660848e-24,
+    "lam_complement": 0.2694364084131467
+   },
+   {
+    "level": 4,
+    "eliminated": 2,
+    "piv_min": 0.3751298570805197,
+    "sep_diag_min": 0.26943640841314653,
+    "coupling_max": 4.0822780713770184e-49,
+    "lam_complement": 0.2694364084131462
+   },
+   {
+    "level": 5,
+    "eliminated": 1,
+    "piv_min": 0.42290911717399593,
+    "sep_diag_min": 0.26943640841314653,
+    "coupling_max": 1.4396335897912927e-99,
+    "lam_complement": 0.2694364084131463
+   },
+   {
+    "level": 6,
+    "eliminated": 1,
+    "piv_min": 0.26943640841314653,
+    "sep_diag_min": 0.5173170919922503,
+    "coupling_max": 0.0,
+    "lam_complement": 0.5173170919922503
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 2.015852356919532e-16,
+  "rel_hier_vs_direct": 0.0
+ },
+ {
+  "T": 1000.0,
+  "S": 0.6816242469846422,
+  "N": 240,
+  "L": 8,
+  "lam_band": 0.04712847488494989,
+  "lam_W": 0.04657757331048161,
+  "riccati_min_pivot": 0.0765318119789542,
+  "riccati_min_state": 0.06783925933321899,
+  "seq_min_pivot": 0.07653181197895415,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 24,
+    "piv_min": 0.047679348693629456,
+    "sep_diag_min": 0.21737724713054302,
+    "coupling_max": 0.00026005412471935156,
+    "lam_complement": 0.21737724661457072
+   },
+   {
+    "level": 1,
+    "eliminated": 11,
+    "piv_min": 0.2583878143654201,
+    "sep_diag_min": 0.2173772467452797,
+    "coupling_max": 1.8021829584188677e-09,
+    "lam_complement": 0.21737724674527936
+   },
+   {
+    "level": 2,
+    "eliminated": 6,
+    "piv_min": 0.2173772467452797,
+    "sep_diag_min": 0.31648766843389237,
+    "coupling_max": 5.04988499780954e-19,
+    "lam_complement": 0.31648766843389237
+   },
+   {
+    "level": 3,
+    "eliminated": 3,
+    "piv_min": 0.31648766843389237,
+    "sep_diag_min": 0.4521664489076425,
+    "coupling_max": 1.5219324562839378e-40,
+    "lam_complement": 0.45216644890764246
+   },
+   {
+    "level": 4,
+    "eliminated": 1,
+    "piv_min": 1.0918882886266628,
+    "sep_diag_min": 0.4521664489076425,
+    "coupling_max": 6.5456809127703e-84,
+    "lam_complement": 0.4521664489076423
+   },
+   {
+    "level": 5,
+    "eliminated": 1,
+    "piv_min": 0.4521664489076425,
+    "sep_diag_min": 0.5345582505354115,
+    "coupling_max": 0.0,
+    "lam_complement": 0.5345582505354115
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 2.325359190397667e-16,
+  "rel_hier_vs_direct": 1.64427725222465e-16
+ },
+ {
+  "T": 1000.0,
+  "S": 0.6816242469846422,
+  "N": 360,
+  "L": 4,
+  "lam_band": 0.024491061583171537,
+  "lam_W": 0.022536344252353888,
+  "riccati_min_pivot": 0.0765318119789542,
+  "riccati_min_state": 0.06783925933321899,
+  "seq_min_pivot": 0.07653181197895415,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 60,
+    "piv_min": 0.05824362877608604,
+    "sep_diag_min": 0.0426688929887053,
+    "coupling_max": 0.1356155929765731,
+    "lam_complement": 0.042630920142793884
+   },
+   {
+    "level": 1,
+    "eliminated": 29,
+    "piv_min": 0.0426688929887053,
+    "sep_diag_min": 0.08205846140579853,
+    "coupling_max": 0.00014242411812047926,
+    "lam_complement": 0.08205846140075432
+   },
+   {
+    "level": 2,
+    "eliminated": 15,
+    "piv_min": 0.15816856991163303,
+    "sep_diag_min": 0.08205846140171041,
+    "coupling_max": 8.085067279159779e-10,
+    "lam_complement": 0.08205846140171058
+   },
+   {
+    "level": 3,
+    "eliminated": 7,
+    "piv_min": 0.08205846140171041,
+    "sep_diag_min": 0.26943640841314653,
+    "coupling_max": 3.428653570409384e-21,
+    "lam_complement": 0.2694364084131465
+   },
+   {
+    "level": 4,
+    "eliminated": 4,
+    "piv_min": 0.3751298570805197,
+    "sep_diag_min": 0.26943640841314653,
+    "coupling_max": 7.036422391455653e-44,
+    "lam_complement": 0.2694364084131462
+   },
+   {
+    "level": 5,
+    "eliminated": 2,
+    "piv_min": 0.38553993900753425,
+    "sep_diag_min": 0.26943640841314653,
+    "coupling_max": 1.4396335897912935e-99,
+    "lam_complement": 0.2694364084131463
+   },
+   {
+    "level": 6,
+    "eliminated": 1,
+    "piv_min": 0.26943640841314653,
+    "sep_diag_min": 0.5173170919922503,
+    "coupling_max": 0.0,
+    "lam_complement": 0.5173170919922503
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 2.015852356919532e-16,
+  "rel_hier_vs_direct": 0.0
+ },
+ {
+  "T": 1000.0,
+  "S": 0.6816242469846422,
+  "N": 360,
+  "L": 8,
+  "lam_band": 0.024491061583171537,
+  "lam_W": 0.022536344252353888,
+  "riccati_min_pivot": 0.0765318119789542,
+  "riccati_min_state": 0.06783925933321899,
+  "seq_min_pivot": 0.07653181197895415,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 36,
+    "piv_min": 0.02452461915098439,
+    "sep_diag_min": 0.13631475315605165,
+    "coupling_max": 0.0003501272382544501,
+    "lam_complement": 0.1363147009487162
+   },
+   {
+    "level": 1,
+    "eliminated": 17,
+    "piv_min": 0.14364568287276847,
+    "sep_diag_min": 0.1363147055109019,
+    "coupling_max": 2.023289803496845e-08,
+    "lam_complement": 0.13631470551090194
+   },
+   {
+    "level": 2,
+    "eliminated": 9,
+    "piv_min": 0.1363147055109019,
+    "sep_diag_min": 0.18636759244687065,
+    "coupling_max": 1.2402128795470022e-17,
+    "lam_complement": 0.18636759244687093
+   },
+   {
+    "level": 3,
+    "eliminated": 4,
+    "piv_min": 0.18636759244687065,
+    "sep_diag_min": 0.3167852876248325,
+    "coupling_max": 1.4115655155843903e-35,
+    "lam_complement": 0.31678528762483243
+   },
+   {
+    "level": 4,
+    "eliminated": 2,
+    "piv_min": 0.7162206783166338,
+    "sep_diag_min": 0.3167852876248325,
+    "coupling_max": 2.404527041516847e-73,
+    "lam_complement": 0.3167852876248327
+   },
+   {
+    "level": 5,
+    "eliminated": 1,
+    "piv_min": 0.4521664489076425,
+    "sep_diag_min": 0.3167852876248325,
+    "coupling_max": 1.3778023861522685e-157,
+    "lam_complement": 0.3167852876248325
+   },
+   {
+    "level": 6,
+    "eliminated": 1,
+    "piv_min": 0.3167852876248325,
+    "sep_diag_min": 0.5345582505354115,
+    "coupling_max": 0.0,
+    "lam_complement": 0.5345582505354115
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 2.325359190397667e-16,
+  "rel_hier_vs_direct": 1.64427725222465e-16
+ },
+ {
+  "T": 10000.0,
+  "S": 0.4687377577504368,
+  "N": 60,
+  "L": 4,
+  "lam_band": 0.07054321654121444,
+  "lam_W": 0.07023275039944273,
+  "riccati_min_pivot": 0.09646399999569197,
+  "riccati_min_state": 0.08793046379124567,
+  "seq_min_pivot": 0.09646399999569194,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 10,
+    "piv_min": 0.0760591484464383,
+    "sep_diag_min": 0.4972252263944223,
+    "coupling_max": 0.0838038304064317,
+    "lam_complement": 0.49719043944344193
+   },
+   {
+    "level": 1,
+    "eliminated": 4,
+    "piv_min": 0.4972252263944223,
+    "sep_diag_min": 0.5595653273296094,
+    "coupling_max": 5.345307693443625e-05,
+    "lam_complement": 0.5595653273246055
+   },
+   {
+    "level": 2,
+    "eliminated": 2,
+    "piv_min": 0.5595653273296094,
+    "sep_diag_min": 0.5744722318520042,
+    "coupling_max": 5.610618135022422e-12,
+    "lam_complement": 0.5744722318520041
+   },
+   {
+    "level": 3,
+    "eliminated": 1,
+    "piv_min": 0.5744722318520042,
+    "sep_diag_min": 0.6506403970378045,
+    "coupling_max": 4.085684029026332e-24,
+    "lam_complement": 0.6506403970378045
+   },
+   {
+    "level": 4,
+    "eliminated": 1,
+    "piv_min": 0.6506403970378045,
+    "sep_diag_min": 1.0020455199583422,
+    "coupling_max": 0.0,
+    "lam_complement": 1.0020455199583422
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 3.2515275336938345e-16,
+  "rel_hier_vs_direct": 2.075400401583058e-16
+ },
+ {
+  "T": 10000.0,
+  "S": 0.4687377577504368,
+  "N": 60,
+  "L": 8,
+  "lam_band": 0.07054321654121444,
+  "lam_W": 0.07023275039944273,
+  "riccati_min_pivot": 0.09646399999569197,
+  "riccati_min_state": 0.08793046379124567,
+  "seq_min_pivot": 0.09646399999569194,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 6,
+    "piv_min": 0.07087100934988978,
+    "sep_diag_min": 0.3249716132126441,
+    "coupling_max": 0.0005285640524700635,
+    "lam_complement": 0.3249716131777351
+   },
+   {
+    "level": 1,
+    "eliminated": 2,
+    "piv_min": 0.5776886690462848,
+    "sep_diag_min": 0.3249716131970088,
+    "coupling_max": 5.421270970454177e-10,
+    "lam_complement": 0.3249716131970088
+   },
+   {
+    "level": 2,
+    "eliminated": 1,
+    "piv_min": 0.574472231852004,
+    "sep_diag_min": 0.3249716131970088,
+    "coupling_max": 2.3606550289666564e-20,
+    "lam_complement": 0.3249716131970089
+   },
+   {
+    "level": 3,
+    "eliminated": 1,
+    "piv_min": 0.3249716131970088,
+    "sep_diag_min": 0.5344120471811941,
+    "coupling_max": 0.0,
+    "lam_complement": 0.5344120471811941
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 0.0,
+  "rel_hier_vs_direct": 1.3478089005150703e-16
+ },
+ {
+  "T": 10000.0,
+  "S": 0.4687377577504368,
+  "N": 120,
+  "L": 4,
+  "lam_band": 0.024783693175824618,
+  "lam_W": 0.024574997198348117,
+  "riccati_min_pivot": 0.09646399999569197,
+  "riccati_min_state": 0.0451886578834072,
+  "seq_min_pivot": 0.09646399999569194,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 20,
+    "piv_min": 0.029965584074863175,
+    "sep_diag_min": 0.23745286726822262,
+    "coupling_max": 0.0838038304064317,
+    "lam_complement": 0.23744110282538392
+   },
+   {
+    "level": 1,
+    "eliminated": 9,
+    "piv_min": 0.23745286726822262,
+    "sep_diag_min": 0.5595653273296094,
+    "coupling_max": 5.345307693443625e-05,
+    "lam_complement": 0.5595653273246065
+   },
+   {
+    "level": 2,
+    "eliminated": 5,
+    "piv_min": 0.5595653273296094,
+    "sep_diag_min": 0.5744722318520042,
+    "coupling_max": 5.994553268600244e-12,
+    "lam_complement": 0.574472231852004
+   },
+   {
+    "level": 3,
+    "eliminated": 2,
+    "piv_min": 0.5744722318520042,
+    "sep_diag_min": 0.5848788745341033,
+    "coupling_max": 4.085684029026333e-24,
+    "lam_complement": 0.5848788745341033
+   },
+   {
+    "level": 4,
+    "eliminated": 1,
+    "piv_min": 0.6506401396423251,
+    "sep_diag_min": 0.5848788745341033,
+    "coupling_max": 1.8057999735559365e-49,
+    "lam_complement": 0.5848788745341035
+   },
+   {
+    "level": 5,
+    "eliminated": 1,
+    "piv_min": 0.5848788745341033,
+    "sep_diag_min": 1.0020455199583422,
+    "coupling_max": 0.0,
+    "lam_complement": 1.0020455199583422
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 3.2515275336938345e-16,
+  "rel_hier_vs_direct": 2.075400401583058e-16
+ },
+ {
+  "T": 10000.0,
+  "S": 0.4687377577504368,
+  "N": 120,
+  "L": 8,
+  "lam_band": 0.024783693175824618,
+  "lam_W": 0.024574997198348117,
+  "riccati_min_pivot": 0.09646399999569197,
+  "riccati_min_state": 0.0451886578834072,
+  "seq_min_pivot": 0.09646399999569194,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 12,
+    "piv_min": 0.02995706306898936,
+    "sep_diag_min": 0.17824706293979606,
+    "coupling_max": 0.0005285640524700635,
+    "lam_complement": 0.17824705965913035
+   },
+   {
+    "level": 1,
+    "eliminated": 5,
+    "piv_min": 0.17824706293979606,
+    "sep_diag_min": 0.32497161319652795,
+    "coupling_max": 6.786019099239626e-10,
+    "lam_complement": 0.3249716131965281
+   },
+   {
+    "level": 2,
+    "eliminated": 3,
+    "piv_min": 0.574472231852004,
+    "sep_diag_min": 0.32497161319652795,
+    "coupling_max": 2.3606550289666564e-20,
+    "lam_complement": 0.324971613196528
+   },
+   {
+    "level": 3,
+    "eliminated": 1,
+    "piv_min": 0.32497161319652795,
+    "sep_diag_min": 0.5344120471811941,
+    "coupling_max": 1.3125891237968048e-40,
+    "lam_complement": 0.5344120471811941
+   },
+   {
+    "level": 4,
+    "eliminated": 1,
+    "piv_min": 0.8696784913119164,
+    "sep_diag_min": 0.5344120471811941,
+    "coupling_max": 0.0,
+    "lam_complement": 0.5344120471811941
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 0.0,
+  "rel_hier_vs_direct": 1.3478089005150703e-16
+ },
+ {
+  "T": 10000.0,
+  "S": 0.4687377577504368,
+  "N": 240,
+  "L": 4,
+  "lam_band": 0.0247836931758254,
+  "lam_W": 0.024574997198346032,
+  "riccati_min_pivot": 0.09646399999569197,
+  "riccati_min_state": 0.0451886578834072,
+  "seq_min_pivot": 0.09646399999569194,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 40,
+    "piv_min": 0.029965584074863175,
+    "sep_diag_min": 0.10299124267075839,
+    "coupling_max": 0.0838038304064317,
+    "lam_complement": 0.10298264292900496
+   },
+   {
+    "level": 1,
+    "eliminated": 19,
+    "piv_min": 0.10299124267075839,
+    "sep_diag_min": 0.10932096945251751,
+    "coupling_max": 6.314893036897023e-05,
+    "lam_complement": 0.10932096941201298
+   },
+   {
+    "level": 2,
+    "eliminated": 10,
+    "piv_min": 0.17939030456428368,
+    "sep_diag_min": 0.10932096941788222,
+    "coupling_max": 1.0873301777205888e-11,
+    "lam_complement": 0.10932096941788214
+   },
+   {
+    "level": 3,
+    "eliminated": 5,
+    "piv_min": 0.10932096941788222,
+    "sep_diag_min": 0.38860513736519564,
+    "coupling_max": 4.085684029026333e-24,
+    "lam_complement": 0.38860513736519575
+   },
+   {
+    "level": 4,
+    "eliminated": 2,
+    "piv_min": 0.6506401396423251,
+    "sep_diag_min": 0.38860513736519564,
+    "coupling_max": 1.9869763729021228e-49,
+    "lam_complement": 0.3886051373651954
+   },
+   {
+    "level": 5,
+    "eliminated": 1,
+    "piv_min": 0.5848788745341033,
+    "sep_diag_min": 0.38860513736519564,
+    "coupling_max": 4.459345882153201e-99,
+    "lam_complement": 0.38860513736519575
+   },
+   {
+    "level": 6,
+    "eliminated": 1,
+    "piv_min": 0.38860513736519564,
+    "sep_diag_min": 1.0020455199583422,
+    "coupling_max": 0.0,
+    "lam_complement": 1.0020455199583422
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 3.2515275336938345e-16,
+  "rel_hier_vs_direct": 2.075400401583058e-16
+ },
+ {
+  "T": 10000.0,
+  "S": 0.4687377577504368,
+  "N": 240,
+  "L": 8,
+  "lam_band": 0.0247836931758254,
+  "lam_W": 0.024574997198346032,
+  "riccati_min_pivot": 0.09646399999569197,
+  "riccati_min_state": 0.0451886578834072,
+  "seq_min_pivot": 0.09646399999569194,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 24,
+    "piv_min": 0.02995706306898936,
+    "sep_diag_min": 0.10972237463115853,
+    "coupling_max": 0.0006870826901449553,
+    "lam_complement": 0.10972237455155144
+   },
+   {
+    "level": 1,
+    "eliminated": 11,
+    "piv_min": 0.10972237463115853,
+    "sep_diag_min": 0.32497161319652795,
+    "coupling_max": 3.4717016668514273e-09,
+    "lam_complement": 0.3249716131965274
+   },
+   {
+    "level": 2,
+    "eliminated": 6,
+    "piv_min": 0.34360699533458794,
+    "sep_diag_min": 0.32497161319652795,
+    "coupling_max": 3.4701189628994176e-19,
+    "lam_complement": 0.324971613196528
+   },
+   {
+    "level": 3,
+    "eliminated": 3,
+    "piv_min": 0.32497161319652795,
+    "sep_diag_min": 0.5344120471811941,
+    "coupling_max": 1.3125891237968048e-40,
+    "lam_complement": 0.5344120471811941
+   },
+   {
+    "level": 4,
+    "eliminated": 1,
+    "piv_min": 0.8696784913119164,
+    "sep_diag_min": 0.5344120471811941,
+    "coupling_max": 6.80735697293844e-82,
+    "lam_complement": 0.5344120471811941
+   },
+   {
+    "level": 5,
+    "eliminated": 1,
+    "piv_min": 1.1885182893325856,
+    "sep_diag_min": 0.5344120471811941,
+    "coupling_max": 0.0,
+    "lam_complement": 0.5344120471811941
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 0.0,
+  "rel_hier_vs_direct": 1.3478089005150703e-16
+ },
+ {
+  "T": 10000.0,
+  "S": 0.4687377577504368,
+  "N": 360,
+  "L": 4,
+  "lam_band": 0.024783693175821873,
+  "lam_W": 0.024574997198348037,
+  "riccati_min_pivot": 0.071507124530925,
+  "riccati_min_state": 0.0451886578834072,
+  "seq_min_pivot": 0.071507124530925,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 60,
+    "piv_min": 0.029965584074863175,
+    "sep_diag_min": 0.0934438446708906,
+    "coupling_max": 0.0838038304064317,
+    "lam_complement": 0.09329182607052289
+   },
+   {
+    "level": 1,
+    "eliminated": 29,
+    "piv_min": 0.0934438446708906,
+    "sep_diag_min": 0.10932096945251751,
+    "coupling_max": 6.314893036897023e-05,
+    "lam_complement": 0.1093209694120084
+   },
+   {
+    "level": 2,
+    "eliminated": 15,
+    "piv_min": 0.15196094264740562,
+    "sep_diag_min": 0.10932096941788222,
+    "coupling_max": 2.017966044986529e-11,
+    "lam_complement": 0.1093209694178817
+   },
+   {
+    "level": 3,
+    "eliminated": 7,
+    "piv_min": 0.10932096941788222,
+    "sep_diag_min": 0.38860513736519564,
+    "coupling_max": 2.3904061142629697e-23,
+    "lam_complement": 0.3886051373651955
+   },
+   {
+    "level": 4,
+    "eliminated": 4,
+    "piv_min": 0.6506401396423251,
+    "sep_diag_min": 0.38860513736519564,
+    "coupling_max": 9.787736015100937e-49,
+    "lam_complement": 0.3886051373651954
+   },
+   {
+    "level": 5,
+    "eliminated": 2,
+    "piv_min": 0.5848788745341033,
+    "sep_diag_min": 0.38860513736519564,
+    "coupling_max": 4.459345882153201e-99,
+    "lam_complement": 0.38860513736519575
+   },
+   {
+    "level": 6,
+    "eliminated": 1,
+    "piv_min": 0.38860513736519564,
+    "sep_diag_min": 1.0020455199583422,
+    "coupling_max": 0.0,
+    "lam_complement": 1.0020455199583422
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 3.2515275336938345e-16,
+  "rel_hier_vs_direct": 2.075400401583058e-16
+ },
+ {
+  "T": 10000.0,
+  "S": 0.4687377577504368,
+  "N": 360,
+  "L": 8,
+  "lam_band": 0.024783693175821873,
+  "lam_W": 0.024574997198348037,
+  "riccati_min_pivot": 0.071507124530925,
+  "riccati_min_state": 0.0451886578834072,
+  "seq_min_pivot": 0.071507124530925,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 36,
+    "piv_min": 0.02995706306898936,
+    "sep_diag_min": 0.10901860627606348,
+    "coupling_max": 0.0006870826901449553,
+    "lam_complement": 0.10901860606130861
+   },
+   {
+    "level": 1,
+    "eliminated": 17,
+    "piv_min": 0.10901860627606348,
+    "sep_diag_min": 0.18505462087731167,
+    "coupling_max": 3.4717016668514273e-09,
+    "lam_complement": 0.18505462087731275
+   },
+   {
+    "level": 2,
+    "eliminated": 9,
+    "piv_min": 0.18505462087731167,
+    "sep_diag_min": 0.3136423515523741,
+    "coupling_max": 3.470118962899426e-19,
+    "lam_complement": 0.31364235155237424
+   },
+   {
+    "level": 3,
+    "eliminated": 4,
+    "piv_min": 0.32497161319652795,
+    "sep_diag_min": 0.3136423515523741,
+    "coupling_max": 1.3125891237968068e-40,
+    "lam_complement": 0.3136423515523738
+   },
+   {
+    "level": 4,
+    "eliminated": 2,
+    "piv_min": 0.3136423515523741,
+    "sep_diag_min": 0.5344120471811941,
+    "coupling_max": 6.807356972938467e-82,
+    "lam_complement": 0.5344120471811941
+   },
+   {
+    "level": 5,
+    "eliminated": 1,
+    "piv_min": 1.1885182893325856,
+    "sep_diag_min": 0.5344120471811941,
+    "coupling_max": 2.484896982586653e-166,
+    "lam_complement": 0.5344120471811941
+   },
+   {
+    "level": 6,
+    "eliminated": 1,
+    "piv_min": 0.7196653125630456,
+    "sep_diag_min": 0.5344120471811941,
+    "coupling_max": 0.0,
+    "lam_complement": 0.5344120471811941
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 0.0,
+  "rel_hier_vs_direct": 1.3478089005150703e-16
+ },
+ {
+  "T": 100000.0,
+  "S": 0.3571818740940665,
+  "N": 60,
+  "L": 4,
+  "lam_band": 0.011567616377957866,
+  "lam_W": 0.010387389820026958,
+  "riccati_min_pivot": 0.09343214631381255,
+  "riccati_min_state": 0.02318315748107244,
+  "seq_min_pivot": 0.09343214631424598,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 10,
+    "piv_min": 0.011569629245555964,
+    "sep_diag_min": 0.08133105298802595,
+    "coupling_max": 0.03384377437251504,
+    "lam_complement": 0.08132833296948871
+   },
+   {
+    "level": 1,
+    "eliminated": 4,
+    "piv_min": 0.16627443836963463,
+    "sep_diag_min": 0.08132908539715367,
+    "coupling_max": 9.85868716535685e-06,
+    "lam_complement": 0.08132908539662287
+   },
+   {
+    "level": 2,
+    "eliminated": 2,
+    "piv_min": 0.08132908539715367,
+    "sep_diag_min": 0.5046599025558451,
+    "coupling_max": 9.815864472913818e-12,
+    "lam_complement": 0.5046599025558456
+   },
+   {
+    "level": 3,
+    "eliminated": 1,
+    "piv_min": 0.5046599025558451,
+    "sep_diag_min": 0.5404577604549464,
+    "coupling_max": 9.89774735969861e-24,
+    "lam_complement": 0.5404577604549465
+   },
+   {
+    "level": 4,
+    "eliminated": 1,
+    "piv_min": 0.5404577604549464,
+    "sep_diag_min": 0.9956687693402956,
+    "coupling_max": 0.0,
+    "lam_complement": 0.9956687693402956
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 2.2444634111097085e-16,
+  "rel_hier_vs_direct": 1.5628437179372314e-16
+ },
+ {
+  "T": 100000.0,
+  "S": 0.3571818740940665,
+  "N": 60,
+  "L": 8,
+  "lam_band": 0.011567616377957866,
+  "lam_W": 0.010387389820026958,
+  "riccati_min_pivot": 0.09343214631381255,
+  "riccati_min_state": 0.02318315748107244,
+  "seq_min_pivot": 0.09343215241214473,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 6,
+    "piv_min": 0.011567618733631173,
+    "sep_diag_min": 0.15313057787894552,
+    "coupling_max": 0.00013551474137450054,
+    "lam_complement": 0.15313055343762988
+   },
+   {
+    "level": 1,
+    "eliminated": 2,
+    "piv_min": 0.15313057787894552,
+    "sep_diag_min": 0.2607828509916864,
+    "coupling_max": 1.4602423430760626e-09,
+    "lam_complement": 0.26078285099168613
+   },
+   {
+    "level": 2,
+    "eliminated": 1,
+    "piv_min": 0.5046599025558451,
+    "sep_diag_min": 0.2607828509916864,
+    "coupling_max": 6.946421110190581e-20,
+    "lam_complement": 0.2607828509916864
+   },
+   {
+    "level": 3,
+    "eliminated": 1,
+    "piv_min": 0.5261557576638586,
+    "sep_diag_min": 0.2607828509916864,
+    "coupling_max": 0.0,
+    "lam_complement": 0.2607828509916864
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 2.1476473971227625e-16,
+  "rel_hier_vs_direct": 0.0
+ },
+ {
+  "T": 100000.0,
+  "S": 0.3571818740940665,
+  "N": 120,
+  "L": 4,
+  "lam_band": 0.007230964310846956,
+  "lam_W": 0.007159808503352388,
+  "riccati_min_pivot": 0.008489003332320444,
+  "riccati_min_state": 0.007535233787362955,
+  "seq_min_pivot": 0.008489003332320472,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 20,
+    "piv_min": 0.09691154621200451,
+    "sep_diag_min": 0.022235035977812567,
+    "coupling_max": 0.043989662792590624,
+    "lam_complement": 0.02223190262358326
+   },
+   {
+    "level": 1,
+    "eliminated": 9,
+    "piv_min": 0.022235035977812567,
+    "sep_diag_min": 0.05636356617586896,
+    "coupling_max": 0.00012264364109921782,
+    "lam_complement": 0.05636356617586869
+   },
+   {
+    "level": 2,
+    "eliminated": 5,
+    "piv_min": 0.05636356617586896,
+    "sep_diag_min": 0.29178223105895124,
+    "coupling_max": 6.471733291727709e-10,
+    "lam_complement": 0.2917822310589506
+   },
+   {
+    "level": 3,
+    "eliminated": 2,
+    "piv_min": 0.29178223105895124,
+    "sep_diag_min": 0.5404576074184962,
+    "coupling_max": 5.602457143114578e-21,
+    "lam_complement": 0.5404576074184966
+   },
+   {
+    "level": 4,
+    "eliminated": 1,
+    "piv_min": 0.5404576074184962,
+    "sep_diag_min": 0.9956687693402956,
+    "coupling_max": 1.349584020100917e-44,
+    "lam_complement": 0.9956687693402956
+   },
+   {
+    "level": 5,
+    "eliminated": 1,
+    "piv_min": 1.1240636345528912,
+    "sep_diag_min": 0.9956687693402956,
+    "coupling_max": 0.0,
+    "lam_complement": 0.9956687693402956
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 2.2444634111097085e-16,
+  "rel_hier_vs_direct": 1.5628437179372314e-16
+ },
+ {
+  "T": 100000.0,
+  "S": 0.3571818740940665,
+  "N": 120,
+  "L": 8,
+  "lam_band": 0.007230964310846956,
+  "lam_W": 0.007159808503352388,
+  "riccati_min_pivot": 0.008489003332320444,
+  "riccati_min_state": 0.007535233787362955,
+  "seq_min_pivot": 0.008489003332320472,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 12,
+    "piv_min": 0.007245775116075328,
+    "sep_diag_min": 0.02223194661767461,
+    "coupling_max": 0.0014364056990885318,
+    "lam_complement": 0.022231939227558672
+   },
+   {
+    "level": 1,
+    "eliminated": 5,
+    "piv_min": 0.02223194661767461,
+    "sep_diag_min": 0.2607828509916864,
+    "coupling_max": 1.1964854449140957e-08,
+    "lam_complement": 0.2607828509916868
+   },
+   {
+    "level": 2,
+    "eliminated": 3,
+    "piv_min": 0.35658501032067036,
+    "sep_diag_min": 0.2607828509916864,
+    "coupling_max": 2.609023323049413e-17,
+    "lam_complement": 0.2607828509916864
+   },
+   {
+    "level": 3,
+    "eliminated": 1,
+    "piv_min": 0.5261557516835675,
+    "sep_diag_min": 0.2607828509916864,
+    "coupling_max": 3.753780488206706e-37,
+    "lam_complement": 0.2607828509916864
+   },
+   {
+    "level": 4,
+    "eliminated": 1,
+    "piv_min": 0.28063787653774136,
+    "sep_diag_min": 0.2607828509916864,
+    "coupling_max": 0.0,
+    "lam_complement": 0.2607828509916864
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 2.1476473971227625e-16,
+  "rel_hier_vs_direct": 0.0
+ },
+ {
+  "T": 100000.0,
+  "S": 0.3571818740940665,
+  "N": 360,
+  "L": 4,
+  "lam_band": 0.0072309607293876985,
+  "lam_W": 0.007159808170925748,
+  "riccati_min_pivot": 0.008489003332320444,
+  "riccati_min_state": 0.007535233787362955,
+  "seq_min_pivot": 0.008489003332320472,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 60,
+    "piv_min": 0.058132074391644445,
+    "sep_diag_min": 0.022235035977812567,
+    "coupling_max": 0.08040448205473905,
+    "lam_complement": 0.022231902623588068
+   },
+   {
+    "level": 1,
+    "eliminated": 29,
+    "piv_min": 0.022235035977812567,
+    "sep_diag_min": 0.04991266815164164,
+    "coupling_max": 0.0001482378256700631,
+    "lam_complement": 0.049912668150964866
+   },
+   {
+    "level": 2,
+    "eliminated": 15,
+    "piv_min": 0.04991266815164164,
+    "sep_diag_min": 0.09300195060227834,
+    "coupling_max": 6.471733291727709e-10,
+    "lam_complement": 0.09300195060227646
+   },
+   {
+    "level": 3,
+    "eliminated": 7,
+    "piv_min": 0.29178223105895124,
+    "sep_diag_min": 0.09300195060227834,
+    "coupling_max": 5.602457143114578e-21,
+    "lam_complement": 0.09300195060227841
+   },
+   {
+    "level": 4,
+    "eliminated": 4,
+    "piv_min": 0.09300195060227834,
+    "sep_diag_min": 0.3795010864679446,
+    "coupling_max": 1.3495840201008932e-44,
+    "lam_complement": 0.37950108646794456
+   },
+   {
+    "level": 5,
+    "eliminated": 2,
+    "piv_min": 1.033258100365911,
+    "sep_diag_min": 0.3795010864679446,
+    "coupling_max": 7.182194435654184e-93,
+    "lam_complement": 0.37950108646794484
+   },
+   {
+    "level": 6,
+    "eliminated": 1,
+    "piv_min": 0.3795010864679446,
+    "sep_diag_min": 0.9956687693402956,
+    "coupling_max": 0.0,
+    "lam_complement": 0.9956687693402956
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 2.2444634111097085e-16,
+  "rel_hier_vs_direct": 1.5628437179372314e-16
+ },
+ {
+  "T": 100000.0,
+  "S": 0.3571818740940665,
+  "N": 360,
+  "L": 8,
+  "lam_band": 0.0072309607293876985,
+  "lam_W": 0.007159808170925748,
+  "riccati_min_pivot": 0.008489003332320444,
+  "riccati_min_state": 0.007535233787362955,
+  "seq_min_pivot": 0.008489003332320472,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 36,
+    "piv_min": 0.0072468843618707255,
+    "sep_diag_min": 0.02223194661767461,
+    "coupling_max": 0.0014364056990885318,
+    "lam_complement": 0.022231939227558544
+   },
+   {
+    "level": 1,
+    "eliminated": 17,
+    "piv_min": 0.02223194661767461,
+    "sep_diag_min": 0.049912668151055134,
+    "coupling_max": 3.704067282963731e-08,
+    "lam_complement": 0.049912668151055085
+   },
+   {
+    "level": 2,
+    "eliminated": 9,
+    "piv_min": 0.06772244329571808,
+    "sep_diag_min": 0.049912668151055134,
+    "coupling_max": 2.6090233230494212e-17,
+    "lam_complement": 0.049912668151054766
+   },
+   {
+    "level": 3,
+    "eliminated": 4,
+    "piv_min": 0.40647490774019396,
+    "sep_diag_min": 0.049912668151055134,
+    "coupling_max": 3.7537804882066704e-37,
+    "lam_complement": 0.04991266815105535
+   },
+   {
+    "level": 4,
+    "eliminated": 2,
+    "piv_min": 0.28063787653774136,
+    "sep_diag_min": 0.049912668151055134,
+    "coupling_max": 3.451184618687405e-76,
+    "lam_complement": 0.049912668151055106
+   },
+   {
+    "level": 5,
+    "eliminated": 1,
+    "piv_min": 0.17464318200963858,
+    "sep_diag_min": 0.049912668151055134,
+    "coupling_max": 2.0316782610324885e-155,
+    "lam_complement": 0.04991266815105509
+   },
+   {
+    "level": 6,
+    "eliminated": 1,
+    "piv_min": 0.049912668151055134,
+    "sep_diag_min": 0.2607828509916864,
+    "coupling_max": 0.0,
+    "lam_complement": 0.2607828509916864
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 2.1476473971227625e-16,
+  "rel_hier_vs_direct": 0.0
+ },
+ {
+  "T": 10000000.0,
+  "S": 0.24199572986143608,
+  "N": 60,
+  "L": 4,
+  "lam_band": 0.031838858026271954,
+  "lam_W": 0.03131606074223319,
+  "riccati_min_pivot": 0.10794614808889302,
+  "riccati_min_state": 0.05301955220459206,
+  "seq_min_pivot": 0.1079461480888928,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 10,
+    "piv_min": 0.061939225568295175,
+    "sep_diag_min": 0.1261286193760613,
+    "coupling_max": 0.10855937967224845,
+    "lam_complement": 0.12610977361969639
+   },
+   {
+    "level": 1,
+    "eliminated": 4,
+    "piv_min": 0.15598955546690874,
+    "sep_diag_min": 0.12611162086132743,
+    "coupling_max": 0.0002455455634233134,
+    "lam_complement": 0.12611162056316833
+   },
+   {
+    "level": 2,
+    "eliminated": 2,
+    "piv_min": 0.12611162086132743,
+    "sep_diag_min": 0.5437388817701915,
+    "coupling_max": 1.032312475054413e-08,
+    "lam_complement": 0.5437388817701913
+   },
+   {
+    "level": 3,
+    "eliminated": 1,
+    "piv_min": 0.7964307682618429,
+    "sep_diag_min": 0.5437388817701915,
+    "coupling_max": 1.167149240664691e-20,
+    "lam_complement": 0.5437388817701916
+   },
+   {
+    "level": 4,
+    "eliminated": 1,
+    "piv_min": 0.5437388817701915,
+    "sep_diag_min": 0.8496820877291418,
+    "coupling_max": 0.0,
+    "lam_complement": 0.8496820877291418
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 3.4815678739262213e-16,
+  "rel_hier_vs_direct": 1.2955060415902612e-16
+ },
+ {
+  "T": 10000000.0,
+  "S": 0.24199572986143608,
+  "N": 60,
+  "L": 8,
+  "lam_band": 0.031838858026271954,
+  "lam_W": 0.03131606074223319,
+  "riccati_min_pivot": 0.10794614808889302,
+  "riccati_min_state": 0.05301955220459206,
+  "seq_min_pivot": 0.1079461480888928,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 6,
+    "piv_min": 0.032228627350674915,
+    "sep_diag_min": 0.35597427912021695,
+    "coupling_max": 0.0006691564633815951,
+    "lam_complement": 0.35597258686272265
+   },
+   {
+    "level": 1,
+    "eliminated": 2,
+    "piv_min": 0.35597427912021695,
+    "sep_diag_min": 0.5163692442939977,
+    "coupling_max": 1.9244881779635484e-07,
+    "lam_complement": 0.5163692442939984
+   },
+   {
+    "level": 2,
+    "eliminated": 1,
+    "piv_min": 0.7964307682618658,
+    "sep_diag_min": 0.5163692442939977,
+    "coupling_max": 5.8875937823338205e-18,
+    "lam_complement": 0.5163692442939977
+   },
+   {
+    "level": 3,
+    "eliminated": 1,
+    "piv_min": 0.5766760994689827,
+    "sep_diag_min": 0.5163692442939977,
+    "coupling_max": 0.0,
+    "lam_complement": 0.5163692442939977
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 1.2038191909176163e-16,
+  "rel_hier_vs_direct": 1.5227242137283002e-16
+ },
+ {
+  "T": 10000000.0,
+  "S": 0.24199572986143608,
+  "N": 120,
+  "L": 4,
+  "lam_band": 0.017962537731368806,
+  "lam_W": 0.017129211895469645,
+  "riccati_min_pivot": 0.10794614808889302,
+  "riccati_min_state": 0.028085251023815816,
+  "seq_min_pivot": 0.1079461480888928,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 20,
+    "piv_min": 0.061939225568295175,
+    "sep_diag_min": 0.09417813736457796,
+    "coupling_max": 0.10855937967224845,
+    "lam_complement": 0.08941925819875106
+   },
+   {
+    "level": 1,
+    "eliminated": 9,
+    "piv_min": 0.09417813736457796,
+    "sep_diag_min": 0.10387004821572299,
+    "coupling_max": 0.0002455455634233134,
+    "lam_complement": 0.10387004580361951
+   },
+   {
+    "level": 2,
+    "eliminated": 5,
+    "piv_min": 0.12611162086132743,
+    "sep_diag_min": 0.10387004602016414,
+    "coupling_max": 1.032312475054413e-08,
+    "lam_complement": 0.10387004602016373
+   },
+   {
+    "level": 3,
+    "eliminated": 2,
+    "piv_min": 0.10387004602016414,
+    "sep_diag_min": 0.24670697421898335,
+    "coupling_max": 1.167149240664691e-20,
+    "lam_complement": 0.24670697421898324
+   },
+   {
+    "level": 4,
+    "eliminated": 1,
+    "piv_min": 0.5437388739135178,
+    "sep_diag_min": 0.24670697421898335,
+    "coupling_max": 1.787059425852716e-44,
+    "lam_complement": 0.24670697421898333
+   },
+   {
+    "level": 5,
+    "eliminated": 1,
+    "piv_min": 0.24670697421898335,
+    "sep_diag_min": 0.8496820877291418,
+    "coupling_max": 0.0,
+    "lam_complement": 0.8496820877291418
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 3.4815678739262213e-16,
+  "rel_hier_vs_direct": 1.2955060415902612e-16
+ },
+ {
+  "T": 10000000.0,
+  "S": 0.24199572986143608,
+  "N": 120,
+  "L": 8,
+  "lam_band": 0.017962537731368806,
+  "lam_W": 0.017129211895469645,
+  "riccati_min_pivot": 0.10794614808889302,
+  "riccati_min_state": 0.028085251023815816,
+  "seq_min_pivot": 0.1079461480888928,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 12,
+    "piv_min": 0.032228627350674915,
+    "sep_diag_min": 0.02676687559251195,
+    "coupling_max": 0.0008369856377016322,
+    "lam_complement": 0.02676678120148901
+   },
+   {
+    "level": 1,
+    "eliminated": 5,
+    "piv_min": 0.02676687559251195,
+    "sep_diag_min": 0.14048884817778184,
+    "coupling_max": 3.048869486872919e-07,
+    "lam_complement": 0.1404888481777819
+   },
+   {
+    "level": 2,
+    "eliminated": 3,
+    "piv_min": 0.14048884817778184,
+    "sep_diag_min": 0.5163692442939977,
+    "coupling_max": 7.282150334279364e-18,
+    "lam_complement": 0.5163692442939977
+   },
+   {
+    "level": 3,
+    "eliminated": 1,
+    "piv_min": 0.5766760994177158,
+    "sep_diag_min": 0.5163692442939977,
+    "coupling_max": 6.053768038733078e-36,
+    "lam_complement": 0.5163692442939977
+   },
+   {
+    "level": 4,
+    "eliminated": 1,
+    "piv_min": 0.9426052121797308,
+    "sep_diag_min": 0.5163692442939977,
+    "coupling_max": 0.0,
+    "lam_complement": 0.5163692442939977
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 1.2038191909176163e-16,
+  "rel_hier_vs_direct": 1.5227242137283002e-16
+ },
+ {
+  "T": 10000000.0,
+  "S": 0.24199572986143608,
+  "N": 360,
+  "L": 4,
+  "lam_band": 0.004855666630898718,
+  "lam_W": 0.004463170758949987,
+  "riccati_min_pivot": 0.014142183443612732,
+  "riccati_min_state": 0.007040566955933747,
+  "seq_min_pivot": 0.014142183443612844,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 60,
+    "piv_min": 0.014289113307658214,
+    "sep_diag_min": 0.005360088180119821,
+    "coupling_max": 0.5826292951265873,
+    "lam_complement": 0.00534456378970814
+   },
+   {
+    "level": 1,
+    "eliminated": 29,
+    "piv_min": 0.0102066903508135,
+    "sep_diag_min": 0.005344728772645899,
+    "coupling_max": 0.001671654736805926,
+    "lam_complement": 0.005344728771351202
+   },
+   {
+    "level": 2,
+    "eliminated": 15,
+    "piv_min": 0.014106714453471234,
+    "sep_diag_min": 0.0053447287713601355,
+    "coupling_max": 1.419778324295429e-08,
+    "lam_complement": 0.0053447287713612275
+   },
+   {
+    "level": 3,
+    "eliminated": 7,
+    "piv_min": 0.0053447287713601355,
+    "sep_diag_min": 0.01445255478964702,
+    "coupling_max": 6.719661380749241e-20,
+    "lam_complement": 0.014452554789646983
+   },
+   {
+    "level": 4,
+    "eliminated": 4,
+    "piv_min": 0.2813895640598904,
+    "sep_diag_min": 0.01445255478964702,
+    "coupling_max": 6.065409645669565e-41,
+    "lam_complement": 0.014452554789646964
+   },
+   {
+    "level": 5,
+    "eliminated": 2,
+    "piv_min": 0.01445255478964702,
+    "sep_diag_min": 0.704374645325998,
+    "coupling_max": 1.091226596817867e-84,
+    "lam_complement": 0.7043746453259988
+   },
+   {
+    "level": 6,
+    "eliminated": 1,
+    "piv_min": 0.704374645325998,
+    "sep_diag_min": 0.8496820877291418,
+    "coupling_max": 0.0,
+    "lam_complement": 0.8496820877291418
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 3.4815678739262213e-16,
+  "rel_hier_vs_direct": 1.2955060415902612e-16
+ },
+ {
+  "T": 10000000.0,
+  "S": 0.24199572986143608,
+  "N": 360,
+  "L": 8,
+  "lam_band": 0.004855666630898718,
+  "lam_W": 0.004463170758949987,
+  "riccati_min_pivot": 0.014142183443612732,
+  "riccati_min_state": 0.007040566955933747,
+  "seq_min_pivot": 0.014142183443612844,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 36,
+    "piv_min": 0.010535081223170737,
+    "sep_diag_min": 0.014106803929426431,
+    "coupling_max": 0.0011214173368833248,
+    "lam_complement": 0.01410671291610959
+   },
+   {
+    "level": 1,
+    "eliminated": 17,
+    "piv_min": 0.0217911694716052,
+    "sep_diag_min": 0.014106714429038715,
+    "coupling_max": 3.048869486872923e-07,
+    "lam_complement": 0.014106714429038759
+   },
+   {
+    "level": 2,
+    "eliminated": 9,
+    "piv_min": 0.020397905030526575,
+    "sep_diag_min": 0.014106714429038715,
+    "coupling_max": 5.64569426709819e-17,
+    "lam_complement": 0.014106714429038712
+   },
+   {
+    "level": 3,
+    "eliminated": 4,
+    "piv_min": 0.22762179278095923,
+    "sep_diag_min": 0.014106714429038715,
+    "coupling_max": 1.6781045955987144e-34,
+    "lam_complement": 0.014106714429038715
+   },
+   {
+    "level": 4,
+    "eliminated": 2,
+    "piv_min": 0.26036532370582083,
+    "sep_diag_min": 0.014106714429038715,
+    "coupling_max": 1.2924067053842714e-71,
+    "lam_complement": 0.014106714429038708
+   },
+   {
+    "level": 5,
+    "eliminated": 1,
+    "piv_min": 0.5603001135034438,
+    "sep_diag_min": 0.014106714429038715,
+    "coupling_max": 1.971628206297514e-145,
+    "lam_complement": 0.014106714429038705
+   },
+   {
+    "level": 6,
+    "eliminated": 1,
+    "piv_min": 0.014106714429038715,
+    "sep_diag_min": 0.5163692442939977,
+    "coupling_max": 0.0,
+    "lam_complement": 0.5163692442939977
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 1.2038191909176163e-16,
+  "rel_hier_vs_direct": 1.5227242137283002e-16
+ },
+ {
+  "T": 1000000000.0,
+  "S": 0.18298547945912885,
+  "N": 60,
+  "L": 4,
+  "lam_band": 0.01609488452907218,
+  "lam_W": 0.0151337531374571,
+  "riccati_min_pivot": 0.07848974438003542,
+  "riccati_min_state": 0.026056207284299776,
+  "seq_min_pivot": 0.07849071005350128,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 10,
+    "piv_min": 0.044551129078660594,
+    "sep_diag_min": 0.035942120693398194,
+    "coupling_max": 0.2476073213807885,
+    "lam_complement": 0.035937882921175064
+   },
+   {
+    "level": 1,
+    "eliminated": 4,
+    "piv_min": 0.035942120693398194,
+    "sep_diag_min": 0.1806530814088098,
+    "coupling_max": 0.00017101801094723606,
+    "lam_complement": 0.18065306823961896
+   },
+   {
+    "level": 2,
+    "eliminated": 2,
+    "piv_min": 0.1806530814088098,
+    "sep_diag_min": 0.23941786530886644,
+    "coupling_max": 7.495313155782169e-10,
+    "lam_complement": 0.23941786530886636
+   },
+   {
+    "level": 3,
+    "eliminated": 1,
+    "piv_min": 0.6766987211736045,
+    "sep_diag_min": 0.23941786530886644,
+    "coupling_max": 5.416101517678118e-21,
+    "lam_complement": 0.23941786530886655
+   },
+   {
+    "level": 4,
+    "eliminated": 1,
+    "piv_min": 0.23941786530886644,
+    "sep_diag_min": 0.7853893272362917,
+    "coupling_max": 0.0,
+    "lam_complement": 0.7853893272362917
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 0.0,
+  "rel_hier_vs_direct": 8.996588928931511e-17
+ },
+ {
+  "T": 1000000000.0,
+  "S": 0.18298547945912885,
+  "N": 60,
+  "L": 8,
+  "lam_band": 0.01609488452907218,
+  "lam_W": 0.0151337531374571,
+  "riccati_min_pivot": 0.07848974438003542,
+  "riccati_min_state": 0.026056207284299776,
+  "seq_min_pivot": 0.22831827353270162,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 6,
+    "piv_min": 0.016373494651379474,
+    "sep_diag_min": 0.3081419920441995,
+    "coupling_max": 0.014509211278387078,
+    "lam_complement": 0.30814128224128734
+   },
+   {
+    "level": 1,
+    "eliminated": 2,
+    "piv_min": 0.6484729599296456,
+    "sep_diag_min": 0.308141527788653,
+    "coupling_max": 2.335702542988403e-07,
+    "lam_complement": 0.30814152778865245
+   },
+   {
+    "level": 2,
+    "eliminated": 1,
+    "piv_min": 0.676698721173626,
+    "sep_diag_min": 0.308141527788653,
+    "coupling_max": 3.0121479988507734e-17,
+    "lam_complement": 0.308141527788653
+   },
+   {
+    "level": 3,
+    "eliminated": 1,
+    "piv_min": 0.3808021701543589,
+    "sep_diag_min": 0.308141527788653,
+    "coupling_max": 0.0,
+    "lam_complement": 0.308141527788653
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 2.828637242785694e-16,
+  "rel_hier_vs_direct": 1.2061349729441374e-16
+ },
+ {
+  "T": 1000000000.0,
+  "S": 0.18298547945912885,
+  "N": 120,
+  "L": 4,
+  "lam_band": 0.004261383630252879,
+  "lam_W": 0.003823832053175732,
+  "riccati_min_pivot": 0.07848974438003542,
+  "riccati_min_state": 0.019570840833550457,
+  "seq_min_pivot": 0.07849071005350128,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 20,
+    "piv_min": 0.03316434799623365,
+    "sep_diag_min": 0.006557889961090968,
+    "coupling_max": 0.2476073213807885,
+    "lam_complement": 0.006087547716729266
+   },
+   {
+    "level": 1,
+    "eliminated": 9,
+    "piv_min": 0.006557889961090968,
+    "sep_diag_min": 0.007268318171091637,
+    "coupling_max": 0.0011883962313104955,
+    "lam_complement": 0.007267926509508084
+   },
+   {
+    "level": 2,
+    "eliminated": 5,
+    "piv_min": 0.01842434694304195,
+    "sep_diag_min": 0.007267931995796728,
+    "coupling_max": 3.5000528200652094e-09,
+    "lam_complement": 0.0072679319957970594
+   },
+   {
+    "level": 3,
+    "eliminated": 2,
+    "piv_min": 0.007267931995796728,
+    "sep_diag_min": 0.23941786472159993,
+    "coupling_max": 5.656810553071692e-19,
+    "lam_complement": 0.23941786472160012
+   },
+   {
+    "level": 4,
+    "eliminated": 1,
+    "piv_min": 0.23941786472159993,
+    "sep_diag_min": 0.48054188057868297,
+    "coupling_max": 1.6125686280313235e-39,
+    "lam_complement": 0.48054188057868313
+   },
+   {
+    "level": 5,
+    "eliminated": 1,
+    "piv_min": 0.48054188057868297,
+    "sep_diag_min": 0.7853893272362917,
+    "coupling_max": 0.0,
+    "lam_complement": 0.7853893272362917
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 0.0,
+  "rel_hier_vs_direct": 8.996588928931511e-17
+ },
+ {
+  "T": 1000000000.0,
+  "S": 0.18298547945912885,
+  "N": 120,
+  "L": 8,
+  "lam_band": 0.004261383630252879,
+  "lam_W": 0.003823832053175732,
+  "riccati_min_pivot": 0.07848974438003542,
+  "riccati_min_state": 0.019570840833550457,
+  "seq_min_pivot": 0.09846925668947881,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 12,
+    "piv_min": 0.00460129207439945,
+    "sep_diag_min": 0.01842439375775905,
+    "coupling_max": 0.014509211278387078,
+    "lam_complement": 0.01842434622020193
+   },
+   {
+    "level": 1,
+    "eliminated": 5,
+    "piv_min": 0.051754372041952934,
+    "sep_diag_min": 0.01842434684101588,
+    "coupling_max": 5.639497663005985e-05,
+    "lam_complement": 0.01842434684101264
+   },
+   {
+    "level": 2,
+    "eliminated": 3,
+    "piv_min": 0.5337100587679178,
+    "sep_diag_min": 0.018424346841012514,
+    "coupling_max": 3.922198908557747e-16,
+    "lam_complement": 0.018424346841012514
+   },
+   {
+    "level": 3,
+    "eliminated": 1,
+    "piv_min": 0.38080217015435236,
+    "sep_diag_min": 0.018424346841012514,
+    "coupling_max": 9.771039035851519e-33,
+    "lam_complement": 0.018424346841012514
+   },
+   {
+    "level": 4,
+    "eliminated": 1,
+    "piv_min": 0.018424346841012514,
+    "sep_diag_min": 0.308141527788653,
+    "coupling_max": 0.0,
+    "lam_complement": 0.308141527788653
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 2.828637242785694e-16,
+  "rel_hier_vs_direct": 1.2061349729441374e-16
+ },
+ {
+  "T": 1000000000.0,
+  "S": 0.18298547945912885,
+  "N": 360,
+  "L": 4,
+  "lam_band": 3.3494880286750186e-05,
+  "lam_W": 3.1786818725593266e-05,
+  "riccati_min_pivot": 7.619561237326433e-05,
+  "riccati_min_state": 3.843862386212863e-05,
+  "seq_min_pivot": 7.619561237326433e-05,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 60,
+    "piv_min": 0.011853218704421126,
+    "sep_diag_min": 3.44096783255801e-05,
+    "coupling_max": 0.24760732138078861,
+    "lam_complement": 3.438958296742802e-05
+   },
+   {
+    "level": 1,
+    "eliminated": 29,
+    "piv_min": 0.006557889961090968,
+    "sep_diag_min": 3.438958393939575e-05,
+    "coupling_max": 0.008290132389780637,
+    "lam_complement": 3.438958392783798e-05
+   },
+   {
+    "level": 2,
+    "eliminated": 15,
+    "piv_min": 3.438958393939575e-05,
+    "sep_diag_min": 0.007267931995796728,
+    "coupling_max": 2.5851673439654774e-08,
+    "lam_complement": 0.007267931995796586
+   },
+   {
+    "level": 3,
+    "eliminated": 7,
+    "piv_min": 0.007267931995796728,
+    "sep_diag_min": 0.055208170112000424,
+    "coupling_max": 5.656810553071692e-19,
+    "lam_complement": 0.05520817011200042
+   },
+   {
+    "level": 4,
+    "eliminated": 4,
+    "piv_min": 0.055208170112000424,
+    "sep_diag_min": 0.3702070998137704,
+    "coupling_max": 1.6125686280313288e-39,
+    "lam_complement": 0.370207099813771
+   },
+   {
+    "level": 5,
+    "eliminated": 2,
+    "piv_min": 0.48054188057868297,
+    "sep_diag_min": 0.3702070998137704,
+    "coupling_max": 1.2711761104974114e-85,
+    "lam_complement": 0.3702070998137703
+   },
+   {
+    "level": 6,
+    "eliminated": 1,
+    "piv_min": 0.3702070998137704,
+    "sep_diag_min": 0.7853893272362917,
+    "coupling_max": 0.0,
+    "lam_complement": 0.7853893272362917
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 0.0,
+  "rel_hier_vs_direct": 8.996588928931511e-17
+ },
+ {
+  "T": 1000000000.0,
+  "S": 0.18298547945912885,
+  "N": 360,
+  "L": 8,
+  "lam_band": 3.3494880286750186e-05,
+  "lam_W": 3.1786818725593266e-05,
+  "riccati_min_pivot": 7.619561237326433e-05,
+  "riccati_min_state": 3.843862386212863e-05,
+  "seq_min_pivot": 7.619561237326433e-05,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 36,
+    "piv_min": 3.583759383076074e-05,
+    "sep_diag_min": 0.0075483615513395885,
+    "coupling_max": 0.017777539735178313,
+    "lam_complement": 0.007548178392500107
+   },
+   {
+    "level": 1,
+    "eliminated": 17,
+    "piv_min": 0.0075483615513395885,
+    "sep_diag_min": 0.018424346841015876,
+    "coupling_max": 5.639497663005939e-05,
+    "lam_complement": 0.018424346841012545
+   },
+   {
+    "level": 2,
+    "eliminated": 9,
+    "piv_min": 0.023895565108894082,
+    "sep_diag_min": 0.018424346841012514,
+    "coupling_max": 6.8204389877617455e-15,
+    "lam_complement": 0.018424346841012514
+   },
+   {
+    "level": 3,
+    "eliminated": 4,
+    "piv_min": 0.38080217015435236,
+    "sep_diag_min": 0.018424346841012514,
+    "coupling_max": 9.771039035850412e-33,
+    "lam_complement": 0.018424346841012514
+   },
+   {
+    "level": 4,
+    "eliminated": 2,
+    "piv_min": 0.018424346841012514,
+    "sep_diag_min": 0.308141527788653,
+    "coupling_max": 5.0450005159237225e-68,
+    "lam_complement": 0.308141527788653
+   },
+   {
+    "level": 5,
+    "eliminated": 1,
+    "piv_min": 0.4644947209528816,
+    "sep_diag_min": 0.308141527788653,
+    "coupling_max": 1.0630101806592177e-139,
+    "lam_complement": 0.308141527788653
+   },
+   {
+    "level": 6,
+    "eliminated": 1,
+    "piv_min": 0.7418231100365622,
+    "sep_diag_min": 0.308141527788653,
+    "coupling_max": 0.0,
+    "lam_complement": 0.308141527788653
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 2.828637242785694e-16,
+  "rel_hier_vs_direct": 1.2061349729441374e-16
+ },
+ {
+  "T": 137000000.0,
+  "S": 0.20451123061452647,
+  "N": 120,
+  "L": 4,
+  "lam_band": 0.0026817035303540356,
+  "lam_W": 0.002605519382671959,
+  "riccati_min_pivot": 0.02138463290712378,
+  "riccati_min_state": 0.012370656508885552,
+  "seq_min_pivot": 0.036800194924281215,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 20,
+    "piv_min": 0.025701141287586757,
+    "sep_diag_min": 0.030368955892399574,
+    "coupling_max": 0.19282801869969235,
+    "lam_complement": 0.03036667025689901
+   },
+   {
+    "level": 1,
+    "eliminated": 9,
+    "piv_min": 0.033224057573665755,
+    "sep_diag_min": 0.03036690744577042,
+    "coupling_max": 0.0009182137282212944,
+    "lam_complement": 0.030366906979804185
+   },
+   {
+    "level": 2,
+    "eliminated": 5,
+    "piv_min": 0.03036690744577042,
+    "sep_diag_min": 0.11162711404076359,
+    "coupling_max": 2.887034145770039e-10,
+    "lam_complement": 0.11162711404076371
+   },
+   {
+    "level": 3,
+    "eliminated": 2,
+    "piv_min": 0.32076329926623703,
+    "sep_diag_min": 0.11162711404076359,
+    "coupling_max": 1.442459493660118e-21,
+    "lam_complement": 0.11162711404076359
+   },
+   {
+    "level": 4,
+    "eliminated": 1,
+    "piv_min": 0.183976297041113,
+    "sep_diag_min": 0.11162711404076359,
+    "coupling_max": 6.132013270007181e-43,
+    "lam_complement": 0.11162711404076359
+   },
+   {
+    "level": 5,
+    "eliminated": 1,
+    "piv_min": 0.7599740959040358,
+    "sep_diag_min": 0.11162711404076359,
+    "coupling_max": 0.0,
+    "lam_complement": 0.11162711404076359
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 1.4110669309431555e-16,
+  "rel_hier_vs_direct": 5.644267723772622e-17
+ },
+ {
+  "T": 137000000.0,
+  "S": 0.20451123061452647,
+  "N": 120,
+  "L": 8,
+  "lam_band": 0.0026817035303540356,
+  "lam_W": 0.002605519382671959,
+  "riccati_min_pivot": 0.02138463290712378,
+  "riccati_min_state": 0.012370656508885552,
+  "seq_min_pivot": 0.16410358345018916,
+  "levels": [
+   {
+    "level": 0,
+    "eliminated": 12,
+    "piv_min": 0.002688827252763969,
+    "sep_diag_min": 0.01196665960221377,
+    "coupling_max": 0.0060379557733834235,
+    "lam_complement": 0.011966659602150933
+   },
+   {
+    "level": 1,
+    "eliminated": 5,
+    "piv_min": 0.2826069745840646,
+    "sep_diag_min": 0.011966659602152874,
+    "coupling_max": 6.744781193284734e-07,
+    "lam_complement": 0.011966659602151845
+   },
+   {
+    "level": 2,
+    "eliminated": 3,
+    "piv_min": 0.1383163797621175,
+    "sep_diag_min": 0.011966659602152874,
+    "coupling_max": 1.7351408323550265e-18,
+    "lam_complement": 0.011966659602152874
+   },
+   {
+    "level": 3,
+    "eliminated": 1,
+    "piv_min": 0.8686751323155275,
+    "sep_diag_min": 0.011966659602152874,
+    "coupling_max": 8.005946699309956e-38,
+    "lam_complement": 0.011966659602152874
+   },
+   {
+    "level": 4,
+    "eliminated": 1,
+    "piv_min": 0.9381823247556402,
+    "sep_diag_min": 0.011966659602152874,
+    "coupling_max": 0.0,
+    "lam_complement": 0.011966659602152874
+   }
+  ],
+  "final_size": 2,
+  "rel_hier_vs_seq": 2.63860359052988e-16,
+  "rel_hier_vs_direct": 1.279910742104554e-16
+ }
+]

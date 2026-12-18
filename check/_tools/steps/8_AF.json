@@ -1,0 +1,197 @@
+{
+ "steps": [
+  {
+   "id": "lambda2_derived",
+   "what": "Certificate of Lambda_2, every number derived by its law (lambda2_derived.py)",
+   "group": "fast",
+   "cwd": "check/8_AF/02_Two_actors_then_three",
+   "run": [
+    "python",
+    "lambda2_derived.py"
+   ],
+   "produces": [
+    "lambda2_derived.json"
+   ],
+   "expected": [
+    {
+     "label": "S2 = 217/256",
+     "from": {
+      "json": "lambda2_derived.json",
+      "path": "-1/S2"
+     },
+     "check": {
+      "equal": "217/256"
+     }
+    },
+    {
+     "label": "mu2 = 45/8",
+     "from": {
+      "json": "lambda2_derived.json",
+      "path": "-1/mu2"
+     },
+     "check": {
+      "equal": "45/8"
+     }
+    },
+    {
+     "label": "d1 = 483/8",
+     "from": {
+      "json": "lambda2_derived.json",
+      "path": "-1/d1"
+     },
+     "check": {
+      "equal": "483/8"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lambda2",
+   "what": "Low range and straddling regime of Lambda_2 at S = 217/256 (lambda2_low_straddle.py; lambda2_low_straddle.json is not committed)",
+   "group": "fast",
+   "cwd": "check/8_AF/02_Two_actors_then_three",
+   "run": [
+    "python",
+    "lambda2_low_straddle.py"
+   ],
+   "produces": [
+    "lambda2_low_straddle.json"
+   ],
+   "expected": [
+    {
+     "label": "all certified",
+     "from": {
+      "json": "lambda2_low_straddle.json",
+      "path": "all_certified"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "S = 217/256",
+     "from": {
+      "json": "lambda2_low_straddle.json",
+      "path": "S"
+     },
+     "check": {
+      "equal": "217/256"
+     }
+    },
+    {
+     "label": "tightest inequality, left side in logarithms: -23 807.8",
+     "from": {
+      "json": "lambda2_low_straddle.json",
+      "path": "lean_constants/hfar/log_left"
+     },
+     "check": {
+      "close": [
+       -23807.8,
+       0.05
+      ]
+     }
+    },
+    {
+     "label": "tightest inequality, right side in logarithms: -23 586.8",
+     "from": {
+      "json": "lambda2_low_straddle.json",
+      "path": "lean_constants/hfar/log_right"
+     },
+     "check": {
+      "close": [
+       -23586.8,
+       0.05
+      ]
+     }
+    }
+   ],
+   "not_committed": [
+    "lambda2_low_straddle.json"
+   ]
+  },
+  {
+   "id": "prime_reference",
+   "what": "Positive reference on the prime side, X = 10^7, 512 bits (prime_reference.py)",
+   "group": "moderate",
+   "cwd": "check/8_AF/03_From_two_actors_to_n",
+   "run": [
+    "python",
+    "prime_reference.py",
+    "--cutoff",
+    "10000000",
+    "--bits",
+    "512"
+   ],
+   "produces": [
+    "prime_reference_10000000_512.json"
+   ],
+   "admitted": [
+    {
+     "path_regex": "/seconds$",
+     "rel": null,
+     "reason": "running time"
+    },
+    {
+     "path_regex": "/(flint|script_sha256)$",
+     "rel": null,
+     "reason": "fields added to the script after the published computation: python-flint version and script fingerprint"
+    }
+   ],
+   "expected": [
+    {
+     "label": "n = 15: W - 2^-43 R_X positive definite",
+     "from": {
+      "json": "prime_reference_10000000_512.json",
+      "path": "cases/7/mu_power"
+     },
+     "check": {
+      "equal": "-43"
+     }
+    },
+    {
+     "label": "arithmetic tail per entry below 7.494e-38",
+     "from": {
+      "json": "prime_reference_10000000_512.json",
+      "path": "entry_tail"
+     },
+     "check": {
+      "round_up": "7.494e-38"
+     }
+    }
+   ],
+   "timeout": 3600
+  },
+  {
+   "id": "prime_reference_check",
+   "what": "Independent zero-side check: in each of the two archived certificates, the 225 zero-side balls lie inside the prime-side balls (check_prime_reference.py)",
+   "group": "fast",
+   "cwd": "check/8_AF/03_From_two_actors_to_n",
+   "run": [
+    "python",
+    "check_prime_reference.py"
+   ],
+   "produces": [],
+   "expected": [
+    {
+     "label": "two archived certificates compared",
+     "from": {
+      "stdout_regex": "\"files\": (\\d+)"
+     },
+     "check": {
+      "equal": "2"
+     }
+    },
+    {
+     "label": "225 zero-side balls inside the prime-side balls (each file: asserted by the script)",
+     "from": {
+      "stdout_regex": "\"zero_inside_prime_entries\": (\\d+)"
+     },
+     "check": {
+      "equal": "225"
+     }
+    }
+   ],
+   "timeout": 1800
+  }
+ ]
+}

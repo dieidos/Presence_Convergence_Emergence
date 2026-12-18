@@ -1,0 +1,22 @@
+{
+  "arguments": [
+    "--signed-midpoint-103"
+  ],
+  "seconds": 15.217,
+  "exit": 0,
+  "output": {
+    "window": [
+      99,
+      105
+    ],
+    "count": 2,
+    "midpoint_offsets_4096": [
+      1602,
+      2672
+    ],
+    "weighted_real_1024": [
+      1222,
+      1993
+    ]
+  }
+}

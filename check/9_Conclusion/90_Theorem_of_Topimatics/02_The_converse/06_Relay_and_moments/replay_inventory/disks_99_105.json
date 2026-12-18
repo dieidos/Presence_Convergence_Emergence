@@ -1,0 +1,230 @@
+{
+  "arguments": [
+    "--zeta-heart",
+    "99",
+    "105",
+    "102",
+    "103",
+    "205/2",
+    "1/1024",
+    "--radius",
+    "3/2",
+    "--radius",
+    "5/4",
+    "--radius",
+    "6/5"
+  ],
+  "seconds": 9.139,
+  "exit": 0,
+  "output": {
+    "anchors": [
+      "102",
+      "103"
+    ],
+    "tolerance": "1/1024",
+    "requested_radius": "1/16384",
+    "attempts": [
+      {
+        "window": {
+          "height_window": [
+            99,
+            105
+          ],
+          "zero_count": 2,
+          "pieces_per_edge": 1024,
+          "prime_log_cutoff": 32,
+          "denominator": 1000,
+          "count_interval": [
+            1474,
+            2526
+          ]
+        },
+        "anchors": [
+          "102",
+          "103"
+        ],
+        "disk": {
+          "centre": [
+            "1/2",
+            "205/2"
+          ],
+          "radius": "3/2",
+          "pieces": 4096,
+          "prime_log_cutoff": 32,
+          "zero_count": 2,
+          "denominator": 1000,
+          "count_interval": [
+            1517,
+            2483
+          ],
+          "mirror_stable": true,
+          "fixed_lower_bound": 0
+        },
+        "status": "both_retained",
+        "outer_radii": [
+          "2",
+          "2"
+        ],
+        "squared_excess": "15"
+      },
+      {
+        "window": {
+          "height_window": [
+            99,
+            105
+          ],
+          "zero_count": 2,
+          "pieces_per_edge": 1024,
+          "prime_log_cutoff": 32,
+          "denominator": 1000,
+          "count_interval": [
+            1474,
+            2526
+          ]
+        },
+        "anchors": [
+          "102",
+          "103"
+        ],
+        "disk": {
+          "centre": [
+            "1/2",
+            "205/2"
+          ],
+          "radius": "5/4",
+          "pieces": 16384,
+          "prime_log_cutoff": 32,
+          "zero_count": 2,
+          "denominator": 1000,
+          "count_interval": [
+            1299,
+            2701
+          ],
+          "mirror_stable": true,
+          "fixed_lower_bound": 0
+        },
+        "status": "both_retained",
+        "outer_radii": [
+          "7/4",
+          "7/4"
+        ],
+        "squared_excess": "45/4"
+      },
+      {
+        "disk": {
+          "centre": [
+            "1/2",
+            "205/2"
+          ],
+          "radius": "6/5",
+          "pieces": 16384,
+          "prime_log_cutoff": 32,
+          "zero_count": 1,
+          "denominator": 1000,
+          "count_interval": [
+            225,
+            1775
+          ],
+          "mirror_stable": true,
+          "fixed_lower_bound": 1
+        },
+        "status": "missing_occurrences"
+      },
+      {
+        "disk": {
+          "centre": [
+            "1/2",
+            "205/2"
+          ],
+          "radius": "1/16384",
+          "pieces": 256,
+          "prime_log_cutoff": 32,
+          "zero_count": 0,
+          "denominator": 1000,
+          "count_interval": [
+            -1,
+            1
+          ],
+          "mirror_stable": true,
+          "fixed_lower_bound": 0
+        },
+        "status": "missing_occurrences"
+      }
+    ],
+    "height_cuts": [
+      {
+        "height_window": [
+          99,
+          102
+        ],
+        "zero_count": 1,
+        "pieces_per_edge": 256,
+        "prime_log_cutoff": 32,
+        "denominator": 1000,
+        "count_interval": [
+          341,
+          1659
+        ]
+      }
+    ],
+    "best": {
+      "window": {
+        "height_window": [
+          99,
+          105
+        ],
+        "zero_count": 2,
+        "pieces_per_edge": 1024,
+        "prime_log_cutoff": 32,
+        "denominator": 1000,
+        "count_interval": [
+          1474,
+          2526
+        ]
+      },
+      "anchors": [
+        "102",
+        "103"
+      ],
+      "disk": {
+        "centre": [
+          "1/2",
+          "205/2"
+        ],
+        "radius": "5/4",
+        "pieces": 16384,
+        "prime_log_cutoff": 32,
+        "zero_count": 2,
+        "denominator": 1000,
+        "count_interval": [
+          1299,
+          2701
+        ],
+        "mirror_stable": true,
+        "fixed_lower_bound": 0
+      },
+      "status": "both_retained",
+      "outer_radii": [
+        "7/4",
+        "7/4"
+      ],
+      "squared_excess": "45/4"
+    },
+    "window": {
+      "height_window": [
+        99,
+        105
+      ],
+      "zero_count": 2,
+      "pieces_per_edge": 1024,
+      "prime_log_cutoff": 32,
+      "denominator": 1000,
+      "count_interval": [
+        1474,
+        2526
+      ]
+    },
+    "status": "distinct_heights",
+    "separating_cut": "102"
+  }
+}

@@ -1,0 +1,38 @@
+[
+ {
+  "Omega": 3.0,
+  "a_Omega": 3.0,
+  "sub_Nyquist": true,
+  "max_rel_dev": 2.855211308298427e-07
+ },
+ {
+  "Omega": 5.0,
+  "a_Omega": 5.0,
+  "sub_Nyquist": true,
+  "max_rel_dev": 1.2449923112723443e-07
+ },
+ {
+  "Omega": 6.0,
+  "a_Omega": 6.0,
+  "sub_Nyquist": true,
+  "max_rel_dev": 2.42877564312467e-07
+ },
+ {
+  "Omega": 6.5,
+  "a_Omega": 6.5,
+  "sub_Nyquist": false,
+  "max_rel_dev": 0.0012510714566030248
+ },
+ {
+  "Omega": 7.0,
+  "a_Omega": 7.0,
+  "sub_Nyquist": false,
+  "max_rel_dev": 0.036196372984859344
+ },
+ {
+  "Omega": 9.0,
+  "a_Omega": 9.0,
+  "sub_Nyquist": false,
+  "max_rel_dev": 0.9272365349174607
+ }
+]

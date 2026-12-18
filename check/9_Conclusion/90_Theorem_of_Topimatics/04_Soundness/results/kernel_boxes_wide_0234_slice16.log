@@ -1,0 +1,5 @@
+{"file": "KB_wide_0234_0_0238_0_bytes", "ok": true, "seconds": 46.8}
+{"file": "KB_wide_0234_0_0238_0_s0", "ok": true, "seconds": 185.8}
+{"piece": "wide_0234.0_0238.0.bin", "function": "f", "panels": 512, "N": 143, "m": 36, "K": 8, "slice": 16, "slices": 32, "accepted": true, "seconds": 232.6, "slowest_file": 185.8, "bytes_check": "bytes of the statement = bytes of the file (48632)", "partial": true}
+failures = 0
+{"pieces": 1, "panels": 512, "pieces_accepted": 1, "failures": 0, "not_run": 0}

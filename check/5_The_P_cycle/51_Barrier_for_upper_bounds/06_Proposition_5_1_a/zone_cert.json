@@ -1,0 +1,78 @@
+{
+ "X": 100000000,
+ "kappa": 6,
+ "theta": "[1.38997849726868109192889302924 +/- 3.85e-30]",
+ "a_psi": "[4.22745353337626540808953014610 +/- 3.32e-30]",
+ "psi": "[99998242.7966267823416068404575 +/- 3.62e-23]",
+ "rows": [
+  {
+   "log10c": 3,
+   "displayed": "1.05",
+   "S_upper": 1.0492835212498903,
+   "S_lower": 1.0492835203185678,
+   "bracket_upper": "[5.619780677e-9 +/- 4.01e-19]",
+   "bracket_lower": "[-4.075367144e-9 +/- 1.02e-19]",
+   "upper_positive": true,
+   "lower_negative": true,
+   "delta_n_upper": "[0.6977393957 +/- 4.15e-11]",
+   "eight_R_B_upper": "[3.9942231797073 +/- 1.89e-14]"
+  },
+  {
+   "log10c": 6,
+   "displayed": "0.721",
+   "S_upper": 0.7209297297522426,
+   "S_lower": 0.72092972882092,
+   "bracket_upper": "[2.652798777e-9 +/- 2.18e-19]",
+   "bracket_lower": "[-3.596134314e-8 +/- 2.45e-18]",
+   "upper_positive": true,
+   "lower_negative": true,
+   "delta_n_upper": "[0.7781564176 +/- 3.16e-11]",
+   "eight_R_B_upper": "[3.9999982206018 +/- 3.40e-15]"
+  },
+  {
+   "log10c": 20,
+   "displayed": "0.465",
+   "S_upper": 0.4643445322290063,
+   "S_lower": 0.4643445312976837,
+   "bracket_upper": "[2.399746998e-7 +/- 3.13e-17]",
+   "bracket_lower": "[-8.191114985e-8 +/- 7.34e-19]",
+   "upper_positive": true,
+   "lower_negative": true,
+   "delta_n_upper": "[1.191650147 +/- 4.08e-11]",
+   "eight_R_B_upper": "[3.9999999782896 +/- 2.31e-14]"
+  },
+  {
+   "log10c": 100,
+   "displayed": "0.326",
+   "S_upper": 0.3255197200924158,
+   "S_lower": 0.32551971916109324,
+   "bracket_upper": "[2.934158724e-6 +/- 2.19e-16]",
+   "bracket_lower": "[-9.910436284e-7 +/- 4.90e-17]",
+   "upper_positive": true,
+   "lower_negative": true,
+   "delta_n_upper": "[3.025519449 +/- 1.17e-10]",
+   "eight_R_B_upper": "[3.9999999486183 +/- 2.41e-14]"
+  },
+  {
+   "log10c": 300,
+   "displayed": "0.279",
+   "S_upper": 0.278028754517436,
+   "S_lower": 0.27802875358611345,
+   "bracket_upper": "[5.316393829e-6 +/- 2.58e-17]",
+   "bracket_lower": "[-1.341187823e-5 +/- 3.19e-15]",
+   "upper_positive": true,
+   "lower_negative": true,
+   "delta_n_upper": "[6.656859047 +/- 9.21e-11]",
+   "eight_R_B_upper": "[3.9999999691328 +/- 1.28e-15]"
+  }
+ ],
+ "coverage": {
+  "max_slope": "[0.0062305229 +/- 9.56e-12]",
+  "gain_003": "[0.0070637560 +/- 4.48e-11]",
+  "gain_6": "[0.018714999 +/- 3.19e-10]",
+  "slope_ok": true,
+  "A10_minus_2B6": "[4.9939304 +/- 2.43e-8]",
+  "coverage_6_10": true
+ },
+ "seconds": 101
+}

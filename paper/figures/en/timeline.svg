@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="title desc">
+<title id="title">Manuscript and engine replays · 2026</title>
+<desc id="desc">The earliest dated draft is from 27 October. On 20 November L. Alpöge released a Lean proof of RH developed with Claude. The manuscript was completed on 8 December. From 1 to 17 December we prepared and documented three levels of engine replay. Python SDK 0.1.0 reached PyPI during the night of 14–15 December (Paris time). Short and medium ran on 15 December and the segmented long run finished on 16 December. On 17 December we incorporated the records, editorial clarifications and updated references. The deposit was published on 18 December. Milestones are not spaced to scale.</desc>
+<rect width="1000" height="340" rx="18" fill="#FAF8FB"/>
+<g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#241A2E">
+<g font-size="14" font-weight="700" letter-spacing="1.5">
+<text x="40" y="36" fill="#2F4E85">MANUSCRIPT</text>
+<text x="40" y="315" fill="#6B4A88">ENGINE REPLAYS · 1–17 DECEMBER</text>
+<text x="958" y="36" text-anchor="end" fill="#5C5364">2026</text>
+</g>
+<g fill="none" stroke-width="4" stroke-linecap="round">
+<path d="M50 133H702C766 133 742 177 798 177" stroke="#2F4E85"/>
+<path d="M350 221H702C766 221 742 177 798 177" stroke="#6B4A88"/>
+<path d="M798 177H816" stroke="#3C6B2A"/>
+</g>
+<g fill="white" stroke-width="4">
+<circle cx="50" cy="133" r="7" stroke="#2F4E85"/>
+<path d="M266 123l10 10-10 10-10-10z" stroke="#7A5A00"/>
+<circle cx="550" cy="133" r="7" stroke="#2F4E85"/>
+<circle cx="350" cy="221" r="7" stroke="#6B4A88"/>
+<circle cx="625" cy="221" r="7" stroke="#6B4A88"/>
+</g>
+<g font-size="16" font-weight="700">
+<text x="40" y="76" fill="#2F4E85">27 October</text>
+<text x="256" y="76" fill="#7A5A00">20 November</text>
+<text x="540" y="76" fill="#2F4E85">8 December</text>
+<text x="340" y="252" fill="#6B4A88">14 December</text>
+<text x="615" y="252" fill="#6B4A88">15–16 December</text>
+</g>
+<g font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="20">
+<text x="40" y="103">Earliest dated draft</text>
+<text x="256" y="103">Alpöge releases Lean proof</text>
+<text x="540" y="103">Manuscript completed</text>
+<text x="340" y="279">SDK 0.1.0 launch night</text>
+<text x="615" y="279">Short, medium and long</text>
+</g>
+<text x="615" y="305" font-size="15" fill="#5C5364">Long completed in segments</text>
+<path d="M350 221H262" stroke="#6B4A88" stroke-width="4" stroke-dasharray="3 7" stroke-linecap="round"/>
+<circle cx="260" cy="221" r="5" fill="#6B4A88"/>
+<text x="250" y="213" text-anchor="end" font-size="16" font-weight="700" fill="#6B4A88">1 December</text>
+<text x="250" y="238" text-anchor="end" font-size="17">Replay preparation</text>
+<rect x="810" y="111" width="166" height="132" rx="14" fill="#FFFFFF" stroke="#E3DCE9" stroke-width="1.5"/>
+<path d="M825 111H961" stroke="#3C6B2A" stroke-linecap="round" stroke-width="5"/>
+<circle cx="810" cy="177" r="8" fill="#3C6B2A" stroke="#FAF8FB" stroke-width="3"/>
+<g text-anchor="middle">
+<text x="893" y="148" font-size="16" font-weight="700" fill="#3C6B2A">18 December</text>
+<text x="893" y="177" font-size="17" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Publication</text>
+<text x="893" y="200" font-size="17" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">with the replay</text>
+<text x="893" y="223" font-size="17" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">records</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,81 @@
+{
+ "steps": [
+  {
+   "id": "off_line_pairs_build",
+   "what": "Build the two Rust enumerators read by n4_sn.py and n4_sn_mu100.py (rustc -O; executables not committed)",
+   "group": "moderate",
+   "cwd": "check/2_Emergence/08_Theorem_W",
+   "run": [
+    "python",
+    "-c",
+    "import subprocess as s, sys; [s.run(['rustc', '-O', '-o', e, r], cwd=d, check=True) for d, r, e in (('certificate_053', 'enum_cert.rs', 'enum_cert.exe'), ('cascade_slicing', 'cascade.rs', 'cascade.exe'))]"
+   ],
+   "produces": [
+    "certificate_053/enum_cert.exe",
+    "cascade_slicing/cascade.exe"
+   ],
+   "not_committed": [
+    "certificate_053/enum_cert.exe",
+    "cascade_slicing/cascade.exe"
+   ]
+  },
+  {
+   "id": "n4_sn",
+   "what": "S_N = 0.51953125: full certificate, N = 10^9 nodes, every slice (n4_sn.py; runs cascade_slicing/inferred.py and certificate_053/enum_cert.exe)",
+   "group": "slow",
+   "cwd": "check/2_Emergence/08_Theorem_W",
+   "run": [
+    "python",
+    "n4_sn.py",
+    "0.51953125",
+    "1e9",
+    "12"
+   ],
+   "produces": [
+    "n4_0.51953125_1000000000.json"
+   ],
+   "expected": [
+    {
+     "label": "S_N certified (every slice)",
+     "from": {
+      "json": "n4_0.51953125_1000000000.json",
+      "path": "certified"
+     },
+     "check": {
+      "equal": true
+     }
+    }
+   ],
+   "timeout": 21600
+  },
+  {
+   "id": "n4_mu100",
+   "what": "S_N = 0.51953125: slice 0 [H - 100, lo1] (n4_sn_mu100.py; reads n4_0.51953125_1000000000.json)",
+   "group": "slow",
+   "cwd": "check/2_Emergence/08_Theorem_W",
+   "run": [
+    "python",
+    "n4_sn_mu100.py",
+    "0.51953125",
+    "1e9",
+    "12"
+   ],
+   "produces": [
+    "n4_0.51953125_1000000000_mu100.json"
+   ],
+   "expected": [
+    {
+     "label": "S_N certified",
+     "from": {
+      "json": "n4_0.51953125_1000000000_mu100.json",
+      "path": "certified"
+     },
+     "check": {
+      "equal": true
+     }
+    }
+   ],
+   "timeout": 14400
+  }
+ ]
+}

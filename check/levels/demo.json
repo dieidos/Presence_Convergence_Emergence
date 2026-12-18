@@ -1,0 +1,8 @@
+{
+ "isolation_height": 80,
+ "zero_numbers": [11, 20],
+ "presence": true,
+ "convergence": false,
+ "emergence": false,
+ "lean_from_scratch": false
+}

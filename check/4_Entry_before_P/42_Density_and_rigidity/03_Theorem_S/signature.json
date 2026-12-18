@@ -1,0 +1,44 @@
+[
+ {
+  "pairs": 0,
+  "zeros_seen": 32,
+  "positive": 30,
+  "negative": 0,
+  "lam_min": -1.097719625581792e-15
+ },
+ {
+  "pairs": 1,
+  "zeros_seen": 32,
+  "positive": 29,
+  "negative": 1,
+  "lam_min": -0.06475053030726147
+ },
+ {
+  "pairs": 2,
+  "zeros_seen": 32,
+  "positive": 29,
+  "negative": 2,
+  "lam_min": -0.0672127531372242
+ },
+ {
+  "pairs": 3,
+  "zeros_seen": 32,
+  "positive": 29,
+  "negative": 3,
+  "lam_min": -0.06745321589811457
+ },
+ {
+  "pairs": 4,
+  "zeros_seen": 32,
+  "positive": 29,
+  "negative": 4,
+  "lam_min": -0.06757811303550462
+ },
+ {
+  "pairs": 5,
+  "zeros_seen": 32,
+  "positive": 29,
+  "negative": 5,
+  "lam_min": -0.06771632058387102
+ }
+]

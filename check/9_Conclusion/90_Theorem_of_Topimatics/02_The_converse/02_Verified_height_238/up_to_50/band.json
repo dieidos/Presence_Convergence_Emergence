@@ -1,0 +1,579 @@
+{
+ "T": "50",
+ "wide_pieces": [
+  {
+   "state": "accepted",
+   "count": 0,
+   "sha256": "f726aab798e06ec1a0fc42eccdc84ea70542c61a089dbecb9560b75b601cd914",
+   "subdivisions": 4,
+   "file": "wide_0000.5_0014.json",
+   "half_width": "5/8",
+   "bottom": "1/2",
+   "top": "14",
+   "degree": 110,
+   "prime_cutoff_X": 200000,
+   "seconds": 5.81
+  },
+  {
+   "state": "accepted",
+   "count": 1,
+   "sha256": "5b6bfac491070a26db886f7c3d7d075b09f1163971c4f0c665666485dbe23bb7",
+   "subdivisions": 1,
+   "file": "wide_0014.0_0018.0.json",
+   "half_width": "5/8",
+   "bottom": "14",
+   "top": "18",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 4.4
+  },
+  {
+   "state": "accepted",
+   "count": 1,
+   "sha256": "7b6ab2eab5f3b92da1e9fd7396281b2e2a885c1d87d75df38a83fb8996360b1b",
+   "subdivisions": 1,
+   "file": "wide_0018.0_0022.0.json",
+   "half_width": "5/8",
+   "bottom": "18",
+   "top": "22",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 4.45
+  },
+  {
+   "state": "accepted",
+   "count": 1,
+   "sha256": "506b02250fe1394dec9b9d9a04d004717b7d7d3b83e20ae0524b75ce6df2fccd",
+   "subdivisions": 2,
+   "file": "wide_0022.0_0026.0.json",
+   "half_width": "5/8",
+   "bottom": "22",
+   "top": "26",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 4.91
+  },
+  {
+   "state": "accepted",
+   "count": 0,
+   "sha256": "88a56b5436b592b3d808c479e9ea1a95de1d69d87c1df1c9cb754d4e4aa8d5d7",
+   "subdivisions": 1,
+   "file": "wide_0026.0_0030.0.json",
+   "half_width": "5/8",
+   "bottom": "26",
+   "top": "30",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 4.63
+  },
+  {
+   "state": "accepted",
+   "count": 2,
+   "sha256": "ff56a728128e11c811d26bdac6575d462397238dd3f01113f653737021edefc8",
+   "subdivisions": 2,
+   "file": "wide_0030.0_0034.0.json",
+   "half_width": "5/8",
+   "bottom": "30",
+   "top": "34",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 4.97
+  },
+  {
+   "state": "accepted",
+   "count": 1,
+   "sha256": "1210bfd914441ed2a17676d009067026f76e5de3123726d376d896a313918aa2",
+   "subdivisions": 2,
+   "file": "wide_0034.0_0038.0.json",
+   "half_width": "5/8",
+   "bottom": "34",
+   "top": "38",
+   "degree": 110,
+   "prime_cutoff_X": 200000,
+   "seconds": 5.58
+  },
+  {
+   "state": "accepted",
+   "count": 1,
+   "sha256": "a3a9b623a469b2edde654c4da797ee5234504b93664412bbbeee33a68c7f19ac",
+   "subdivisions": 2,
+   "file": "wide_0038.0_0042.0.json",
+   "half_width": "5/8",
+   "bottom": "38",
+   "top": "42",
+   "degree": 110,
+   "prime_cutoff_X": 200000,
+   "seconds": 5.46
+  },
+  {
+   "state": "accepted",
+   "count": 1,
+   "sha256": "2afa8c996cb1e80c1ce3f6dce2c2858a13cd012d2bc19e9cd41e93a5824d971b",
+   "subdivisions": 2,
+   "file": "wide_0042.0_0046.0.json",
+   "half_width": "5/8",
+   "bottom": "42",
+   "top": "46",
+   "degree": 110,
+   "prime_cutoff_X": 200000,
+   "seconds": 5.72
+  },
+  {
+   "state": "accepted",
+   "count": 2,
+   "sha256": "83877d9947ea854e531bfc79c99d9668d9e68f3a202b9a12f7bbaf7401857324",
+   "subdivisions": 4,
+   "file": "wide_0046.0_0050.0.json",
+   "half_width": "5/8",
+   "bottom": "46",
+   "top": "50",
+   "degree": 110,
+   "prime_cutoff_X": 200000,
+   "seconds": 7.15
+  }
+ ],
+ "fine_cells": [
+  {
+   "state": "accepted",
+   "count": 1,
+   "sha256": "76c8b769a92f65b3272577b2163d2c4465adfa464939162a2191d7dbeb90c8d3",
+   "subdivisions": 2,
+   "file": "fine_000.json",
+   "half_width": "1/8",
+   "bottom": "14",
+   "top": "16",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 4.56,
+   "expected_count": 1
+  },
+  {
+   "state": "accepted",
+   "count": 0,
+   "sha256": "06fde63c1274258e879d7d004a6e8185f37d35be6820fc2a6c8c533462d2ffad",
+   "subdivisions": 1,
+   "file": "fine_001.json",
+   "half_width": "1/8",
+   "bottom": "16",
+   "top": "18",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 4.16,
+   "expected_count": 0
+  },
+  {
+   "state": "accepted",
+   "count": 0,
+   "sha256": "de26221418e2d77fdf48f061330f9e3f18922a6346713254cb91dbd4353a583e",
+   "subdivisions": 1,
+   "file": "fine_002.json",
+   "half_width": "1/8",
+   "bottom": "18",
+   "top": "20",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 4.19,
+   "expected_count": 0
+  },
+  {
+   "state": "accepted",
+   "count": 1,
+   "sha256": "f030f8394d7c0e800cf6b8c9a6edbee0b0240de696974f9ae363b233e524fedd",
+   "subdivisions": 2,
+   "file": "fine_003.json",
+   "half_width": "1/8",
+   "bottom": "20",
+   "top": "22",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 4.5,
+   "expected_count": 1
+  },
+  {
+   "state": "accepted",
+   "count": 0,
+   "sha256": "614f0395be1ce73168e5329051b84d1d2e4997eb4026520634918c5d0c613ec5",
+   "subdivisions": 1,
+   "file": "fine_004.json",
+   "half_width": "1/8",
+   "bottom": "22",
+   "top": "24",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 4.25,
+   "expected_count": 0
+  },
+  {
+   "state": "accepted",
+   "count": 1,
+   "sha256": "f5701389fb7a6041ec488770a72958d4ac797dadb9de0a3b9de54fa542280b00",
+   "subdivisions": 2,
+   "file": "fine_005.json",
+   "half_width": "1/8",
+   "bottom": "24",
+   "top": "26",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 4.72,
+   "expected_count": 1
+  },
+  {
+   "state": "accepted",
+   "count": 0,
+   "sha256": "52699f4248abe8f834185f380690c714f3a8235d4d7a3f50a1660fda19ce5f68",
+   "subdivisions": 1,
+   "file": "fine_006.json",
+   "half_width": "1/8",
+   "bottom": "26",
+   "top": "28",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 4.22,
+   "expected_count": 0
+  },
+  {
+   "state": "accepted",
+   "count": 0,
+   "sha256": "31704d12dc3e63f39ceac58911bc803f275d1acbcb02381c0ca293c21f9c1348",
+   "subdivisions": 1,
+   "file": "fine_007.json",
+   "half_width": "1/8",
+   "bottom": "28",
+   "top": "30",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 4.32,
+   "expected_count": 0
+  },
+  {
+   "state": "accepted",
+   "count": 1,
+   "sha256": "0e3df309baf4f8cce9686c23c32e072d51d3c35cfdda16789b5aeb065d9b639a",
+   "subdivisions": 2,
+   "file": "fine_008.json",
+   "half_width": "1/8",
+   "bottom": "30",
+   "top": "32",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 5.02,
+   "expected_count": 1
+  },
+  {
+   "state": "accepted",
+   "count": 1,
+   "sha256": "1e0c8640b0ad2bc1e117f8bf0280be0f07d312d2d0bf273093a0bd5a0b4fd650",
+   "subdivisions": 2,
+   "file": "fine_009.json",
+   "half_width": "1/8",
+   "bottom": "32",
+   "top": "34",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 4.76,
+   "expected_count": 1
+  },
+  {
+   "state": "accepted",
+   "count": 0,
+   "sha256": "e7a8c16ee8610ab7bbc8fb523a6e482dccf527d9c64c4b97f1d14c30deb1cecf",
+   "subdivisions": 1,
+   "file": "fine_010.json",
+   "half_width": "1/8",
+   "bottom": "34",
+   "top": "36",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 4.21,
+   "expected_count": 0
+  },
+  {
+   "state": "accepted",
+   "count": 1,
+   "sha256": "87cbae82e29fe78a1c219b97371c82b8e8dec18c47c1eeb48f7f809145c113bf",
+   "subdivisions": 2,
+   "file": "fine_011.json",
+   "half_width": "1/8",
+   "bottom": "36",
+   "top": "38",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 4.79,
+   "expected_count": 1
+  },
+  {
+   "state": "accepted",
+   "count": 0,
+   "sha256": "d345e9dc1e7e044520f3f7f638e0153a61a769e3d4159e2aa4a9e90ebea4abdb",
+   "subdivisions": 1,
+   "file": "fine_012.json",
+   "half_width": "1/8",
+   "bottom": "38",
+   "top": "40",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 4.37,
+   "expected_count": 0
+  },
+  {
+   "state": "accepted",
+   "count": 1,
+   "sha256": "a72765b91afaefc386d0f26a77301da96af8646e76cea73b3ba8215861e24622",
+   "subdivisions": 2,
+   "file": "fine_013.json",
+   "half_width": "1/8",
+   "bottom": "40",
+   "top": "42",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 4.84,
+   "expected_count": 1
+  },
+  {
+   "state": "accepted",
+   "count": 1,
+   "sha256": "e3595556b2b434447538f91c80df1285bf648307fe349cd34e78eb8df42576aa",
+   "subdivisions": 2,
+   "file": "fine_014.json",
+   "half_width": "1/8",
+   "bottom": "42",
+   "top": "44",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 4.89,
+   "expected_count": 1
+  },
+  {
+   "state": "accepted",
+   "count": 0,
+   "sha256": "76e86dc0e094d7f34021ff728e830d0e819f6cbe1b28da4cc4ba5abffa86d322",
+   "subdivisions": 1,
+   "file": "fine_015.json",
+   "half_width": "1/8",
+   "bottom": "44",
+   "top": "46",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 4.26,
+   "expected_count": 0
+  },
+  {
+   "state": "accepted",
+   "count": 0,
+   "sha256": "de73385a1264552aa91457d62f1e574390db0fcdc84806190f758a2239b92e31",
+   "subdivisions": 4,
+   "file": "fine_016.json",
+   "half_width": "1/8",
+   "bottom": "46",
+   "top": "48",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 6.15,
+   "expected_count": 0
+  },
+  {
+   "state": "accepted",
+   "count": 1,
+   "sha256": "754c7db8cfbb657cc130fd9b1cbdd828af355ea7f3e402563b66f939f40e2054",
+   "subdivisions": 4,
+   "file": "fine_017.json",
+   "half_width": "1/8",
+   "bottom": "48",
+   "top": "193/4",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 5.82,
+   "expected_count": 1
+  },
+  {
+   "state": "accepted",
+   "count": 0,
+   "sha256": "28115bd42edc28f4cfdf49ac66583b9973de615fab255d89fa31cbe5915de1ad",
+   "subdivisions": 1,
+   "file": "fine_018.json",
+   "half_width": "1/8",
+   "bottom": "193/4",
+   "top": "97/2",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 4.35,
+   "expected_count": 0
+  },
+  {
+   "state": "accepted",
+   "count": 0,
+   "sha256": "e12778a56e9e079ff42ff5631a59267bf06e0aaa11300caab255b79319415afb",
+   "subdivisions": 1,
+   "file": "fine_019.json",
+   "half_width": "1/8",
+   "bottom": "97/2",
+   "top": "195/4",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 4.24,
+   "expected_count": 0
+  },
+  {
+   "state": "accepted",
+   "count": 0,
+   "sha256": "c4047250352b0f75f7dfc228b944b6e997e7e473f3fa1e349b09868d84059679",
+   "subdivisions": 1,
+   "file": "fine_020.json",
+   "half_width": "1/8",
+   "bottom": "195/4",
+   "top": "49",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 4.32,
+   "expected_count": 0
+  },
+  {
+   "state": "accepted",
+   "count": 0,
+   "sha256": "bd2d631430aec65c27a4e41c5ea4437a6fb5b684ed34eaa3584f5d331e32eba0",
+   "subdivisions": 1,
+   "file": "fine_021.json",
+   "half_width": "1/8",
+   "bottom": "49",
+   "top": "197/4",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 4.22,
+   "expected_count": 0
+  },
+  {
+   "state": "accepted",
+   "count": 0,
+   "sha256": "ba0ccf28b091d3fb933d71cd007ae5640d7f538e0575170c9d135dc6563272a8",
+   "subdivisions": 1,
+   "file": "fine_022.json",
+   "half_width": "1/8",
+   "bottom": "197/4",
+   "top": "99/2",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 4.27,
+   "expected_count": 0
+  },
+  {
+   "state": "accepted",
+   "count": 0,
+   "sha256": "af38836980472bb99e7869b2141c621d5a251241a4c46707f5a30bdbca7e507a",
+   "subdivisions": 1,
+   "file": "fine_023.json",
+   "half_width": "1/8",
+   "bottom": "99/2",
+   "top": "199/4",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 4.28,
+   "expected_count": 0
+  },
+  {
+   "state": "accepted",
+   "count": 1,
+   "sha256": "cc34206f60b6fbcb37f7a15fde109117260da7da3d506ca1a38fb3f853dc94bb",
+   "subdivisions": 1,
+   "file": "fine_024.json",
+   "half_width": "1/8",
+   "bottom": "199/4",
+   "top": "50",
+   "degree": 100,
+   "prime_cutoff_X": 200000,
+   "seconds": 4.21,
+   "expected_count": 1
+  }
+ ],
+ "fine_cells_contiguous": true,
+ "agreement": [
+  {
+   "wide": [
+    "14",
+    "18"
+   ],
+   "wide_count": 1,
+   "fine_sum": 1,
+   "all_accepted": true
+  },
+  {
+   "wide": [
+    "18",
+    "22"
+   ],
+   "wide_count": 1,
+   "fine_sum": 1,
+   "all_accepted": true
+  },
+  {
+   "wide": [
+    "22",
+    "26"
+   ],
+   "wide_count": 1,
+   "fine_sum": 1,
+   "all_accepted": true
+  },
+  {
+   "wide": [
+    "26",
+    "30"
+   ],
+   "wide_count": 0,
+   "fine_sum": 0,
+   "all_accepted": true
+  },
+  {
+   "wide": [
+    "30",
+    "34"
+   ],
+   "wide_count": 2,
+   "fine_sum": 2,
+   "all_accepted": true
+  },
+  {
+   "wide": [
+    "34",
+    "38"
+   ],
+   "wide_count": 1,
+   "fine_sum": 1,
+   "all_accepted": true
+  },
+  {
+   "wide": [
+    "38",
+    "42"
+   ],
+   "wide_count": 1,
+   "fine_sum": 1,
+   "all_accepted": true
+  },
+  {
+   "wide": [
+    "42",
+    "46"
+   ],
+   "wide_count": 1,
+   "fine_sum": 1,
+   "all_accepted": true
+  },
+  {
+   "wide": [
+    "46",
+    "50"
+   ],
+   "wide_count": 2,
+   "fine_sum": 2,
+   "all_accepted": true
+  }
+ ],
+ "summary": {
+  "wide_pieces": 10,
+  "fine_cells": 25,
+  "fine_cells_contiguous": true,
+  "agreement_everywhere": true,
+  "bottom_count_0": true,
+  "zeros_up_to_T": 10
+ }
+}

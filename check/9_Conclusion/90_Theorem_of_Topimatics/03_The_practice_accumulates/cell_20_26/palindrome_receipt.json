@@ -1,0 +1,17 @@
+{
+  "function": "zeta",
+  "requester": "receiving Hand",
+  "parent": [
+    "20",
+    "26",
+    "1/8"
+  ],
+  "budget": 128,
+  "parent_count": 2,
+  "cut": "height",
+  "cut_height": "23",
+  "lower_count": 1,
+  "local_index": 0,
+  "sha256_transmitted": "49cf92057cbfc579035e4922cafdd587910a301b6d459c863f459a8d1cdb5dee",
+  "sha256_replayed": "3d0b143ea589b514b37ceffb6b1ef16613945640622d72f35be3d26aff9f8807"
+}

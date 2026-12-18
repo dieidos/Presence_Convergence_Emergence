@@ -1,0 +1,56 @@
+{
+  "verification_rectangle": {
+    "function": "zeta",
+    "heights": [
+      20,
+      26
+    ],
+    "half_width": "1/8",
+    "point": "highest_zero",
+    "copy": 2
+  },
+  "jet": {
+    "anchor": [
+      20,
+      23
+    ],
+    "degree": 120,
+    "prime_cutoff": 200000,
+    "prime_powers": 18120,
+    "precision_bits": 384
+  },
+  "moments_at_four_subdivisions": {
+    "discriminant": [
+      "[-23.3847856159799 +/- 4.80e-14]",
+      "[55.2077712182409 +/- 3.83e-14]"
+    ],
+    "state": "undecided"
+  },
+  "counts_from_primes": {
+    "zeta_parent": {
+      "count": 2,
+      "panels_per_arc": 256
+    },
+    "derivative_parent": {
+      "count": 0,
+      "panels_per_arc": 64
+    },
+    "zeta_upper_half": {
+      "count": 1,
+      "panels_per_arc": 64
+    }
+  },
+  "order_at_each_zero_of_parent": 1,
+  "requested_copy": "absent",
+  "independent_arb_check": {
+    "derivative_zeta_parent": {
+      "count": 0,
+      "panels_per_arc": 512
+    },
+    "derivative_of_zeta_squared_upper_half": {
+      "count": 1,
+      "panels_per_arc": 512
+    },
+    "order_of_zeta_squared_at_requested_point": 2
+  }
+}

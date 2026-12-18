@@ -1,0 +1,11 @@
+zero 001 (fine_000) | f: accepted, w = 1/8, lo = 14, k = 48, cuts = [(16, 1)] | f': accepted, cuts = [(16, 0)]
+zero 002 (fine_003) | f: accepted, w = 1/8, lo = 20, k = 48, cuts = [(22, 1)] | f': accepted, cuts = [(22, 0)]
+zero 003 (fine_005) | f: accepted, w = 1/8, lo = 24, k = 48, cuts = [(26, 1)] | f': accepted, cuts = [(26, 0)]
+zero 004 (fine_008) | f: accepted, w = 1/8, lo = 30, k = 48, cuts = [(32, 1)] | f': accepted, cuts = [(32, 0)]
+zero 005 (fine_009) | f: accepted, w = 1/8, lo = 32, k = 48, cuts = [(34, 1)] | f': accepted, cuts = [(34, 0)]
+zero 006 (fine_011) | f: accepted, w = 1/8, lo = 36, k = 48, cuts = [(38, 1)] | f': accepted, cuts = [(38, 0)]
+zero 007 (fine_013) | f: accepted, w = 1/8, lo = 40, k = 48, cuts = [(42, 1)] | f': accepted, cuts = [(42, 0)]
+zero 008 (fine_014) | f: accepted, w = 1/8, lo = 42, k = 48, cuts = [(44, 1)] | f': accepted, cuts = [(44, 0)]
+zero 009 (fine_017) | f: accepted, w = 1/8, lo = 48, k = 48, cuts = [(193/4, 1)] | f': accepted, cuts = [(193/4, 0)]
+zero 010 (fine_024) | f: accepted, w = 1/8, lo = 199/4, k = 48, cuts = [(50, 1)] | f': accepted, cuts = [(50, 0)]
+summary: f accepted 10/10, f' accepted 10/10

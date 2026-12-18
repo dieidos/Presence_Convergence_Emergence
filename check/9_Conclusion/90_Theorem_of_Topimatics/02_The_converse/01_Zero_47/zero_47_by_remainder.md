@@ -1,0 +1,29 @@
+# Receiving zero number 47 by isolating its neighbour
+
+The requester gave the absolute zero number 47, counted from the first occurrence of positive ordinate. It asks for the copy of index 0 and a check of index 1 in the Lean convention. The computation receives the zero number alone. The heights, the contours and the disk below are its outputs. [Original verification rectangle](data/request_zero_47.json) · [Producer](transmit_zero_by_remainder.py)
+
+**What the first Hand passes on.** The count of the initial rectangle, of heights −1 to 1, equals zero after regularisation of ζ at the pole. The prover goes through the increasing slices, then subdivides them. After 14 contours, it stops as soon as the cell of the requested zero number contains two occurrences. These are zero numbers 47 and 48, in the open band of heights 136 to 140 and abscissae −1/4 to 5/4. The search then isolates only the upper neighbour. The contour from 138 to 140 still contains two occurrences. The one from 139 to 140 contains one, of zero number 48. Both rectangles are mirror-stable. The neighbour is therefore already certified fixed. The packet passed on contains the block and this single witness. [Computation from the origin](results/zero_47_origin_block.json) · [Search for the neighbour](results/zero_47_neighbour_search.json) · [Packet actually handed over](results/zero_47_relay_input.json)
+
+**Where the counts come from.** The contours of the first pass use Euler–Maclaurin, the logarithms rebuilt from the primes, and Arb balls at 128 bits. A second prover computes the coefficients of a jet directly from 18 120 prime powers up to 200 000. It continues the jet and checks the variation of argument on the horizontal segments, at 384 bits. At the three heights given by the search, the absolute counts are N(136) = 46, N(139) = 47 and N(140) = 48. This check receives the heights produced. It receives no ordinate of a zero. [Check of the Euler product](results/zero_47_euler_jet.json) · [Check program](../_library/horizontal_count_by_euler.py)
+
+**What the second Hand can deduce.** The only label already certified in the block is zero number 48. The complement has cardinal 2 − 1 = 1 and is mirror-stable, so its unique occurrence is fixed. Its absolute zero number is 47. The contours count multiplicities and take all the copies of a point or none, according to its position. The order of this point is therefore exactly 1. The allowed copy indices satisfy 0 ≤ k < 1: copy 0 present, copy 1 absent. Index 1 would designate a second copy of the same zero. The neighbouring zero number 48 designates another point. The Lean junction takes as inputs the stability, the counts and the incidence of the zero number in the complement. [Junction of the remainder](../../04_Soundness/lean/CountRemainder.lean) · [Instance of zero number 47](Zero47Check.lean) · [Conclusions and fingerprints](results/zero_47_transmission.json)
+
+After writing the packet, the prover starts again from zero number 47 and continues the subdivision down to a singleton rectangle of heights 138 to 139. The stable disk of centre 1/2 + (277/2)i and radius 1/2 contains the same occurrence. The data of the direct check are kept separately. [Disk and direct computation from the origin](results/zero_47_origin.json)
+
+From that folder, the following command recomputes the six JSON files in the given directory. It uses Python and python-flint.
+
+```console
+python -B transmit_zero_by_remainder.py 47 --output replay_47
+```
+
+**Reception in the engine.** The engine's two Hands issue an announcement and a decision; the decision rests on a new computation by the jet of the primes. A truncated witness and a substitute verification rectangle are refused. The false singleton (138,140), correctly sealed, allows a conditional announcement, then the recount gives two: the second Hand refuses to seal the final act. (internal journal, not published)
+
+### The received zero number becomes the precedent of the next zero number
+
+For verification rectangle 48, the engine starts from the archived final receipt of the first copy of zero number 47. The parent minus the contour of the first precedent gives the witness of zero number 47 between 136 and 139. The engine presents it as precedent and announces that the complement contains zero number 48. The recipient redoes the search from the zero number, then recounts the boundaries actually proposed. The absolute counts at heights 136, 139 and 140 equal 46, 47 and 48. Each difference equals one, multiplicities included.
+
+For a new request of zero number 47, the engine this time takes **the final receipt of 48 produced at the previous step**. It finds the precedent between 139 and 140 and has zero number 47 validated in the same parent. The independent search finds 48 between 139 and 141, then 47 between 138 and 139. The bounds of the check may therefore differ from those of the announcement. Three adversarial attempts were refused before any announcement was issued: the final receipt associated with the announcement of another copy, the source copy declared absent, and a request bearing on the zero number of the precedent already received.
+
+The second pass reuses two simple zero numbers already recognised. It tests the transmission of a result as a premise of the next computation. The argument requires a parent of count two and a singleton that touches a boundary in height. If two copies occupy the same point, a horizontal cut cannot distribute them between these two sub-contours. (internal journal, not published)
+
+The replay of the two Hands requires the engine, available on request through the Risen Learning library; the arithmetic computation is replayed with [transmit_zero_by_remainder.py](transmit_zero_by_remainder.py) and [horizontal_count_by_euler.py](../_library/horizontal_count_by_euler.py) (python-flint).

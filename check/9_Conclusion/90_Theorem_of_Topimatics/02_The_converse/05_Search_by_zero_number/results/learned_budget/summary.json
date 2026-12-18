@@ -1,0 +1,31 @@
+{
+ "training": 20,
+ "test": 11,
+ "training_panels": 27767,
+ "A_blind": {
+  "accepted": 11,
+  "undecided": 0,
+  "panels_computed": 17168,
+  "seconds": 164.2
+ },
+ "B_constant": {
+  "accepted": 11,
+  "undecided": 0,
+  "panels_computed": 14848,
+  "seconds": 170.9
+ },
+ "C_raw_precedent": {
+  "accepted": 11,
+  "undecided": 0,
+  "panels_computed": 11648,
+  "seconds": 160.4
+ },
+ "F_perfect": {
+  "accepted": 11,
+  "undecided": 0,
+  "panels_computed": 9344,
+  "seconds": 159.1
+ },
+ "identical_counts": true,
+ "median_budget": 4
+}

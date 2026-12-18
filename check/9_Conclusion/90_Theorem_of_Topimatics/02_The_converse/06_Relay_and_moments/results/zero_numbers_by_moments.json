@@ -1,0 +1,77 @@
+[
+  {
+    "request": {
+      "rectangle": [
+        "14",
+        "22",
+        "1/8"
+      ],
+      "local_zero_number": 1
+    },
+    "xi_signs_at_endpoints": [
+      1,
+      1
+    ],
+    "count": 2,
+    "remainder_on_endpoint_partition": 2,
+    "discriminant": [
+      "[10.22303327295 +/- 3.91e-13]",
+      "[84.71882196638 +/- 2.36e-12]"
+    ],
+    "state": "received",
+    "root_order": 1,
+    "separated_intervals": true,
+    "requested_height": [
+      "14.000000000000",
+      "[17.540429589339 +/- 3.31e-13]"
+    ]
+  },
+  {
+    "request": {
+      "rectangle": [
+        "14",
+        "22",
+        "1/8"
+      ],
+      "local_zero_number": 2
+    },
+    "xi_signs_at_endpoints": [
+      1,
+      1
+    ],
+    "count": 2,
+    "remainder_on_endpoint_partition": 2,
+    "discriminant": [
+      "[10.22303327295 +/- 3.91e-13]",
+      "[84.71882196638 +/- 2.36e-12]"
+    ],
+    "state": "received",
+    "root_order": 1,
+    "separated_intervals": true,
+    "requested_height": [
+      "[17.610506226309 +/- 2.88e-13]",
+      "22.000000000000"
+    ]
+  },
+  {
+    "request": {
+      "rectangle": [
+        "14",
+        "22",
+        "1/8"
+      ],
+      "local_zero_number": 3
+    },
+    "xi_signs_at_endpoints": [
+      1,
+      1
+    ],
+    "count": 2,
+    "remainder_on_endpoint_partition": 2,
+    "discriminant": [
+      "[10.22303327295 +/- 3.91e-13]",
+      "[84.71882196638 +/- 2.36e-12]"
+    ],
+    "state": "rank_absent"
+  }
+]

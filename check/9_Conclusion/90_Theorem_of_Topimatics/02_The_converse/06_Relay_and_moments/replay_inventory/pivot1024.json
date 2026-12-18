@@ -1,0 +1,41 @@
+{
+  "arguments": [
+    "--double-pivots",
+    "99",
+    "105",
+    "--pivot-pieces",
+    "1024"
+  ],
+  "seconds": 1.231,
+  "exit": 0,
+  "output": {
+    "height_window": [
+      99,
+      105
+    ],
+    "zero_count": 2,
+    "pieces_per_edge": 1024,
+    "prime_log_cutoff": 32,
+    "denominator": 1000,
+    "count_interval": [
+      1474,
+      2526
+    ],
+    "first_centered": [
+      -401,
+      2488
+    ],
+    "second_centered": [
+      -166,
+      7052
+    ],
+    "discriminant": [
+      -6521,
+      18114
+    ],
+    "mirror_pivot_sum": [
+      -6521,
+      0
+    ]
+  }
+}

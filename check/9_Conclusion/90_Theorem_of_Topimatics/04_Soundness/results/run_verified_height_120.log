@@ -1,0 +1,31 @@
+pieces read: 102 cuts (28 wide, 74 thin); refused: []
+wide [1/2, 14] count 0 | no thin cell needed | verified
+wide [14, 18] count 1 | thin cells 2, sum 1, all ≤ 1: true | verified
+wide [18, 22] count 1 | thin cells 2, sum 1, all ≤ 1: true | verified
+wide [22, 26] count 1 | thin cells 2, sum 1, all ≤ 1: true | verified
+wide [26, 30] count 0 | thin cells 2, sum 0, all ≤ 1: true | verified
+wide [30, 34] count 2 | thin cells 2, sum 2, all ≤ 1: true | verified
+wide [34, 38] count 1 | thin cells 2, sum 1, all ≤ 1: true | verified
+wide [38, 42] count 1 | thin cells 2, sum 1, all ≤ 1: true | verified
+wide [42, 46] count 1 | thin cells 2, sum 1, all ≤ 1: true | verified
+wide [46, 50] count 2 | thin cells 9, sum 2, all ≤ 1: true | verified
+wide [50, 54] count 1 | thin cells 2, sum 1, all ≤ 1: true | verified
+wide [54, 58] count 1 | thin cells 2, sum 1, all ≤ 1: true | verified
+wide [58, 62] count 2 | thin cells 2, sum 2, all ≤ 1: true | verified
+wide [62, 66] count 1 | thin cells 2, sum 1, all ≤ 1: true | verified
+wide [66, 70] count 2 | thin cells 2, sum 2, all ≤ 1: true | verified
+wide [70, 74] count 1 | thin cells 2, sum 1, all ≤ 1: true | verified
+wide [74, 78] count 2 | thin cells 2, sum 2, all ≤ 1: true | verified
+wide [78, 82] count 1 | thin cells 2, sum 1, all ≤ 1: true | verified
+wide [82, 86] count 2 | thin cells 2, sum 2, all ≤ 1: true | verified
+wide [86, 90] count 2 | thin cells 2, sum 2, all ≤ 1: true | verified
+wide [90, 94] count 1 | thin cells 2, sum 1, all ≤ 1: true | verified
+wide [94, 98] count 2 | thin cells 9, sum 2, all ≤ 1: true | verified
+wide [98, 102] count 2 | thin cells 2, sum 2, all ≤ 1: true | verified
+wide [102, 106] count 2 | thin cells 2, sum 2, all ≤ 1: true | verified
+wide [106, 110] count 1 | thin cells 2, sum 1, all ≤ 1: true | verified
+wide [110, 114] count 2 | thin cells 9, sum 2, all ≤ 1: true | verified
+wide [114, 118] count 2 | thin cells 2, sum 2, all ≤ 1: true | verified
+wide [118, 120] count 1 | thin cells 1, sum 1, all ≤ 1: true | verified
+wide pieces contiguous: true
+summary: every occurrence with height in (1/2, 120) is on the critical line, under the soundness of the boxes and of the enclosure of pi

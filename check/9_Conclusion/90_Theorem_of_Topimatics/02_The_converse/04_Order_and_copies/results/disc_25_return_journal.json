@@ -1,0 +1,190 @@
+{
+  "2": {
+    "idea_after_recall": [
+      0.25,
+      0.25,
+      0.4000000059604645,
+      0.30000001192092896,
+      0.4000000059604645
+    ],
+    "mandate": {
+      "requester": "imposed_request",
+      "request": {
+        "copy": 2,
+        "power": 3,
+        "euclidean_return": true,
+        "source_sha256": "870e1b1aef566834d617f680ed7e72b41fd30cd7e568ece88d403cdf06223141"
+      }
+    },
+    "recomputed_receipt": {
+      "human_source_copy": 1,
+      "decision": "copy_welcomed",
+      "state": "welcomed",
+      "lean_index": 1,
+      "source_mandate": {
+        "requester": "imposed_request",
+        "request": {
+          "height": "25",
+          "id": "55ee214529a8f77c38085ec6d4e6c9657b40b111b25eb728b9ab321e8ffa2fa5",
+          "radius": "1/8",
+          "sigma": "1/2"
+        }
+      },
+      "source_order": 1,
+      "request": {
+        "copy": 2,
+        "power": 3,
+        "euclidean_return": true,
+        "source_sha256": "870e1b1aef566834d617f680ed7e72b41fd30cd7e568ece88d403cdf06223141"
+      },
+      "euclidean_return": {
+        "reconstructed_copy": 2,
+        "remainder": 1
+      }
+    },
+    "rime_to_rire": [
+      [
+        1.0,
+        1.0,
+        -1.0,
+        1.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    ],
+    "second_seal_verified": true,
+    "sha256_source": "374ce2c2e023df6e91fc4b1e6b78df730e949da0b2c4fc83d82187da35cd92c5"
+  },
+  "3": {
+    "idea_after_recall": [
+      0.25,
+      0.25,
+      0.4000000059604645,
+      0.30000001192092896,
+      0.4000000059604645
+    ],
+    "mandate": {
+      "requester": "imposed_request",
+      "request": {
+        "copy": 3,
+        "power": 3,
+        "euclidean_return": true,
+        "source_sha256": "870e1b1aef566834d617f680ed7e72b41fd30cd7e568ece88d403cdf06223141"
+      }
+    },
+    "recomputed_receipt": {
+      "human_source_copy": 1,
+      "decision": "copy_welcomed",
+      "state": "welcomed",
+      "lean_index": 2,
+      "source_mandate": {
+        "requester": "imposed_request",
+        "request": {
+          "height": "25",
+          "id": "55ee214529a8f77c38085ec6d4e6c9657b40b111b25eb728b9ab321e8ffa2fa5",
+          "radius": "1/8",
+          "sigma": "1/2"
+        }
+      },
+      "source_order": 1,
+      "request": {
+        "copy": 3,
+        "power": 3,
+        "euclidean_return": true,
+        "source_sha256": "870e1b1aef566834d617f680ed7e72b41fd30cd7e568ece88d403cdf06223141"
+      },
+      "euclidean_return": {
+        "reconstructed_copy": 3,
+        "remainder": 2
+      }
+    },
+    "rime_to_rire": [
+      [
+        1.0,
+        1.0,
+        -1.0,
+        1.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    ],
+    "second_seal_verified": true,
+    "sha256_source": "104d82c7a36142ca8095e26ac5b50bbe752fdf6925ff44dda0cd29bd582555d7"
+  },
+  "4": {
+    "idea_after_recall": [
+      0.25,
+      0.25,
+      0.4000000059604645,
+      0.0,
+      0.4000000059604645
+    ],
+    "mandate": {
+      "requester": "imposed_request",
+      "request": {
+        "copy": 4,
+        "power": 3,
+        "euclidean_return": true,
+        "source_sha256": "870e1b1aef566834d617f680ed7e72b41fd30cd7e568ece88d403cdf06223141"
+      }
+    },
+    "recomputed_receipt": {
+      "human_source_copy": 2,
+      "decision": "copy_absent",
+      "state": "no_occurrence",
+      "lean_index": 3,
+      "source_mandate": {
+        "requester": "imposed_request",
+        "request": {
+          "height": "25",
+          "id": "55ee214529a8f77c38085ec6d4e6c9657b40b111b25eb728b9ab321e8ffa2fa5",
+          "radius": "1/8",
+          "sigma": "1/2"
+        }
+      },
+      "source_order": 1,
+      "request": {
+        "copy": 4,
+        "power": 3,
+        "euclidean_return": true,
+        "source_sha256": "870e1b1aef566834d617f680ed7e72b41fd30cd7e568ece88d403cdf06223141"
+      },
+      "euclidean_return": {
+        "reconstructed_copy": 4,
+        "remainder": 0
+      }
+    },
+    "rime_to_rire": [
+      [
+        1.0,
+        1.0,
+        -1.0,
+        1.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ]
+    ],
+    "second_seal_verified": true,
+    "sha256_source": "08d064277ccb3ec963f48f85fe7062b67c7fd5752f3d7a4ae5c3bd18b9744c60"
+  },
+  "substitution": "mandate_refused_before_oracle",
+  "same_source_substitution": "mandate_refused_before_oracle"
+}

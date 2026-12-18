@@ -1,0 +1,72 @@
+{
+  "requested_zero_number": 47,
+  "copy_index": 0,
+  "copy_convention": "Lean base 0",
+  "block": {
+    "heights": [
+      "136",
+      "140"
+    ],
+    "abscissae": [
+      "-1/4",
+      "5/4"
+    ],
+    "N_low": 46,
+    "N_high": 48,
+    "count": 2,
+    "zero_numbers": [
+      47,
+      48
+    ],
+    "stable": true
+  },
+  "witnesses": [
+    {
+      "zero_number": 48,
+      "copy_index": 0,
+      "heights": [
+        "139",
+        "140"
+      ],
+      "count": 1,
+      "fixed": true
+    }
+  ],
+  "sources": {
+    "from_origin_to_block": {
+      "file": "zero_47_origin_block.json",
+      "sha256": "761775c08f372a219751b6f58bc1dd4d2d63f4280a9d8657b4c9eab651cab9a1"
+    },
+    "neighbour_contours": {
+      "file": "zero_47_neighbour_search.json",
+      "sha256": "d2084033b3170f99f160f43aff35cfb1ed7799017347a750eb9c800e5a001fa0"
+    },
+    "check_by_euler_product": {
+      "file": "zero_47_euler_jet.json",
+      "sha256": "6204ad1e92f7701efe73351897f4d669c79ff931af67dcebe0d9d3dea0d0ef4c"
+    }
+  },
+  "remainder": {
+    "zero_number": 47,
+    "copy_index": 0,
+    "count": 1,
+    "fixed": true
+  },
+  "copy_1_check": {
+    "state": "absent",
+    "order": 1
+  },
+  "sole_transmitted_input": {
+    "file": "zero_47_relay_input.json",
+    "sha256": "9bca36af59ad6d1105e9b3d0655b3ce3796430daad7c2d37ec526985d725f319"
+  },
+  "direct_check_after_production": {
+    "file": "zero_47_origin.json",
+    "sha256": "730923cbf3a332e4375b51814edaf62ddf612054668c6167886483c61e9f700c",
+    "disk": {
+      "sigma": "1/2",
+      "height": "277/2",
+      "radius": "1/2"
+    }
+  }
+}

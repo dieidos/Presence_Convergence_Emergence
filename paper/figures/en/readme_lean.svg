@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-labelledby="t d">
+<title id="t">Lean build log · 10 December 2026 · incremental</title>
+<desc id="d">Incremental build, 8,684 jobs, no error, no warning, no sorry. No declared axiom, no native_decide. The 30 head declarations depend only on propext, Classical.choice and Quot.sound. 1,715 + 30 heads, 23 in common → 1,722 distinct declarations, whose axioms are printed.</desc>
+<rect width="1000" height="300" rx="18" fill="#FAF8FB"/>
+<defs><marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5C5364"/></marker><marker id="mp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6B4A88"/></marker><marker id="mb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2F4E85"/></marker><marker id="ma" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7A5A00"/></marker><marker id="mv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3C6B2A"/></marker></defs>
+<text x="40" y="38" text-anchor="start" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#241A2E">Lean build log · 10 December 2026 · incremental</text>
+<rect x="40" y="64" width="214" height="92" rx="14" fill="#EDF1F8" stroke="#E3DCE9" stroke-width="1.5"/>
+<text x="147.0" y="110" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="28" font-weight="600" fill="#2F4E85">8,684</text>
+<text x="147.0" y="136" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5C5364">jobs, no error, no warning</text>
+<rect x="274" y="64" width="448" height="92" rx="14" fill="#EEF5EA" stroke="#E3DCE9" stroke-width="1.5"/>
+<text x="498.0" y="110" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="28" font-weight="600" fill="#3C6B2A">0</text>
+<text x="498.0" y="136" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5C5364">sorry · no declared axiom, no native_decide</text>
+<rect x="742" y="64" width="218" height="92" rx="14" fill="#EDF1F8" stroke="#E3DCE9" stroke-width="1.5"/>
+<text x="851.0" y="110" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="28" font-weight="600" fill="#2F4E85">2 parts</text>
+<text x="851.0" y="136" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5C5364">142, then 371 modules</text>
+<rect x="40" y="176" width="448" height="92" rx="14" fill="#F3EEF7" stroke="#E3DCE9" stroke-width="1.5"/>
+<text x="264.0" y="222" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="20" font-weight="600" fill="#6B4A88">1,715 + 30 heads, 23 in common → 1,722</text>
+<text x="264.0" y="248" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5C5364">distinct declarations, axioms printed</text>
+<rect x="508" y="176" width="452" height="92" rx="14" fill="#FFFFFF" stroke="#E3DCE9" stroke-width="1.5"/>
+<text x="734" y="202" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#3C6B2A">THE ONLY AXIOMS</text>
+<rect x="536" y="220" width="110" height="24" rx="12" fill="#EEF5EA" stroke="#3C6B2A" stroke-width="1"/>
+<text x="591.0" y="236" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="600" fill="#3C6B2A">propext</text>
+<rect x="662" y="220" width="150" height="24" rx="12" fill="#EEF5EA" stroke="#3C6B2A" stroke-width="1"/>
+<text x="737.0" y="236" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="600" fill="#3C6B2A">Classical.choice</text>
+<rect x="828" y="220" width="110" height="24" rx="12" fill="#EEF5EA" stroke="#3C6B2A" stroke-width="1"/>
+<text x="883.0" y="236" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="600" fill="#3C6B2A">Quot.sound</text>
+</svg>

@@ -1,0 +1,41 @@
+{
+  "arguments": [
+    "zero_in_band.py",
+    "120",
+    "128",
+    "5"
+  ],
+  "exit": 0,
+  "seconds": 0.572,
+  "identical_to_archive": true,
+  "output": {
+    "band": [
+      "120",
+      "128"
+    ],
+    "relative_zero_number": 5,
+    "budget_per_step": 16384,
+    "count": 4,
+    "contour_nodes": 562,
+    "line_readings": 5,
+    "intervals": [
+      [
+        "120",
+        "122"
+      ],
+      [
+        "122",
+        "124"
+      ],
+      [
+        "124",
+        "126"
+      ],
+      [
+        "126",
+        "128"
+      ]
+    ],
+    "state": "rank_absent"
+  }
+}

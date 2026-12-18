@@ -1,0 +1,11 @@
+cell_20_34/piece.json: accepted; half-width 1/8, lower height 20, 4 cuts
+  cut at 23: 128 panels, interval [0.446238, 1.902235], integer 1
+  cut at 26: 512 panels, interval [1.340274, 2.879848], integer 2
+  cut at 63/2: 2048 panels, interval [2.385651, 3.724154], integer 3
+  cut at 34: 4096 panels, interval [3.435460, 4.637333], integer 4
+  slice from 20 to 23: count 1; fixed under the mirror
+  slice from 23 to 26: count 1; fixed under the mirror
+  slice from 26 to 63/2: count 1; fixed under the mirror
+  slice from 63/2 to 34: count 1; fixed under the mirror
+  cell: blessed (every slice holds at most one occurrence)
+accepted pieces: arithmetic verified; the conclusions hold if the boxes are sound on each panel (level A)

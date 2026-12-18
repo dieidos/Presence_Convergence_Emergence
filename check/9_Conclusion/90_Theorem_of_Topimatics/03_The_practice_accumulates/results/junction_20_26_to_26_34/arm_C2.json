@@ -1,0 +1,1 @@
+{"counts": [1, 2], "cost": [{"jet_seconds": 2.843, "prime_powers": 18120, "large_circle_bound": "[1.21929e+17 +/- 3.58e+11]"}, {"cut": "63/2", "subdivisions": 8, "panels": 512, "seconds": 0.542}, {"cut": "34", "subdivisions": 16, "panels": 1024, "seconds": 0.866}]}

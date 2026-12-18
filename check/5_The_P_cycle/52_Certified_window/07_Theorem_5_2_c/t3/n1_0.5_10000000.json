@@ -1,0 +1,33 @@
+{
+ "S": 0.5,
+ "X": 10000000,
+ "TAIL": "[0.0003579355136 +/- 1.55e-14]",
+ "arches_positive_alone": 491,
+ "a": {
+  "mode": "a",
+  "succeeds": true,
+  "d": 0.0625,
+  "windows": 1,
+  "wheels": 491,
+  "mu_c": 0.03742797743046597,
+  "one_wheel": 0,
+  "longest": 491,
+  "rho": 0.0,
+  "failures_before": {
+   "first_arch": 0,
+   "cross_blocks": 0
+  },
+  "detail": [
+   {
+    "start": 13.756253798270524,
+    "end": 799.7970874070809,
+    "wheels": 491,
+    "mu": 0.03742797743046597,
+    "cross": 0.0,
+    "lam": 0.03763009218340418,
+    "radius": 0.00020194421972519194
+   }
+  ]
+ },
+ "seconds": 369
+}

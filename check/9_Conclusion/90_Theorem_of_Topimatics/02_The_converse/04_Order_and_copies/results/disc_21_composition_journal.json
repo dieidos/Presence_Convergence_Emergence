@@ -1,0 +1,115 @@
+{
+  "3": {
+    "idea_after_recall": [
+      0.25,
+      0.25,
+      0.4000000059604645,
+      0.30000001192092896,
+      0.4000000059604645
+    ],
+    "mandate": {
+      "requester": "imposed_request",
+      "request": {
+        "copy": 3,
+        "power": 3,
+        "source_sha256": "c9a2056030f9e24203b2cc3937d617418cc8ae32f051768c884205757962c29c"
+      }
+    },
+    "recomputed_receipt": {
+      "human_source_copy": 1,
+      "decision": "copy_welcomed",
+      "state": "welcomed",
+      "lean_index": 2,
+      "source_mandate": {
+        "requester": "lean_reader",
+        "request": {
+          "height": "21",
+          "id": "2c926297d99a01f3a9f3218d6be33b44660d375f41be7c4d95e66543864a2f9f",
+          "radius": "1/8",
+          "sigma": "1/2"
+        }
+      },
+      "source_order": 1,
+      "request": {
+        "copy": 3,
+        "power": 3,
+        "source_sha256": "c9a2056030f9e24203b2cc3937d617418cc8ae32f051768c884205757962c29c"
+      }
+    },
+    "rime_to_rire": [
+      [
+        1.0,
+        1.0,
+        -1.0,
+        1.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    ],
+    "second_seal_verified": true,
+    "sha256_source": "4afd5a08b03e3ed7a1ed40167b8eca5636e6a505e4b7de977eb484b92dafcc02"
+  },
+  "4": {
+    "idea_after_recall": [
+      0.25,
+      0.25,
+      0.4000000059604645,
+      0.0,
+      0.4000000059604645
+    ],
+    "mandate": {
+      "requester": "imposed_request",
+      "request": {
+        "copy": 4,
+        "power": 3,
+        "source_sha256": "c9a2056030f9e24203b2cc3937d617418cc8ae32f051768c884205757962c29c"
+      }
+    },
+    "recomputed_receipt": {
+      "human_source_copy": 2,
+      "decision": "copy_absent",
+      "state": "no_occurrence",
+      "lean_index": 3,
+      "source_mandate": {
+        "requester": "lean_reader",
+        "request": {
+          "height": "21",
+          "id": "2c926297d99a01f3a9f3218d6be33b44660d375f41be7c4d95e66543864a2f9f",
+          "radius": "1/8",
+          "sigma": "1/2"
+        }
+      },
+      "source_order": 1,
+      "request": {
+        "copy": 4,
+        "power": 3,
+        "source_sha256": "c9a2056030f9e24203b2cc3937d617418cc8ae32f051768c884205757962c29c"
+      }
+    },
+    "rime_to_rire": [
+      [
+        1.0,
+        1.0,
+        -1.0,
+        1.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ]
+    ],
+    "second_seal_verified": true,
+    "sha256_source": "ccd65ef00c0ba4b9a482c0cb3dc35e3f16fafaf3c9cbe44a405834e3629a19a9"
+  },
+  "substitution": "mandate_refused_before_oracle"
+}

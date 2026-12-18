@@ -1,0 +1,72 @@
+{
+  "FLINT_zero_numbers_confirmed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+  ],
+  "rouche_check_of_returned_disk": {
+    "request": {
+      "id": "rank30",
+      "sigma": "1/2",
+      "height": "405/4",
+      "radius": "1/4"
+    },
+    "state": "received",
+    "disk": {
+      "count": 1,
+      "arcs": 1024,
+      "margin_floor_2p30": 195246592
+    },
+    "envelope": {
+      "count": 1,
+      "arcs": 1024,
+      "margin_floor_2p30": 195246592,
+      "sigma": "1/2",
+      "height": "405/4",
+      "radius": "1/4"
+    },
+    "symmetry": "s -> 1-conj(s)",
+    "precision_bits": 128,
+    "N": 64,
+    "order": 8
+  }
+}

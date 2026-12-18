@@ -1,0 +1,302 @@
+{
+ "psi": {
+  "method": "vectorised asymptotic series, shift 24, ten Bernoulli terms",
+  "points": 3601,
+  "max_dev_mpmath": 1.7763568394002505e-15
+ },
+ "machine_epsilon": 2.220446049250313e-16,
+ "T6": {
+  "source": "measure_delta_squared_law.py, grid step 0.01; the former computation sampled psi at one grid point in 4",
+  "heights": {
+   "30.5": {
+    "1": {
+     "S": 2.0,
+     "centres": 11,
+     "scale": 12.020653608480302,
+     "c": 7.534894410576415e-07,
+     "noise_psi_exact": 2.95550790706933e-16,
+     "noise_psi_interpolated": 1.822128482469908e-08,
+     "noise_psi_exact_X1e7": 2.95550790706933e-16,
+     "truncation_X": 1.8471924419183313e-17,
+     "threshold_psi_exact": 1.9805119966202e-05,
+     "threshold_psi_interpolated": 0.1555073472818892,
+     "threshold_psi_exact_X1e7": 1.9805119966202e-05,
+     "published": {
+      "noise": 1.822128482469908e-08,
+      "thr": 0.15550746628528214
+     }
+    },
+    "2": {
+     "S": 1.414213562373095,
+     "centres": 15,
+     "scale": 10.31604207656759,
+     "c": 8.632986316533781e-05,
+     "noise_psi_exact": 3.726377998686537e-16,
+     "noise_psi_interpolated": 1.4943085357374196e-08,
+     "noise_psi_exact_X1e7": 3.820546395765258e-16,
+     "truncation_X": 2.1524205046564833e-17,
+     "threshold_psi_exact": 2.077604738994841e-06,
+     "threshold_psi_interpolated": 0.013156477045484553,
+     "threshold_psi_exact_X1e7": 2.1036922777263563e-06,
+     "published": {
+      "noise": 1.4943085378898402e-08,
+      "thr": 0.013156477068522819
+     }
+    },
+    "4": {
+     "S": 1.0,
+     "centres": 21,
+     "scale": 8.55703220455771,
+     "c": 0.0009175954484818685,
+     "noise_psi_exact": 8.563099667456224e-16,
+     "noise_psi_interpolated": 1.2708792188334834e-08,
+     "noise_psi_exact_X1e7": 8.563099667456224e-16,
+     "truncation_X": 3.89231803066192e-17,
+     "threshold_psi_exact": 9.660283550558019e-07,
+     "threshold_psi_interpolated": 0.0037215727560667173,
+     "threshold_psi_exact_X1e7": 9.660283550558019e-07,
+     "published": {
+      "noise": 1.270879221428362e-08,
+      "thr": 0.003721572759801077
+     }
+    },
+    "8": {
+     "S": 0.7071067811865475,
+     "centres": 29,
+     "scale": 7.393472361409951,
+     "c": 0.005648081344204403,
+     "noise_psi_exact": 1.6379577865592602e-10,
+     "noise_psi_interpolated": 1.0447116354468731e-08,
+     "noise_psi_exact_X1e7": 9.797171061456978e-14,
+     "truncation_X": 1.6389268608912093e-10,
+     "threshold_psi_exact": 0.00017029460166162244,
+     "threshold_psi_interpolated": 0.0013600276705042326,
+     "threshold_psi_exact_X1e7": 4.164854885957457e-06,
+     "published": {
+      "noise": 1.0447116354468731e-08,
+      "thr": 0.0013600276705286077
+     }
+    }
+   },
+   "55": {
+    "1": {
+     "S": 2.0,
+     "centres": 11,
+     "scale": 13.78295311603998,
+     "c": 2.3455896921674316e-06,
+     "noise_psi_exact": 6.44403570281686e-16,
+     "noise_psi_interpolated": 4.1036636868775234e-09,
+     "noise_psi_exact_X1e7": 6.282934810246438e-16,
+     "truncation_X": 3.22201785140843e-17,
+     "threshold_psi_exact": 1.657497747009234e-05,
+     "threshold_psi_interpolated": 0.04182730261211576,
+     "threshold_psi_exact_X1e7": 1.6366478887675163e-05,
+     "published": {
+      "noise": 4.1036636868775234e-09,
+      "thr": 0.041827297537924905
+     }
+    },
+    "2": {
+     "S": 1.414213562373095,
+     "centres": 15,
+     "scale": 10.28542979684702,
+     "c": 0.00964252905832655,
+     "noise_psi_exact": 1.0794133512685036e-15,
+     "noise_psi_interpolated": 3.88376658556603e-09,
+     "noise_psi_exact_X1e7": 1.0794133512685036e-15,
+     "truncation_X": 4.3176534050740144e-17,
+     "threshold_psi_exact": 3.3457879648075165e-07,
+     "threshold_psi_interpolated": 0.0006346453206956773,
+     "threshold_psi_exact_X1e7": 3.3457879648075165e-07,
+     "published": {
+      "noise": 3.883766628742564e-09,
+      "thr": 0.0006346453242210999
+     }
+    },
+    "4": {
+     "S": 1.0,
+     "centres": 21,
+     "scale": 8.132521371473853,
+     "c": 0.22667333043554774,
+     "noise_psi_exact": 2.102353476647409e-15,
+     "noise_psi_interpolated": 3.4711562901258593e-09,
+     "noise_psi_exact_X1e7": 2.102353476647409e-15,
+     "truncation_X": 5.4606583809023615e-17,
+     "threshold_psi_exact": 9.630584716112978e-08,
+     "threshold_psi_interpolated": 0.0001237476246593831,
+     "threshold_psi_exact_X1e7": 9.630584716112978e-08,
+     "published": {
+      "noise": 3.4711562628225674e-09,
+      "thr": 0.00012374762417250088
+     }
+    },
+    "8": {
+     "S": 0.7071067811865475,
+     "centres": 29,
+     "scale": 7.131027221055921,
+     "c": 1.2914809971908137,
+     "noise_psi_exact": 9.565075476904323e-11,
+     "noise_psi_interpolated": 2.7789050513928406e-09,
+     "noise_psi_exact_X1e7": 5.5736688487490096e-14,
+     "truncation_X": 9.565972635193175e-11,
+     "threshold_psi_exact": 8.605977186704268e-06,
+     "threshold_psi_interpolated": 4.638663233515435e-05,
+     "threshold_psi_exact_X1e7": 2.077430822605234e-07,
+     "published": {
+      "noise": 2.778905066961748e-09,
+      "thr": 4.6386632465092884e-05
+     }
+    }
+   },
+   "100.5": {
+    "1": {
+     "S": 2.0,
+     "centres": 11,
+     "scale": 17.73251587257532,
+     "c": 1.5020172495375493e-07,
+     "noise_psi_exact": 3.75656686034789e-16,
+     "noise_psi_interpolated": 8.727422170215445e-10,
+     "noise_psi_exact_X1e7": 3.75656686034789e-16,
+     "truncation_X": 2.5043779068985934e-17,
+     "threshold_psi_exact": 5.001014357164579e-05,
+     "threshold_psi_interpolated": 0.07622642152457823,
+     "threshold_psi_exact_X1e7": 5.001014357164579e-05,
+     "published": {
+      "noise": 8.727422170215445e-10,
+      "thr": 0.07622647876275086
+     }
+    },
+    "2": {
+     "S": 1.414213562373095,
+     "centres": 15,
+     "scale": 13.385443735019207,
+     "c": 0.0002815352024213254,
+     "noise_psi_exact": 9.621337432362183e-16,
+     "noise_psi_interpolated": 8.172699766547802e-10,
+     "noise_psi_exact_X1e7": 9.455452304218008e-16,
+     "truncation_X": 6.635405125767022e-17,
+     "threshold_psi_exact": 1.8486358472625172e-06,
+     "threshold_psi_interpolated": 0.001703791391601833,
+     "threshold_psi_exact_X1e7": 1.8326300408283035e-06,
+     "published": {
+      "noise": 8.172700098318058e-10,
+      "thr": 0.001703791426716252
+     }
+    },
+    "4": {
+     "S": 1.0,
+     "centres": 21,
+     "scale": 10.257525096176776,
+     "c": 0.03512727090756078,
+     "noise_psi_exact": 1.4719957293138768e-15,
+     "noise_psi_interpolated": 7.539965625551477e-10,
+     "noise_psi_exact_X1e7": 1.4719957293138768e-15,
+     "truncation_X": 4.329399203864344e-17,
+     "threshold_psi_exact": 2.0470623463407532e-07,
+     "threshold_psi_interpolated": 0.00014650838395022703,
+     "threshold_psi_exact_X1e7": 2.0470623463407532e-07,
+     "published": {
+      "noise": 7.539965625551477e-10,
+      "thr": 0.000146508383950555
+     }
+    },
+    "8": {
+     "S": 0.7071067811865475,
+     "centres": 29,
+     "scale": 7.967375591840466,
+     "c": 0.39719430263239885,
+     "noise_psi_exact": 4.77998502339945e-11,
+     "noise_psi_interpolated": 7.14321583046162e-10,
+     "noise_psi_exact_X1e7": 2.6197074083376383e-14,
+     "truncation_X": 4.778357460498951e-11,
+     "threshold_psi_exact": 1.0970129712668537e-05,
+     "threshold_psi_interpolated": 4.240776465180667e-05,
+     "threshold_psi_exact_X1e7": 2.568176625941544e-07,
+     "published": {
+      "noise": 7.14321583046162e-10,
+      "thr": 4.240776465180291e-05
+     }
+    }
+   }
+  }
+ },
+ "window_50_60": {
+  "source": "deligne_b.py, window [50, 60], grid step 0.005; the former computation sampled psi at one grid point in 20",
+  "k": {
+   "1": {
+    "S": 2.0,
+    "centres": 11,
+    "scale": 13.78295311603998,
+    "c": 2.3455896921674316e-06,
+    "noise_psi_exact": 6.44403570281686e-16,
+    "noise_psi_interpolated": 2.728938208622441e-08,
+    "noise_psi_exact_X1e7": 6.282934810246438e-16,
+    "truncation_X": 3.22201785140843e-17,
+    "threshold_psi_exact": 1.657497747009234e-05,
+    "threshold_psi_interpolated": 0.10786258613461877,
+    "threshold_psi_exact_X1e7": 1.6366478887675163e-05,
+    "published": {
+     "noise": 2.7289382054004233e-08,
+     "threshold": 0.10786259501294312
+    }
+   },
+   "2": {
+    "S": 1.414213562373095,
+    "centres": 15,
+    "scale": 10.28542979684702,
+    "c": 0.00964252905832655,
+    "noise_psi_exact": 1.0794133512685036e-15,
+    "noise_psi_interpolated": 2.5827065269716256e-08,
+    "noise_psi_exact_X1e7": 1.0794133512685036e-15,
+    "truncation_X": 4.3176534050740144e-17,
+    "threshold_psi_exact": 3.3457879648075165e-07,
+    "threshold_psi_interpolated": 0.0016365981348042695,
+    "threshold_psi_exact_X1e7": 3.3457879648075165e-07,
+    "published": {
+     "noise": 2.5827065269716256e-08,
+     "threshold": 0.0016365981347909
+    }
+   },
+   "4": {
+    "S": 1.0,
+    "centres": 21,
+    "scale": 8.132521371473853,
+    "c": 0.22667333043554774,
+    "noise_psi_exact": 2.129656768551921e-15,
+    "noise_psi_interpolated": 2.3083204815764135e-08,
+    "noise_psi_exact_X1e7": 2.129656768551921e-15,
+    "truncation_X": 5.4606583809023615e-17,
+    "threshold_psi_exact": 9.692919248518982e-08,
+    "threshold_psi_interpolated": 0.00031911545633085106,
+    "threshold_psi_exact_X1e7": 9.692919248518982e-08,
+    "published": {
+     "noise": 2.3083204788460842e-08,
+     "threshold": 0.00031911545614212106
+    }
+   },
+   "8": {
+    "S": 0.7071067811865475,
+    "centres": 29,
+    "scale": 7.131027221055921,
+    "c": 1.2914809971908137,
+    "noise_psi_exact": 9.565073920013583e-11,
+    "noise_psi_interpolated": 1.856399031410553e-08,
+    "noise_psi_exact_X1e7": 5.5736688487490096e-14,
+    "truncation_X": 9.565972635193175e-11,
+    "threshold_psi_exact": 8.605976486314253e-06,
+    "threshold_psi_interpolated": 0.00011989240066963932,
+    "threshold_psi_exact_X1e7": 2.077430822605234e-07,
+    "published": {
+     "noise": 1.856399031410553e-08,
+     "threshold": 0.00011989240066961754
+    }
+   }
+  },
+  "threshold_factor_k1_over_k8": {
+   "published": 899.6616500338129,
+   "psi_exact": 1.9259845174398136
+  }
+ },
+ "reading": "With directly evaluated psi, the primes side matches the zeros side up to floating-point rounding for k <= 4 (noise ~1e-15); for k = 8 (S = 0.707), the gap is the truncation of the primes at X = 10^6 (~1e-10), and it drops to rounding with X = 10^7. The previously published noise (1e-8 to 1e-9, nearly constant in k) was the interpolation error of psi. The threshold sqrt(noise/c) relates this precision to the response c of lambda_min to the quadruplet (zeros side): it is a limit of the computation (rounding, truncation), not an effect of the primes or of the powers. With directly evaluated psi it is 10^3 to 10^4 times lower than in the former computation for k <= 4, and it rises again at k = 8 (truncation X).",
+ "duration_s": 41
+}

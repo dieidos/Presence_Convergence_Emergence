@@ -1,0 +1,448 @@
+{
+  "arguments": [
+    "--zeta-heart",
+    "99",
+    "105",
+    "102",
+    "103",
+    "102",
+    "11",
+    "--cut-depth",
+    "0",
+    "--moments"
+  ],
+  "seconds": 363.149,
+  "exit": 0,
+  "output": {
+    "anchors": [
+      "102",
+      "103"
+    ],
+    "tolerance": "11",
+    "requested_radius": "11/16",
+    "attempts": [
+      {
+        "disk": {
+          "centre": [
+            "1/2",
+            "102"
+          ],
+          "radius": "11/16",
+          "pieces": 16384,
+          "prime_log_cutoff": 32,
+          "zero_count": 1,
+          "denominator": 1000,
+          "count_interval": [
+            734,
+            1266
+          ],
+          "mirror_stable": true,
+          "fixed_lower_bound": 1
+        },
+        "status": "missing_occurrences"
+      },
+      {
+        "window": {
+          "height_window": [
+            99,
+            105
+          ],
+          "zero_count": 2,
+          "pieces_per_edge": 1024,
+          "prime_log_cutoff": 32,
+          "denominator": 1000,
+          "count_interval": [
+            1474,
+            2526
+          ],
+          "first_centered": [
+            -401,
+            2488
+          ],
+          "second_centered": [
+            -166,
+            7052
+          ],
+          "discriminant": [
+            -6521,
+            18114
+          ],
+          "mirror_stable": true,
+          "moment_box": {
+            "scale": 1024,
+            "sum_re": [
+              -411,
+              2548
+            ],
+            "sum_im": [
+              -1481,
+              1481
+            ],
+            "delta_re": [
+              -8819,
+              20691
+            ],
+            "delta_im": [
+              -14739,
+              14739
+            ]
+          }
+        },
+        "anchors": [
+          "102",
+          "103"
+        ],
+        "source": "prime_moments",
+        "status": "both_retained",
+        "centre": "419929/4096",
+        "radius": "12165/4096",
+        "centre_error": "2959/2048",
+        "discriminant_bound": "20691/1024",
+        "outer_radii": [
+          "7151/2048",
+          "3531/1024"
+        ],
+        "squared_excess": "197815065/4194304"
+      },
+      {
+        "window": {
+          "height_window": [
+            99,
+            105
+          ],
+          "zero_count": 2,
+          "pieces_per_edge": 4096,
+          "prime_log_cutoff": 64,
+          "denominator": 1000,
+          "count_interval": [
+            1577,
+            2423
+          ],
+          "first_centered": [
+            -86,
+            2173
+          ],
+          "second_centered": [
+            736,
+            6149
+          ],
+          "discriminant": [
+            -3247,
+            14841
+          ],
+          "mirror_stable": true,
+          "moment_box": {
+            "scale": 1024,
+            "sum_re": [
+              -88,
+              2225
+            ],
+            "sum_im": [
+              -1158,
+              1158
+            ],
+            "delta_re": [
+              -4634,
+              16506
+            ],
+            "delta_im": [
+              -10569,
+              10569
+            ]
+          }
+        },
+        "anchors": [
+          "102",
+          "103"
+        ],
+        "source": "prime_moments",
+        "status": "both_retained",
+        "centre": "419929/4096",
+        "radius": "10537/4096",
+        "centre_error": "2313/2048",
+        "discriminant_bound": "8253/512",
+        "outer_radii": [
+          "6337/2048",
+          "781/256"
+        ],
+        "squared_excess": "154187921/4194304"
+      },
+      {
+        "window": {
+          "height_window": [
+            99,
+            105
+          ],
+          "zero_count": 2,
+          "pieces_per_edge": 16384,
+          "prime_log_cutoff": 64,
+          "denominator": 1000,
+          "count_interval": [
+            1902,
+            2098
+          ],
+          "first_centered": [
+            782,
+            1305
+          ],
+          "second_centered": [
+            2816,
+            4070
+          ],
+          "discriminant": [
+            3931,
+            7663
+          ],
+          "mirror_stable": true,
+          "moment_box": {
+            "scale": 1024,
+            "sum_re": [
+              801,
+              1336
+            ],
+            "sum_im": [
+              -268,
+              268
+            ],
+            "delta_re": [
+              3955,
+              7917
+            ],
+            "delta_im": [
+              -1981,
+              1981
+            ]
+          }
+        },
+        "anchors": [
+          "102",
+          "103"
+        ],
+        "source": "prime_moments",
+        "status": "both_retained",
+        "centre": "419929/4096",
+        "radius": "6231/4096",
+        "centre_error": "535/2048",
+        "discriminant_bound": "7917/1024",
+        "outer_radii": [
+          "523/256",
+          "4095/2048"
+        ],
+        "squared_excess": "64347537/4194304",
+        "height_gap_lower": "503/256",
+        "all_receipts_excess_lower": "510545/65536"
+      },
+      {
+        "window": {
+          "height_window": [
+            99,
+            105
+          ],
+          "zero_count": 2,
+          "pieces_per_edge": 65536,
+          "prime_log_cutoff": 64,
+          "denominator": 1000,
+          "count_interval": [
+            1976,
+            2024
+          ],
+          "first_centered": [
+            979,
+            1108
+          ],
+          "second_centered": [
+            3288,
+            3597
+          ],
+          "discriminant": [
+            5351,
+            6243
+          ],
+          "mirror_stable": true,
+          "moment_box": {
+            "scale": 1024,
+            "sum_re": [
+              1002,
+              1135
+            ],
+            "sum_im": [
+              -66,
+              66
+            ],
+            "delta_re": [
+              5475,
+              6397
+            ],
+            "delta_im": [
+              -461,
+              461
+            ]
+          }
+        },
+        "anchors": [
+          "102",
+          "103"
+        ],
+        "source": "prime_moments",
+        "status": "both_retained",
+        "centre": "419929/4096",
+        "radius": "5253/4096",
+        "centre_error": "133/2048",
+        "discriminant_bound": "6397/1024",
+        "outer_radii": [
+          "3695/2048",
+          "1803/1024"
+        ],
+        "squared_excess": "49110297/4194304",
+        "height_gap_lower": "2367/1024",
+        "all_receipts_excess_lower": "10450305/1048576"
+      },
+      {
+        "window": {
+          "height_window": [
+            99,
+            105
+          ],
+          "zero_count": 2,
+          "pieces_per_edge": 262144,
+          "prime_log_cutoff": 64,
+          "denominator": 1000,
+          "count_interval": [
+            1994,
+            2006
+          ],
+          "first_centered": [
+            1027,
+            1060
+          ],
+          "second_centered": [
+            3404,
+            3482
+          ],
+          "discriminant": [
+            5686,
+            5908
+          ],
+          "mirror_stable": true,
+          "moment_box": {
+            "scale": 1024,
+            "sum_re": [
+              1052,
+              1085
+            ],
+            "sum_im": [
+              -17,
+              17
+            ],
+            "delta_re": [
+              5822,
+              6050
+            ],
+            "delta_im": [
+              -114,
+              114
+            ]
+          }
+        },
+        "anchors": [
+          "102",
+          "103"
+        ],
+        "source": "prime_moments",
+        "status": "both_retained",
+        "centre": "419929/4096",
+        "radius": "5013/4096",
+        "centre_error": "33/2048",
+        "discriminant_bound": "3025/512",
+        "outer_radii": [
+          "3575/2048",
+          "1743/1024"
+        ],
+        "squared_excess": "45663417/4194304",
+        "height_gap_lower": "2441/1024",
+        "all_receipts_excess_lower": "10957649/1048576"
+      }
+    ],
+    "height_cuts": [],
+    "best": {
+      "window": {
+        "height_window": [
+          99,
+          105
+        ],
+        "zero_count": 2,
+        "pieces_per_edge": 262144,
+        "prime_log_cutoff": 64,
+        "denominator": 1000,
+        "count_interval": [
+          1994,
+          2006
+        ],
+        "first_centered": [
+          1027,
+          1060
+        ],
+        "second_centered": [
+          3404,
+          3482
+        ],
+        "discriminant": [
+          5686,
+          5908
+        ],
+        "mirror_stable": true,
+        "moment_box": {
+          "scale": 1024,
+          "sum_re": [
+            1052,
+            1085
+          ],
+          "sum_im": [
+            -17,
+            17
+          ],
+          "delta_re": [
+            5822,
+            6050
+          ],
+          "delta_im": [
+            -114,
+            114
+          ]
+        }
+      },
+      "anchors": [
+        "102",
+        "103"
+      ],
+      "source": "prime_moments",
+      "status": "both_retained",
+      "centre": "419929/4096",
+      "radius": "5013/4096",
+      "centre_error": "33/2048",
+      "discriminant_bound": "3025/512",
+      "outer_radii": [
+        "3575/2048",
+        "1743/1024"
+      ],
+      "squared_excess": "45663417/4194304",
+      "height_gap_lower": "2441/1024",
+      "all_receipts_excess_lower": "10957649/1048576"
+    },
+    "window": {
+      "height_window": [
+        99,
+        105
+      ],
+      "zero_count": 2,
+      "pieces_per_edge": 1024,
+      "prime_log_cutoff": 32,
+      "denominator": 1000,
+      "count_interval": [
+        1474,
+        2526
+      ]
+    },
+    "status": "certified"
+  }
+}

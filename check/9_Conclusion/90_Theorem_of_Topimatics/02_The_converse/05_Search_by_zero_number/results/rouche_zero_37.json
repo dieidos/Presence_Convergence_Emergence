@@ -1,0 +1,26 @@
+{
+  "request": {
+    "id": "rank37",
+    "sigma": "1/2",
+    "height": "465/4",
+    "radius": "1/4"
+  },
+  "state": "received",
+  "disk": {
+    "count": 1,
+    "arcs": 256,
+    "margin_floor_2p30": 53678395
+  },
+  "envelope": {
+    "count": 1,
+    "arcs": 256,
+    "margin_floor_2p30": 53678395,
+    "sigma": "1/2",
+    "height": "465/4",
+    "radius": "1/4"
+  },
+  "symmetry": "s -> 1-conj(s)",
+  "precision_bits": 128,
+  "N": 64,
+  "order": 8
+}

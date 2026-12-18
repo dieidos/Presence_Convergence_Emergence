@@ -1,0 +1,20 @@
+{
+  "precision_bits": 128,
+  "N": 64,
+  "order": 8,
+  "zero_number": 47,
+  "contours": {
+    "136..140": {
+      "count": 2,
+      "nodes": 322
+    },
+    "139..140": {
+      "count": 1,
+      "nodes": 228
+    }
+  },
+  "neighbour_zero_number": 48,
+  "requested_copy": 0,
+  "zero_order": 1,
+  "copy_1": "absent"
+}

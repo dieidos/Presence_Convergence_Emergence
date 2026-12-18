@@ -1,0 +1,268 @@
+{
+  "arguments": [
+    "zero_check.py",
+    "requests.json"
+  ],
+  "exit": 0,
+  "seconds": 0.439,
+  "identical_to_archive": true,
+  "output": {
+    "precision_bits": 160,
+    "python_flint": "0.9.0",
+    "results": [
+      {
+        "id": "disk_2533_25",
+        "disk": {
+          "sigma": "9/16",
+          "height": "2533/25",
+          "radius": "1/8",
+          "band": [
+            "20039/200",
+            "20489/200"
+          ],
+          "N_at_bounds": [
+            29,
+            30
+          ],
+          "candidates": [
+            {
+              "index": 30,
+              "ordinate": "[101.3178510057313912288 +/- 1.46e-20]",
+              "distance": "[0.06253693449767515864981 +/- 3.17e-24]",
+              "inside": true
+            }
+          ],
+          "count": 1
+        },
+        "envelope": {
+          "sigma": "1/2",
+          "height": "2533/25",
+          "radius": "1/4",
+          "band": [
+            "10007/100",
+            "10257/100"
+          ],
+          "N_at_bounds": [
+            29,
+            30
+          ],
+          "candidates": [
+            {
+              "index": 30,
+              "ordinate": "[101.3178510057313912288 +/- 1.46e-20]",
+              "distance": "[0.002148994268608771214552 +/- 5.98e-26]",
+              "inside": true
+            }
+          ],
+          "count": 1
+        }
+      },
+      {
+        "id": "control_height_20",
+        "disk": {
+          "sigma": "1/2",
+          "height": "20",
+          "radius": "1/8",
+          "band": [
+            "151/8",
+            "169/8"
+          ],
+          "N_at_bounds": [
+            1,
+            2
+          ],
+          "candidates": [
+            {
+              "index": 2,
+              "ordinate": "[21.02203963877155499263 +/- 1.53e-21]",
+              "distance": "[1.022039638771554992628 +/- 4.80e-22]",
+              "inside": false
+            }
+          ],
+          "count": 0
+        },
+        "envelope": {
+          "sigma": "1/2",
+          "height": "20",
+          "radius": "1/8",
+          "band": [
+            "151/8",
+            "169/8"
+          ],
+          "N_at_bounds": [
+            1,
+            2
+          ],
+          "candidates": [
+            {
+              "index": 2,
+              "ordinate": "[21.02203963877155499263 +/- 1.53e-21]",
+              "distance": "[1.022039638771554992628 +/- 4.80e-22]",
+              "inside": false
+            }
+          ],
+          "count": 0
+        }
+      },
+      {
+        "id": "request_113_8",
+        "disk": {
+          "sigma": "1/2",
+          "height": "113/8",
+          "radius": "1/8",
+          "band": [
+            "13",
+            "61/4"
+          ],
+          "N_at_bounds": [
+            0,
+            1
+          ],
+          "candidates": [
+            {
+              "index": 1,
+              "ordinate": "[14.13472514173469379046 +/- 2.75e-21]",
+              "distance": "[0.009725141734693790457252 +/- 1.67e-26]",
+              "inside": true
+            }
+          ],
+          "count": 1
+        },
+        "envelope": {
+          "sigma": "1/2",
+          "height": "113/8",
+          "radius": "1/8",
+          "band": [
+            "13",
+            "61/4"
+          ],
+          "N_at_bounds": [
+            0,
+            1
+          ],
+          "candidates": [
+            {
+              "index": 1,
+              "ordinate": "[14.13472514173469379046 +/- 2.75e-21]",
+              "distance": "[0.009725141734693790457252 +/- 1.67e-26]",
+              "inside": true
+            }
+          ],
+          "count": 1
+        }
+      },
+      {
+        "id": "request_337_16",
+        "disk": {
+          "sigma": "17/32",
+          "height": "337/16",
+          "radius": "3/32",
+          "band": [
+            "639/32",
+            "709/32"
+          ],
+          "N_at_bounds": [
+            1,
+            2
+          ],
+          "candidates": [
+            {
+              "index": 2,
+              "ordinate": "[21.02203963877155499263 +/- 1.53e-21]",
+              "distance": "[0.05112341274539734779800 +/- 2.20e-24]",
+              "inside": true
+            }
+          ],
+          "count": 1
+        },
+        "envelope": {
+          "sigma": "1/2",
+          "height": "337/16",
+          "radius": "1/8",
+          "band": [
+            "319/16",
+            "355/16"
+          ],
+          "N_at_bounds": [
+            1,
+            2
+          ],
+          "candidates": [
+            {
+              "index": 2,
+              "ordinate": "[21.02203963877155499263 +/- 1.53e-21]",
+              "distance": "[0.04046036122844500737152 +/- 4.07e-25]",
+              "inside": true
+            }
+          ],
+          "count": 1
+        }
+      },
+      {
+        "id": "wide_designation_control",
+        "disk": {
+          "sigma": "1/2",
+          "height": "18",
+          "radius": "5",
+          "band": [
+            "12",
+            "24"
+          ],
+          "N_at_bounds": [
+            0,
+            2
+          ],
+          "candidates": [
+            {
+              "index": 1,
+              "ordinate": "[14.13472514173469379046 +/- 2.75e-21]",
+              "distance": "[3.865274858265306209543 +/- 2.53e-22]",
+              "inside": true
+            },
+            {
+              "index": 2,
+              "ordinate": "[21.02203963877155499263 +/- 1.53e-21]",
+              "distance": "[3.022039638771554992628 +/- 4.80e-22]",
+              "inside": true
+            }
+          ],
+          "count": 2
+        },
+        "envelope": {
+          "sigma": "1/2",
+          "height": "18",
+          "radius": "8",
+          "band": [
+            "9",
+            "27"
+          ],
+          "N_at_bounds": [
+            0,
+            3
+          ],
+          "candidates": [
+            {
+              "index": 1,
+              "ordinate": "[14.13472514173469379046 +/- 2.75e-21]",
+              "distance": "[3.865274858265306209543 +/- 2.53e-22]",
+              "inside": true
+            },
+            {
+              "index": 2,
+              "ordinate": "[21.02203963877155499263 +/- 1.53e-21]",
+              "distance": "[3.022039638771554992628 +/- 4.80e-22]",
+              "inside": true
+            },
+            {
+              "index": 3,
+              "ordinate": "[25.01085758014568876321 +/- 3.80e-21]",
+              "distance": "[7.010857580145688763214 +/- 2.10e-22]",
+              "inside": true
+            }
+          ],
+          "count": 3
+        }
+      }
+    ]
+  }
+}

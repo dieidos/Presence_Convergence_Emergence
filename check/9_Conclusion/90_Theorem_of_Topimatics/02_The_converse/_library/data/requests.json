@@ -1,0 +1,32 @@
+[
+  {
+    "id": "disk_2533_25",
+    "sigma": "9/16",
+    "height": "2533/25",
+    "radius": "1/8"
+  },
+  {
+    "id": "control_height_20",
+    "sigma": "1/2",
+    "height": "20",
+    "radius": "1/8"
+  },
+  {
+    "id": "request_113_8",
+    "sigma": "1/2",
+    "height": "113/8",
+    "radius": "1/8"
+  },
+  {
+    "id": "request_337_16",
+    "sigma": "17/32",
+    "height": "337/16",
+    "radius": "3/32"
+  },
+  {
+    "id": "wide_designation_control",
+    "sigma": "1/2",
+    "height": "18",
+    "radius": "5"
+  }
+]

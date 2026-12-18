@@ -1,0 +1,6 @@
+{"file": "KB_zero_001_f_prime_bytes", "ok": true, "seconds": 392.7}
+{"file": "KB_zero_001_f_prime_s0", "ok": true, "seconds": 201.9}
+{"file": "KB_zero_001_f_prime", "ok": true, "seconds": 54.7}
+{"piece": "zero_001_f_prime.bin", "function": "f'", "panels": 64, "N": 32, "m": 18, "K": 8, "slice": 16, "slices": 4, "accepted": true, "seconds": 649.3, "slowest_file": 392.7, "bytes_check": "bytes of the statement = bytes of the file (5710)", "axioms": "[propext, Classical.choice, Quot.sound]"}
+failures = 0
+{"pieces": 1, "panels": 64, "pieces_accepted": 1, "failures": 0, "not_run": 0}

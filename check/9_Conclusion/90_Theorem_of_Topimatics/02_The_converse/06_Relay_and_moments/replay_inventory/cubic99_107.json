@@ -1,0 +1,53 @@
+{
+  "arguments": [
+    "--moment-block",
+    "99",
+    "107",
+    "3",
+    "--newton-roots"
+  ],
+  "seconds": 150.787,
+  "exit": 0,
+  "output": {
+    "height_window": [
+      99,
+      107
+    ],
+    "zero_count": 3,
+    "pieces_per_edge": 262144,
+    "prime_log_cutoff": 64,
+    "coefficients_1000": [
+      [
+        1000,
+        1000
+      ],
+      [
+        -381,
+        -364
+      ],
+      [
+        -229,
+        -216
+      ],
+      [
+        41,
+        53
+      ]
+    ],
+    "real_brackets": [
+      [
+        "-7/16",
+        "-3/8"
+      ],
+      [
+        "1/8",
+        "1/4"
+      ],
+      [
+        "9/16",
+        "11/16"
+      ]
+    ],
+    "status": "all_real_simple"
+  }
+}

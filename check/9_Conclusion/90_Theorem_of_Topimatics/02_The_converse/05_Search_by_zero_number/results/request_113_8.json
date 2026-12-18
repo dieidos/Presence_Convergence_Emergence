@@ -1,0 +1,26 @@
+{
+  "request": {
+    "id": "request_113_8",
+    "sigma": "1/2",
+    "height": "113/8",
+    "radius": "1/8"
+  },
+  "state": "received",
+  "disk": {
+    "count": 1,
+    "arcs": 1024,
+    "margin_floor_2p30": 64410311
+  },
+  "envelope": {
+    "count": 1,
+    "arcs": 1024,
+    "margin_floor_2p30": 64410311,
+    "sigma": "1/2",
+    "height": "113/8",
+    "radius": "1/8"
+  },
+  "symmetry": "s -> 1-conj(s)",
+  "precision_bits": 128,
+  "N": 64,
+  "order": 8
+}

@@ -1,0 +1,7 @@
+proof/.lake/
+check/_work/
+__pycache__/
+*.pyc
+.venv/
+out/
+my_level.json

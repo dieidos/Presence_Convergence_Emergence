@@ -1,0 +1,565 @@
+{
+  "demande_externe": {
+    "rang_absolu": 47,
+    "demande": "Produire depuis les premiers le point désigné et le reçu de la copie 0 ; vérifier la demande de copie 1. Fournir si possible un bloc stable de plusieurs occurrences et le reçu du seul rang restant.",
+    "donnees_de_localisation_fournies": []
+  },
+  "sha256_demande": "88fcfdddd568c0474a6876d10f5367f03ac15ba060c3da02161763e4c7392092",
+  "entree_commune": {
+    "sha256": "aae7899e1351dd2da49a7068c99dfea046f0ee54ac3260020c54cbcf9ee268c3",
+    "bloc": {
+      "hauteurs": [
+        "136",
+        "140"
+      ],
+      "abscisses": [
+        "-1/4",
+        "5/4"
+      ],
+      "N_bas": 46,
+      "N_haut": 48,
+      "compte": 2,
+      "rangs": [
+        47,
+        48
+      ],
+      "stable": true
+    },
+    "temoins": [
+      {
+        "rang": 48,
+        "indice_copie": 0,
+        "hauteurs": [
+          "139",
+          "140"
+        ],
+        "compte": 1,
+        "fixe": true
+      }
+    ]
+  },
+  "emissions": {
+    "0": {
+      "empreinte_entree": "2a469e6969f350ab57dd8f15ff4192e2ced96710cd54f142e34a47516d0ea795",
+      "empreintes": {
+        "bloc": "b215d30f27e96996d2ed9771cb5432ff6c393d0cb6b8251604604beacda20828",
+        "temoins": "d7aa39a6139ee552016c5f582f604178d1a3097b9ba7f40154921d6bfc71596c"
+      },
+      "mandat": {
+        "copie": 0,
+        "demandeur": "Lean",
+        "rang": 47
+      }
+    },
+    "1": {
+      "empreinte_entree": "2a469e6969f350ab57dd8f15ff4192e2ced96710cd54f142e34a47516d0ea795",
+      "empreintes": {
+        "bloc": "05f85670df10abd81ce9f81fcb1c64f910132f8f19c4bee8112fd2f87d765d79",
+        "temoins": "792e7764b5435de1850b7d64bda71934dc138be534ed63185c7c000e8327acff"
+      },
+      "mandat": {
+        "copie": 1,
+        "demandeur": "Lean",
+        "rang": 47
+      }
+    }
+  },
+  "receptions": {
+    "0": {
+      "annonce": {
+        "bloc": {
+          "N_bas": 46,
+          "N_haut": 48,
+          "abscisses": [
+            "-1/4",
+            "5/4"
+          ],
+          "compte": 2,
+          "hauteurs": [
+            "136",
+            "140"
+          ],
+          "rangs": [
+            47,
+            48
+          ],
+          "stable": true
+        },
+        "decision": {
+          "base_copie": 0,
+          "compte_bloc": 2,
+          "compte_restant": 1,
+          "copie_existe": true,
+          "etat": "copie_accueillie",
+          "mandat": {
+            "copie": 0,
+            "demandeur": "Lean",
+            "rang": 47
+          },
+          "occurrences_benies_apres": [
+            47,
+            48
+          ],
+          "ordre": 1,
+          "rang_restant": 47,
+          "temoin_deja_fixe": 48
+        },
+        "sources": {
+          "bloc": "b215d30f27e96996d2ed9771cb5432ff6c393d0cb6b8251604604beacda20828",
+          "temoins": "d7aa39a6139ee552016c5f582f604178d1a3097b9ba7f40154921d6bfc71596c"
+        },
+        "stade": "annonce_conditionnelle",
+        "temoins": [
+          {
+            "compte": 1,
+            "fixe": true,
+            "hauteurs": [
+              "139",
+              "140"
+            ],
+            "indice_copie": 0,
+            "rang": 48
+          }
+        ]
+      },
+      "idee_apres_rappel": [
+        -1.0,
+        0.800000011920929,
+        0.4000000059604645,
+        0.0,
+        0.0
+      ],
+      "rime_vers_rire": [
+        [
+          -1.0,
+          1.0,
+          -1.0,
+          1.0,
+          -1.0
+        ],
+        [
+          -1.0,
+          1.0,
+          1.0,
+          -1.0,
+          -1.0
+        ]
+      ],
+      "sceau_verifie": true,
+      "sha256_annonce": "dc19f1f41aeda51dc4e08d0d67360f495166f5991b29d6bfa23918eb48aa3b5a"
+    },
+    "1": {
+      "annonce": {
+        "bloc": {
+          "N_bas": 46,
+          "N_haut": 48,
+          "abscisses": [
+            "-1/4",
+            "5/4"
+          ],
+          "compte": 2,
+          "hauteurs": [
+            "136",
+            "140"
+          ],
+          "rangs": [
+            47,
+            48
+          ],
+          "stable": true
+        },
+        "decision": {
+          "base_copie": 0,
+          "compte_bloc": 2,
+          "compte_restant": 1,
+          "copie_existe": false,
+          "etat": "copie_absente",
+          "mandat": {
+            "copie": 1,
+            "demandeur": "Lean",
+            "rang": 47
+          },
+          "occurrences_benies_apres": [
+            48
+          ],
+          "ordre": 1,
+          "rang_restant": 47,
+          "temoin_deja_fixe": 48
+        },
+        "sources": {
+          "bloc": "05f85670df10abd81ce9f81fcb1c64f910132f8f19c4bee8112fd2f87d765d79",
+          "temoins": "792e7764b5435de1850b7d64bda71934dc138be534ed63185c7c000e8327acff"
+        },
+        "stade": "annonce_conditionnelle",
+        "temoins": [
+          {
+            "compte": 1,
+            "fixe": true,
+            "hauteurs": [
+              "139",
+              "140"
+            ],
+            "indice_copie": 0,
+            "rang": 48
+          }
+        ]
+      },
+      "idee_apres_rappel": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rime_vers_rire": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          -1.0
+        ],
+        [
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0
+        ]
+      ],
+      "sceau_verifie": true,
+      "sha256_annonce": "0890265eed4720bae5dce7e07f92a855dd5f345f585454e4e20fa45c075038ff"
+    }
+  },
+  "controles_refuses": {
+    "autre_rang": "refus_mandat",
+    "autre_copie": "refus_mandat",
+    "temoin_ampute_actes_intacts": "refus_temoin_indispensable",
+    "autre_rang_actes_intacts": "refus_rang_residuel",
+    "singleton_faux_actes_intacts": "refus_recalcul_temoin"
+  },
+  "faux_singleton": {
+    "source": {
+      "bloc": "b215d30f27e96996d2ed9771cb5432ff6c393d0cb6b8251604604beacda20828",
+      "temoins": "15fda32454ab3b4883b42ce7465719702b249275c4fa345f19f682c0b573ae7b"
+    },
+    "temoin": {
+      "rang": 48,
+      "indice_copie": 0,
+      "hauteurs": [
+        "138",
+        "140"
+      ],
+      "compte": 1,
+      "fixe": true
+    },
+    "annonce_conditionnelle": "6bcc158fe0f1962309749b6767d68187d0b9c8b11a622226882faee3cf771c61",
+    "acte_final_cree": false
+  },
+  "actes_finaux": {
+    "0": {
+      "recu": {
+        "bornes_recomptees": {
+          "ancre": [
+            "20",
+            "138"
+          ],
+          "bits": 384,
+          "comptes": [
+            {
+              "N": 46,
+              "T": "136",
+              "boule_du_compte": "[46.0000 +/- 1.45e-5]",
+              "erreur_du_jet": "[0.00214676839068 +/- 3.02e-15]",
+              "segments_sans_zero": [
+                [
+                  "2",
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "N": 47,
+              "T": "139",
+              "boule_du_compte": "[47.0000 +/- 1.95e-5]",
+              "erreur_du_jet": "[0.00132789641428 +/- 1.66e-15]",
+              "segments_sans_zero": [
+                [
+                  "2",
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "N": 48,
+              "T": "140",
+              "boule_du_compte": "[48.0000 +/- 3.98e-5]",
+              "erreur_du_jet": "[0.00214676839068 +/- 3.02e-15]",
+              "segments_sans_zero": [
+                [
+                  "2",
+                  "1/2"
+                ]
+              ]
+            }
+          ],
+          "coupure": 200000,
+          "degre": 120,
+          "puissances_premieres": 18120,
+          "queue_log": "[4.67904777018e-55 +/- 3.71e-67]"
+        },
+        "decision": {
+          "base_copie": 0,
+          "compte_bloc": 2,
+          "compte_restant": 1,
+          "copie_existe": true,
+          "etat": "copie_accueillie",
+          "mandat": {
+            "copie": 0,
+            "demandeur": "Lean",
+            "rang": 47
+          },
+          "occurrences_benies_apres": [
+            47,
+            48
+          ],
+          "ordre": 1,
+          "rang_restant": 47,
+          "temoin_deja_fixe": 48
+        },
+        "rang_depuis_les_premiers": {
+          "ancre": [
+            "20",
+            "139"
+          ],
+          "bits": 384,
+          "bloc_stable": [
+            138,
+            140
+          ],
+          "comptes": [
+            {
+              "N": 47,
+              "T": "139",
+              "boule_du_compte": "[47.0000 +/- 1.81e-5]",
+              "erreur_du_jet": "[0.00123669359026 +/- 3.42e-15]",
+              "segments_sans_zero": [
+                [
+                  "2",
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "N": 48,
+              "T": "140",
+              "boule_du_compte": "[48.0000 +/- 2.71e-5]",
+              "erreur_du_jet": "[0.00145265134902 +/- 4.19e-15]",
+              "segments_sans_zero": [
+                [
+                  "2",
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "N": 46,
+              "T": "138",
+              "boule_du_compte": "[46.0000 +/- 4.14e-5]",
+              "erreur_du_jet": "[0.00145265134902 +/- 4.19e-15]",
+              "segments_sans_zero": [
+                [
+                  "2",
+                  "5/4"
+                ],
+                [
+                  "5/4",
+                  "1/2"
+                ]
+              ]
+            }
+          ],
+          "coupure": 200000,
+          "degre": 120,
+          "etat": "accueillie",
+          "puissances_premieres": 18120,
+          "queue_log": "[4.67904777018e-55 +/- 3.71e-67]",
+          "rang_impose": 47,
+          "reste_demande": [
+            138,
+            139
+          ],
+          "voisin_fixe": [
+            139,
+            140
+          ]
+        },
+        "sha256_annonce": "dc19f1f41aeda51dc4e08d0d67360f495166f5991b29d6bfa23918eb48aa3b5a",
+        "stade": "recu_valide"
+      },
+      "sha256_acte_final": "c6c59229c1a285847fe448c181e0f828c5d7684d04dba062676e0eda93521a67"
+    },
+    "1": {
+      "recu": {
+        "bornes_recomptees": {
+          "ancre": [
+            "20",
+            "138"
+          ],
+          "bits": 384,
+          "comptes": [
+            {
+              "N": 46,
+              "T": "136",
+              "boule_du_compte": "[46.0000 +/- 1.45e-5]",
+              "erreur_du_jet": "[0.00214676839068 +/- 3.02e-15]",
+              "segments_sans_zero": [
+                [
+                  "2",
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "N": 47,
+              "T": "139",
+              "boule_du_compte": "[47.0000 +/- 1.95e-5]",
+              "erreur_du_jet": "[0.00132789641428 +/- 1.66e-15]",
+              "segments_sans_zero": [
+                [
+                  "2",
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "N": 48,
+              "T": "140",
+              "boule_du_compte": "[48.0000 +/- 3.98e-5]",
+              "erreur_du_jet": "[0.00214676839068 +/- 3.02e-15]",
+              "segments_sans_zero": [
+                [
+                  "2",
+                  "1/2"
+                ]
+              ]
+            }
+          ],
+          "coupure": 200000,
+          "degre": 120,
+          "puissances_premieres": 18120,
+          "queue_log": "[4.67904777018e-55 +/- 3.71e-67]"
+        },
+        "decision": {
+          "base_copie": 0,
+          "compte_bloc": 2,
+          "compte_restant": 1,
+          "copie_existe": false,
+          "etat": "copie_absente",
+          "mandat": {
+            "copie": 1,
+            "demandeur": "Lean",
+            "rang": 47
+          },
+          "occurrences_benies_apres": [
+            48
+          ],
+          "ordre": 1,
+          "rang_restant": 47,
+          "temoin_deja_fixe": 48
+        },
+        "rang_depuis_les_premiers": {
+          "ancre": [
+            "20",
+            "139"
+          ],
+          "bits": 384,
+          "bloc_stable": [
+            138,
+            140
+          ],
+          "comptes": [
+            {
+              "N": 47,
+              "T": "139",
+              "boule_du_compte": "[47.0000 +/- 1.81e-5]",
+              "erreur_du_jet": "[0.00123669359026 +/- 3.42e-15]",
+              "segments_sans_zero": [
+                [
+                  "2",
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "N": 48,
+              "T": "140",
+              "boule_du_compte": "[48.0000 +/- 2.71e-5]",
+              "erreur_du_jet": "[0.00145265134902 +/- 4.19e-15]",
+              "segments_sans_zero": [
+                [
+                  "2",
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "N": 46,
+              "T": "138",
+              "boule_du_compte": "[46.0000 +/- 4.14e-5]",
+              "erreur_du_jet": "[0.00145265134902 +/- 4.19e-15]",
+              "segments_sans_zero": [
+                [
+                  "2",
+                  "5/4"
+                ],
+                [
+                  "5/4",
+                  "1/2"
+                ]
+              ]
+            }
+          ],
+          "coupure": 200000,
+          "degre": 120,
+          "etat": "accueillie",
+          "puissances_premieres": 18120,
+          "queue_log": "[4.67904777018e-55 +/- 3.71e-67]",
+          "rang_impose": 47,
+          "reste_demande": [
+            138,
+            139
+          ],
+          "voisin_fixe": [
+            139,
+            140
+          ]
+        },
+        "sha256_annonce": "0890265eed4720bae5dce7e07f92a855dd5f345f585454e4e20fa45c075038ff",
+        "stade": "recu_valide"
+      },
+      "sha256_acte_final": "85976750920a2c7acfac3e5af14b358535ed7d95ed3908da9ba2b34c4924ebb6"
+    }
+  },
+  "empreintes_avant_controle_independant": {
+    "0": "dc19f1f41aeda51dc4e08d0d67360f495166f5991b29d6bfa23918eb48aa3b5a",
+    "1": "0890265eed4720bae5dce7e07f92a855dd5f345f585454e4e20fa45c075038ff"
+  },
+  "controle_apres_annonce": {
+    "programme": "compte_horizontal_euler.py --rang",
+    "argument": 47,
+    "comptes": {
+      "139": 47,
+      "140": 48,
+      "138": 46
+    },
+    "intervalle_du_reste": [
+      138,
+      139
+    ],
+    "donneur": [
+      139,
+      140
+    ]
+  }
+}

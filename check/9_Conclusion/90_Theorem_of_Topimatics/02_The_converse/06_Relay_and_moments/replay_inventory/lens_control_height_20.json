@@ -1,0 +1,23 @@
+{
+  "arguments": [
+    "lens.py",
+    "control_height_20"
+  ],
+  "exit": 0,
+  "seconds": 0.337,
+  "identical_to_archive": true,
+  "output": {
+    "request": {
+      "id": "control_height_20",
+      "sigma": "1/2",
+      "height": "20",
+      "radius": "1/8"
+    },
+    "disk": {
+      "count": 0,
+      "arcs": 64,
+      "margin_floor_2p30": 603446959
+    },
+    "fixity": "no_occurrence"
+  }
+}

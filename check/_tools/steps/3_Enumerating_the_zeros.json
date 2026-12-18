@@ -1,0 +1,98 @@
+{
+ "steps": [
+  {
+   "id": "compare_two_worlds",
+   "what": "Figure 7 (\u00a7 3, T16 \u2192 T1): the same value out and back, compared in the two worlds (compare_two_worlds.py)",
+   "group": "fast",
+   "cwd": "check/3_Enumerating_the_zeros/01_The_same_value_out_and_back",
+   "run": [
+    "python",
+    "compare_two_worlds.py"
+   ],
+   "produces": [
+    "results/compare_two_worlds.json"
+   ],
+   "expected": [
+    {
+     "label": "t0 = 20.5: gap between the two readings of the real world, shown as 5.5e-8",
+     "from": {
+      "json": "results/compare_two_worlds.json",
+      "path": "tests/0/gap"
+     },
+     "check": {
+      "close": [
+       5.5e-08,
+       5e-10
+      ]
+     }
+    },
+    {
+     "label": "t0 = 55: gap, shown as 8.3e-10",
+     "from": {
+      "json": "results/compare_two_worlds.json",
+      "path": "tests/1/gap"
+     },
+     "check": {
+      "close": [
+       8.3e-10,
+       5e-12
+      ]
+     }
+    },
+    {
+     "label": "t0 = 100.5: gap, shown as 1.1e-10",
+     "from": {
+      "json": "results/compare_two_worlds.json",
+      "path": "tests/2/gap"
+     },
+     "check": {
+      "close": [
+       1.1e-10,
+       5e-12
+      ]
+     }
+    },
+    {
+     "label": "t0 = 20.5: planted world read by its zeros, shown as -0.099",
+     "from": {
+      "json": "results/compare_two_worlds.json",
+      "path": "tests/0/planted_zeros"
+     },
+     "check": {
+      "close": [
+       -0.099,
+       0.0005
+      ]
+     }
+    },
+    {
+     "label": "t0 = 55: planted world, shown as -0.047",
+     "from": {
+      "json": "results/compare_two_worlds.json",
+      "path": "tests/1/planted_zeros"
+     },
+     "check": {
+      "close": [
+       -0.047,
+       0.0005
+      ]
+     }
+    },
+    {
+     "label": "t0 = 100.5: planted world, shown as -0.013",
+     "from": {
+      "json": "results/compare_two_worlds.json",
+      "path": "tests/2/planted_zeros"
+     },
+     "check": {
+      "close": [
+       -0.013,
+       0.0005
+      ]
+     }
+    }
+   ],
+   "timeout": 180
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+  "arguments": [
+    "certify_cell_by_euler.py",
+    "465/4",
+    "1/2,465/4,1/4"
+  ],
+  "exit": 0,
+  "seconds": 9.603,
+  "identical_to_archive": true,
+  "output": {
+    "anchor": [
+      "20",
+      "465/4"
+    ],
+    "degree": 120,
+    "cutoff": 200000,
+    "bits": 384,
+    "prime_powers": 18120,
+    "psi_at_cutoff": "[200026.938798 +/- 2.94e-7]",
+    "log_tail": "[4.67904777018e-55 +/- 3.71e-67]",
+    "disks": [
+      {
+        "request": {
+          "center": [
+            "1/2",
+            "465/4"
+          ],
+          "radius": "1/4",
+          "count_with_multiplicity": 1,
+          "count_zero_margin": "[-126.841658589 +/- 4.64e-10]",
+          "count_one_margin": "[39.5931070138 +/- 2.14e-11]",
+          "euler_error": "[1.0959477e-11 +/- 1.96e-19]",
+          "taylor_error": "[0.00067625469 +/- 3.15e-12]"
+        },
+        "generated_cover": {
+          "center": [
+            "1/2",
+            "465/4"
+          ],
+          "radius": "1/4",
+          "count_with_multiplicity": 1,
+          "count_zero_margin": "[-126.841658589 +/- 4.64e-10]",
+          "count_one_margin": "[39.5931070138 +/- 2.14e-11]",
+          "euler_error": "[1.0959477e-11 +/- 1.96e-19]",
+          "taylor_error": "[0.00067625469 +/- 3.15e-12]"
+        },
+        "chord_signs": [
+          1,
+          -1
+        ],
+        "chord_verdict": "fixed",
+        "verdict": "fixed"
+      }
+    ]
+  }
+}

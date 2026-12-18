@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="1000" height="380" role="img" aria-labelledby="t d">
+<title id="t">One deposit, three parts, the sections of the article</title>
+<desc id="d">paper/ says: the article in English and in French, its figures and its LaTeX sources. proof/ proves: the Lean 4 formalisation, with Mathlib, over the 33 objects of the Topimatics diagram. check/ recomputes: one folder per statement, run at the levels short, medium and long. The three parts follow the sections of the article, from the framework to the conclusion: section 1 is in paper/ and proof/ only, section 3 in paper/ and check/ only.</desc>
+<rect width="1000" height="380" rx="18" fill="#FAF8FB"/>
+<defs><marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5C5364"/></marker><marker id="mp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6B4A88"/></marker><marker id="mb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2F4E85"/></marker><marker id="ma" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7A5A00"/></marker><marker id="mv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3C6B2A"/></marker></defs>
+<text x="40" y="38" text-anchor="start" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#241A2E">One deposit, three parts, the sections of the article</text>
+<rect x="40" y="64" width="280" height="110" rx="14" fill="#FFFFFF" stroke="#E3DCE9" stroke-width="1.5"/>
+<path d="M54 64 H306" stroke="#6B4A88" stroke-width="5" stroke-linecap="round"/>
+<text x="180.0" y="90" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#6B4A88">PAPER/ · SAYS</text>
+<text x="180.0" y="119" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="19" font-weight="600" fill="#241A2E">The article</text>
+<text x="180.0" y="142" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5C5364">English and French</text>
+<text x="180.0" y="159" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5C5364">figures, LaTeX sources</text>
+<rect x="360" y="64" width="280" height="110" rx="14" fill="#FFFFFF" stroke="#E3DCE9" stroke-width="1.5"/>
+<path d="M374 64 H626" stroke="#2F4E85" stroke-width="5" stroke-linecap="round"/>
+<text x="500.0" y="90" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#2F4E85">PROOF/ · PROVES</text>
+<text x="500.0" y="119" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="19" font-weight="600" fill="#241A2E">Lean 4</text>
+<text x="500.0" y="142" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5C5364">Lean 4.29.1, Mathlib</text>
+<text x="500.0" y="159" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5C5364">33 objects of the diagram</text>
+<rect x="680" y="64" width="280" height="110" rx="14" fill="#FFFFFF" stroke="#E3DCE9" stroke-width="1.5"/>
+<path d="M694 64 H946" stroke="#7A5A00" stroke-width="5" stroke-linecap="round"/>
+<text x="820.0" y="90" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#7A5A00">CHECK/ · RECOMPUTES</text>
+<text x="820.0" y="119" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="19" font-weight="600" fill="#241A2E">The replay</text>
+<text x="820.0" y="142" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5C5364">one folder per statement</text>
+<text x="820.0" y="159" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5C5364">levels short, medium, long</text>
+<path d="M320 119 H352" stroke="#6B4A88" stroke-width="2.4" fill="none" marker-end="url(#mp)"/>
+<path d="M640 119 H672" stroke="#2F4E85" stroke-width="2.4" fill="none" marker-end="url(#mb)"/>
+<path d="M180 174 V214" stroke="#5C5364" stroke-width="2.4" fill="none"/>
+<path d="M500 174 V214" stroke="#5C5364" stroke-width="2.4" fill="none"/>
+<path d="M820 174 V214" stroke="#5C5364" stroke-width="2.4" fill="none"/>
+<path d="M180 214 H820" stroke="#5C5364" stroke-width="2.4" fill="none"/>
+<path d="M500 214 V262" stroke="#3C6B2A" stroke-width="2.4" fill="none" marker-end="url(#mv)"/>
+<text x="500" y="292" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#3C6B2A">THE SECTIONS OF THE ARTICLE</text>
+<rect x="104.7" y="326" width="95.4" height="24" rx="12" fill="#EEF5EA" stroke="#3C6B2A" stroke-width="1"/>
+<text x="152.4" y="342" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="600" fill="#3C6B2A">1 Framework</text>
+<rect x="210.1" y="326" width="95.4" height="24" rx="12" fill="#EEF5EA" stroke="#3C6B2A" stroke-width="1"/>
+<text x="257.8" y="342" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="600" fill="#3C6B2A">2 Emergence</text>
+<rect x="315.5" y="326" width="65.8" height="24" rx="12" fill="#EEF5EA" stroke="#3C6B2A" stroke-width="1"/>
+<text x="348.4" y="342" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="600" fill="#3C6B2A">3 Zeros</text>
+<rect x="391.3" y="326" width="65.8" height="24" rx="12" fill="#EEF5EA" stroke="#3C6B2A" stroke-width="1"/>
+<text x="424.2" y="342" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="600" fill="#3C6B2A">4 Entry</text>
+<rect x="467.1" y="326" width="80.6" height="24" rx="12" fill="#EEF5EA" stroke="#3C6B2A" stroke-width="1"/>
+<text x="507.40000000000003" y="342" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="600" fill="#3C6B2A">5 P cycle</text>
+<rect x="557.7" y="326" width="80.6" height="24" rx="12" fill="#EEF5EA" stroke="#3C6B2A" stroke-width="1"/>
+<text x="598.0" y="342" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="600" fill="#3C6B2A">6 C cycle</text>
+<rect x="648.3" y="326" width="80.6" height="24" rx="12" fill="#EEF5EA" stroke="#3C6B2A" stroke-width="1"/>
+<text x="688.5999999999999" y="342" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="600" fill="#3C6B2A">7 E cycle</text>
+<rect x="738.9" y="326" width="43.6" height="24" rx="12" fill="#EEF5EA" stroke="#3C6B2A" stroke-width="1"/>
+<text x="760.6999999999999" y="342" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="600" fill="#3C6B2A">8 AF</text>
+<rect x="792.5" y="326" width="102.8" height="24" rx="12" fill="#EEF5EA" stroke="#3C6B2A" stroke-width="1"/>
+<text x="843.9" y="342" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="600" fill="#3C6B2A">9 Conclusion</text>
+<text x="152.4" y="370" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" fill="#5C5364">paper/ + proof/</text>
+<text x="348.4" y="370" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" fill="#5C5364">paper/ + check/</text>
+</svg>

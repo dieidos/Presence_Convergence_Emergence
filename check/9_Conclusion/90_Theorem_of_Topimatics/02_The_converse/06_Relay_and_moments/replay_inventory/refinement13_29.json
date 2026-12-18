@@ -1,0 +1,68 @@
+{
+  "arguments": [
+    "--zeta-refine",
+    "13",
+    "29",
+    "--known-disk",
+    "14",
+    "1/4"
+  ],
+  "seconds": 9.136,
+  "exit": 0,
+  "output": {
+    "window": {
+      "height_window": [
+        13,
+        29
+      ],
+      "zero_count": 3,
+      "pieces_per_edge": 16384,
+      "prime_log_cutoff": 32,
+      "denominator": 1000,
+      "count_interval": [
+        2276,
+        3724
+      ]
+    },
+    "known": [
+      {
+        "centre": [
+          "1/2",
+          "14"
+        ],
+        "radius": "1/4",
+        "pieces": 1024,
+        "prime_log_cutoff": 32,
+        "zero_count": 1,
+        "denominator": 1000,
+        "count_interval": [
+          571,
+          1429
+        ],
+        "mirror_stable": true,
+        "fixed_lower_bound": 1
+      }
+    ],
+    "undecided_before": 2,
+    "status": "fresh",
+    "fresh": {
+      "centre": [
+        "1/2",
+        "21"
+      ],
+      "radius": "1/4",
+      "pieces": 1024,
+      "prime_log_cutoff": 32,
+      "zero_count": 1,
+      "denominator": 1000,
+      "count_interval": [
+        806,
+        1194
+      ],
+      "mirror_stable": true,
+      "fixed_lower_bound": 1
+    },
+    "tried": 1,
+    "undecided_after": 1
+  }
+}

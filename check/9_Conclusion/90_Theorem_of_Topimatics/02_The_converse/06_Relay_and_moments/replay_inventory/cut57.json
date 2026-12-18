@@ -1,0 +1,48 @@
+{
+  "arguments": [
+    "--zeta-cut",
+    "54",
+    "57",
+    "60"
+  ],
+  "seconds": 1.676,
+  "exit": 0,
+  "output": {
+    "height_window": [
+      54,
+      60
+    ],
+    "cut": 57,
+    "sides": [
+      {
+        "height_window": [
+          54,
+          57
+        ],
+        "zero_count": 1,
+        "pieces_per_edge": 256,
+        "prime_log_cutoff": 32,
+        "denominator": 1000,
+        "count_interval": [
+          90,
+          1910
+        ]
+      },
+      {
+        "height_window": [
+          57,
+          60
+        ],
+        "zero_count": 1,
+        "pieces_per_edge": 1024,
+        "prime_log_cutoff": 32,
+        "denominator": 1000,
+        "count_interval": [
+          715,
+          1285
+        ]
+      }
+    ],
+    "passed": true
+  }
+}

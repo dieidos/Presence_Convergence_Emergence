@@ -1,0 +1,33 @@
+{
+  "arguments": [
+    "--zeta-double"
+  ],
+  "seconds": 10.103,
+  "exit": 0,
+  "output": {
+    "height_window": [
+      13,
+      23
+    ],
+    "zero_count": 2,
+    "pieces_per_edge": 16384,
+    "prime_log_cutoff": 32,
+    "denominator": 1000,
+    "count_interval": [
+      1676,
+      2324
+    ],
+    "first_centered": [
+      -2161,
+      475
+    ],
+    "second_centered": [
+      18782,
+      29365
+    ],
+    "discriminant": [
+      32894,
+      61976
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+ "steps": [
+  {
+   "id": "rigidity_pm1",
+   "what": "Rigidity +-1 (run.py -> run.json, compared with the committed run.json)",
+   "group": "moderate",
+   "cwd": "check/4_Entry_before_P/42_Density_and_rigidity/09_Corollary_4_2_d",
+   "run": [
+    "python",
+    "run.py"
+   ],
+   "produces": [
+    "run.json"
+   ],
+   "tol": 0.001,
+   "tol_abs": 1e-11,
+   "admitted": [
+    {
+     "path_regex": "/(Wz_min|Wp_min|noise)$",
+     "abs": 1e-13,
+     "reason": "smallest eigenvalue or noise of the order of 1e-15 to 1e-14 (double rounding): zero at the precision of the computation in both cases"
+    },
+    {
+     "path_regex": "/(noise|eps_res)$",
+     "rel": 0.05,
+     "reason": "measure of the rounding noise itself (<= 4e-13): it varies with the order of operations; the ranks, integers, are identical"
+    },
+    {
+     "path_regex": "/eps_res$",
+     "abs": 1e-15,
+     "reason": "residual epsilon of the order of 1e-17: zero at double precision"
+    },
+    {
+     "path_regex": "/lam_min$",
+     "rel": 1e-05,
+     "reason": "extreme eigenvalue of the ratio, +-1 to within 1e-6, computed after a cut of the ill-conditioned Gram matrix; the counts n_le_m09, n_ge_09 and the rank are identical"
+    }
+   ]
+  },
+  {
+   "id": "signature",
+   "what": "Theorem S, signature (signature.py; Figure 10)",
+   "group": "fast",
+   "cwd": "check/4_Entry_before_P/42_Density_and_rigidity/03_Theorem_S",
+   "run": [
+    "python",
+    "signature.py"
+   ],
+   "produces": [
+    "signature.json"
+   ],
+   "tol": 1e-09
+  }
+ ]
+}

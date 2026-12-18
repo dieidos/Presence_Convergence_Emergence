@@ -1,0 +1,34 @@
+{
+  "receipt": {
+    "request": {
+      "rectangle": [
+        "20",
+        "26",
+        "1/8"
+      ],
+      "local_zero_number": 2
+    },
+    "xi_signs_at_endpoints": [
+      -1,
+      -1
+    ],
+    "count": 2,
+    "remainder_on_endpoint_partition": 2,
+    "discriminant": [
+      "[6.388328972750 +/- 2.96e-13]",
+      "[25.43317467301 +/- 3.69e-12]"
+    ],
+    "state": "received",
+    "root_order": 1,
+    "separated_intervals": true,
+    "requested_height": [
+      "[23.495852936525 +/- 3.43e-14]",
+      "26.000000000000"
+    ]
+  },
+  "check_after_decision": {
+    "flint_index": 3,
+    "height": "[25.0108575801457 +/- 1.79e-14]",
+    "in_interval": true
+  }
+}

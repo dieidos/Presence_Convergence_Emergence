@@ -1,0 +1,292 @@
+[
+ {
+  "zero_number": 1,
+  "verification_rectangle": {
+   "half_width": "1/8",
+   "bottom": "14",
+   "top": "16",
+   "cuts": [
+    "16"
+   ],
+   "blocks_per_side": 16
+  },
+  "degree": 100,
+  "f": {
+   "state": "accepted",
+   "count": 1,
+   "file": "zero_001_f.json",
+   "sha256": "76c8b769a92f65b3272577b2163d2c4465adfa464939162a2191d7dbeb90c8d3",
+   "subdivisions": 2,
+   "seconds": 4.69
+  },
+  "f_prime": {
+   "state": "accepted",
+   "count": 0,
+   "file": "zero_001_f_prime.json",
+   "sha256": "7a1bd799696b530604c80f0e48384600d17ef120934e6986f69129d976716850",
+   "subdivisions": 1,
+   "seconds": 4.46
+  }
+ },
+ {
+  "zero_number": 2,
+  "verification_rectangle": {
+   "half_width": "1/8",
+   "bottom": "20",
+   "top": "22",
+   "cuts": [
+    "22"
+   ],
+   "blocks_per_side": 16
+  },
+  "degree": 100,
+  "f": {
+   "state": "accepted",
+   "count": 1,
+   "file": "zero_002_f.json",
+   "sha256": "f030f8394d7c0e800cf6b8c9a6edbee0b0240de696974f9ae363b233e524fedd",
+   "subdivisions": 2,
+   "seconds": 4.75
+  },
+  "f_prime": {
+   "state": "accepted",
+   "count": 0,
+   "file": "zero_002_f_prime.json",
+   "sha256": "c8003b3a6c7e6d317aae1a4ff335b3ee01a6447b18bba641fd03005955396c70",
+   "subdivisions": 1,
+   "seconds": 4.25
+  }
+ },
+ {
+  "zero_number": 3,
+  "verification_rectangle": {
+   "half_width": "1/8",
+   "bottom": "24",
+   "top": "26",
+   "cuts": [
+    "26"
+   ],
+   "blocks_per_side": 16
+  },
+  "degree": 100,
+  "f": {
+   "state": "accepted",
+   "count": 1,
+   "file": "zero_003_f.json",
+   "sha256": "f5701389fb7a6041ec488770a72958d4ac797dadb9de0a3b9de54fa542280b00",
+   "subdivisions": 2,
+   "seconds": 4.87
+  },
+  "f_prime": {
+   "state": "accepted",
+   "count": 0,
+   "file": "zero_003_f_prime.json",
+   "sha256": "71cd2b61f1768319169ef72f1876a490c8e62ac0446490729ad077cd59ab216c",
+   "subdivisions": 1,
+   "seconds": 4.31
+  }
+ },
+ {
+  "zero_number": 4,
+  "verification_rectangle": {
+   "half_width": "1/8",
+   "bottom": "30",
+   "top": "32",
+   "cuts": [
+    "32"
+   ],
+   "blocks_per_side": 16
+  },
+  "degree": 100,
+  "f": {
+   "state": "accepted",
+   "count": 1,
+   "file": "zero_004_f.json",
+   "sha256": "0e3df309baf4f8cce9686c23c32e072d51d3c35cfdda16789b5aeb065d9b639a",
+   "subdivisions": 2,
+   "seconds": 5.07
+  },
+  "f_prime": {
+   "state": "accepted",
+   "count": 0,
+   "file": "zero_004_f_prime.json",
+   "sha256": "1f98edefe6c0fb44fe17d657ede4a189329127d663077a964f90f25af31642d5",
+   "subdivisions": 1,
+   "seconds": 4.44
+  }
+ },
+ {
+  "zero_number": 5,
+  "verification_rectangle": {
+   "half_width": "1/8",
+   "bottom": "32",
+   "top": "34",
+   "cuts": [
+    "34"
+   ],
+   "blocks_per_side": 16
+  },
+  "degree": 100,
+  "f": {
+   "state": "accepted",
+   "count": 1,
+   "file": "zero_005_f.json",
+   "sha256": "1e0c8640b0ad2bc1e117f8bf0280be0f07d312d2d0bf273093a0bd5a0b4fd650",
+   "subdivisions": 2,
+   "seconds": 4.75
+  },
+  "f_prime": {
+   "state": "accepted",
+   "count": 0,
+   "file": "zero_005_f_prime.json",
+   "sha256": "2cbd5459f16f85b83899c82aa4742a3d57c2296f12f95f8f390234ebf473d3be",
+   "subdivisions": 1,
+   "seconds": 4.3
+  }
+ },
+ {
+  "zero_number": 6,
+  "verification_rectangle": {
+   "half_width": "1/8",
+   "bottom": "36",
+   "top": "38",
+   "cuts": [
+    "38"
+   ],
+   "blocks_per_side": 16
+  },
+  "degree": 100,
+  "f": {
+   "state": "accepted",
+   "count": 1,
+   "file": "zero_006_f.json",
+   "sha256": "87cbae82e29fe78a1c219b97371c82b8e8dec18c47c1eeb48f7f809145c113bf",
+   "subdivisions": 2,
+   "seconds": 5.13
+  },
+  "f_prime": {
+   "state": "accepted",
+   "count": 0,
+   "file": "zero_006_f_prime.json",
+   "sha256": "a60f639c61dcb5b0801ce7fe473fb549bc770d8dc2a9c5e6c7de1bc9ee5f067c",
+   "subdivisions": 1,
+   "seconds": 4.46
+  }
+ },
+ {
+  "zero_number": 7,
+  "verification_rectangle": {
+   "half_width": "1/8",
+   "bottom": "40",
+   "top": "42",
+   "cuts": [
+    "42"
+   ],
+   "blocks_per_side": 16
+  },
+  "degree": 100,
+  "f": {
+   "state": "accepted",
+   "count": 1,
+   "file": "zero_007_f.json",
+   "sha256": "a72765b91afaefc386d0f26a77301da96af8646e76cea73b3ba8215861e24622",
+   "subdivisions": 2,
+   "seconds": 4.8
+  },
+  "f_prime": {
+   "state": "accepted",
+   "count": 0,
+   "file": "zero_007_f_prime.json",
+   "sha256": "d8cb5c3ade89f25cafdef60e65d297fd33ad64cf32a0dc76b250e88627806be7",
+   "subdivisions": 1,
+   "seconds": 4.4
+  }
+ },
+ {
+  "zero_number": 8,
+  "verification_rectangle": {
+   "half_width": "1/8",
+   "bottom": "42",
+   "top": "44",
+   "cuts": [
+    "44"
+   ],
+   "blocks_per_side": 16
+  },
+  "degree": 100,
+  "f": {
+   "state": "accepted",
+   "count": 1,
+   "file": "zero_008_f.json",
+   "sha256": "e3595556b2b434447538f91c80df1285bf648307fe349cd34e78eb8df42576aa",
+   "subdivisions": 2,
+   "seconds": 4.91
+  },
+  "f_prime": {
+   "state": "accepted",
+   "count": 0,
+   "file": "zero_008_f_prime.json",
+   "sha256": "dce9d4918aa14849e9dc7d20789e30689064e0c527dd7a5b59795def53214dc4",
+   "subdivisions": 1,
+   "seconds": 4.41
+  }
+ },
+ {
+  "zero_number": 9,
+  "verification_rectangle": {
+   "half_width": "1/8",
+   "bottom": "48",
+   "top": "193/4",
+   "cuts": [
+    "193/4"
+   ],
+   "blocks_per_side": 16
+  },
+  "degree": 100,
+  "f": {
+   "state": "accepted",
+   "count": 1,
+   "file": "zero_009_f.json",
+   "sha256": "754c7db8cfbb657cc130fd9b1cbdd828af355ea7f3e402563b66f939f40e2054",
+   "subdivisions": 4,
+   "seconds": 6.0
+  },
+  "f_prime": {
+   "state": "accepted",
+   "count": 0,
+   "file": "zero_009_f_prime.json",
+   "sha256": "4f2e6a7eb2e6ca3f65a4e7097adf53897139efbe8d78cfc2802c880220d8a49e",
+   "subdivisions": 1,
+   "seconds": 4.49
+  }
+ },
+ {
+  "zero_number": 10,
+  "verification_rectangle": {
+   "half_width": "1/8",
+   "bottom": "199/4",
+   "top": "50",
+   "cuts": [
+    "50"
+   ],
+   "blocks_per_side": 16
+  },
+  "degree": 100,
+  "f": {
+   "state": "accepted",
+   "count": 1,
+   "file": "zero_010_f.json",
+   "sha256": "cc34206f60b6fbcb37f7a15fde109117260da7da3d506ca1a38fb3f853dc94bb",
+   "subdivisions": 1,
+   "seconds": 4.48
+  },
+  "f_prime": {
+   "state": "accepted",
+   "count": 0,
+   "file": "zero_010_f_prime.json",
+   "sha256": "275692ee720128c6ede094435ebe2389c93ff46ad79e95183ba90538251fa35d",
+   "subdivisions": 1,
+   "seconds": 4.45
+  }
+ }
+]

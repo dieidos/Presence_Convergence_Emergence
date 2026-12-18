@@ -1,0 +1,152 @@
+{
+ "steps": [
+  {
+   "id": "engine_outcomes_offline",
+   "what": "The outcomes the engine's receipt seals, recomputed without the network (the seal of the receipt is checked online against the engine in service, by engine_receipt_sdk): the sealed lessons of the zero numbers of the level (all hundred in the article) equal to the outcomes read from the public pieces: both pieces accepted, counts 1 and 0, SHA-256 as recorded (verify_outcomes.py; the acceptance is recomputed by hundred_receipts)",
+   "group": "fast",
+   "cwd": "check/7z_The_engine/2_Second_Hand",
+   "run": [
+    "python",
+    "verify_outcomes.py"
+   ],
+   "expected": [
+    {
+     "label": "lessons",
+     "from": {
+      "stdout_regex": "^(ok  ) \\d+ lessons = \\d+ recomputed outcomes"
+     },
+     "check": {
+      "equal": "ok  "
+     }
+    }
+   ],
+   "sized": {
+    "by": "zero_numbers"
+   }
+  },
+  {
+   "id": "engine_receipt_sdk",
+   "what": "The engine's receipt, whose seal the service checks against the engine in service, through the Risen Learning SDK gesture `decide`, given the receipt (signed in with Google or Microsoft to reach it): sealed by the engine of the service, not altered; the outcomes it seals for the zero numbers of the level (all hundred in the article) equal to those read from the public pieces; forged copy refused (verify_sdk.py)",
+   "group": "fast",
+   "online": true,
+   "cwd": "check/7z_The_engine/2_Second_Hand",
+   "run": [
+    "python",
+    "verify_sdk.py"
+   ],
+   "timeout": 600,
+   "expected": [
+    {
+     "label": "seal",
+     "from": {
+      "stdout_regex": "^(ok  ) seal holds, sealed by the engine of this service"
+     },
+     "check": {
+      "equal": "ok  "
+     }
+    },
+    {
+     "label": "outcomes",
+     "from": {
+      "stdout_regex": "^(ok  ) \\d+ sealed outcomes = \\d+ recomputed outcomes"
+     },
+     "check": {
+      "equal": "ok  "
+     }
+    },
+    {
+     "label": "forgery",
+     "from": {
+      "stdout_regex": "^(ok  ) forged copy refused"
+     },
+     "check": {
+      "equal": "ok  "
+     }
+    }
+   ],
+   "sized": {
+    "by": "zero_numbers"
+   }
+  },
+  {
+   "id": "engine_replay",
+   "what": "The engine as it is delivered, through the Risen Learning SDK, on two fresh trails of your own: the four gestures, Write (one act per zero number of the level, and the altered prover on the first min(10, n) of them: 110 acts in the article), Read (with acts left out or supposed), Deliberate (a print against a trail) and Decide (a receipt handed on, then verified online); the return read by another process; every answer equal to expected.json, the only file published (zero numbers 1 to 100; at another level the step is not run), prints to the byte (redemonstrate.py)",
+   "group": "moderate",
+   "online": true,
+   "cwd": "check/7z_The_engine",
+   "run": [
+    "python",
+    "redemonstrate.py"
+   ],
+   "timeout": 3600,
+   "expected": [
+    {
+     "label": "first_hand",
+     "from": {
+      "stdout_regex": "^(ok  ) 1_first_hand$"
+     },
+     "check": {
+      "equal": "ok  "
+     }
+    },
+    {
+     "label": "second_hand",
+     "from": {
+      "stdout_regex": "^(ok  ) 2_second_hand$"
+     },
+     "check": {
+      "equal": "ok  "
+     }
+    },
+    {
+     "label": "third_hand",
+     "from": {
+      "stdout_regex": "^(ok  ) 3_third_hand$"
+     },
+     "check": {
+      "equal": "ok  "
+     }
+    },
+    {
+     "label": "return",
+     "from": {
+      "stdout_regex": "^(ok  ) 4_return$"
+     },
+     "check": {
+      "equal": "ok  "
+     }
+    },
+    {
+     "label": "fresh_seal",
+     "from": {
+      "stdout_regex": "^(ok  ) seal holds, sealed by the engine of this service$"
+     },
+     "check": {
+      "equal": "ok  "
+     }
+    },
+    {
+     "label": "fresh_outcomes",
+     "from": {
+      "stdout_regex": "^(ok  ) \\d+ sealed outcomes = \\d+ recomputed outcomes$"
+     },
+     "check": {
+      "equal": "ok  "
+     }
+    },
+    {
+     "label": "fresh_forgery",
+     "from": {
+      "stdout_regex": "^(ok  ) forged copy refused$"
+     },
+     "check": {
+      "equal": "ok  "
+     }
+    }
+   ],
+   "sized": {
+    "by": "zero_numbers"
+   }
+  }
+ ]
+}

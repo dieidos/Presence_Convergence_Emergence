@@ -1,0 +1,8 @@
+'Topimatic.CalendarAudit.native_eq_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.CalendarAudit.response_eq_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.CalendarAudit.native_visits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.CalendarAudit.fair_after_resume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.CalendarAudit.rh_iff_no_scheduled_negativeVerdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.CalendarAudit.rh_iff_no_negativeVerdict_after_resume' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

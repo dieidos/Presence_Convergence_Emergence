@@ -1,0 +1,27 @@
+{
+  "arguments": [
+    "lens.py",
+    "request_337_16"
+  ],
+  "exit": 0,
+  "seconds": 0.659,
+  "identical_to_archive": true,
+  "output": {
+    "request": {
+      "id": "request_337_16",
+      "sigma": "17/32",
+      "height": "337/16",
+      "radius": "3/32"
+    },
+    "disk": {
+      "count": 1,
+      "arcs": 1024,
+      "margin_floor_2p30": 24862119
+    },
+    "fixity": "fixed",
+    "lens": {
+      "count": 1,
+      "panels_per_arc": 256
+    }
+  }
+}

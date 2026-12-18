@@ -1,0 +1,5526 @@
+{
+ "steps": [
+  {
+   "id": "phases",
+   "what": "Phases H log n mod 2pi for n <= 10^8, in balls (phases.py -> phases.npz, not committed; read by s0_lower.py, fixpoint.py, ../11_The_law_of_S_star/law_sx.py, ../../../7_The_E_cycle/72_Alicias_Hand/09_Middle_Finger_Theorem/upper_cert.py)",
+   "group": "fast",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/tour",
+   "run": [
+    "python",
+    "phases.py"
+   ],
+   "produces": [
+    "phases.npz"
+   ],
+   "not_committed": [
+    "phases.npz"
+   ]
+  },
+  {
+   "id": "rtrig",
+   "what": "cos, sin, exp certified in double (rtrig.py, self-test; elementwise a*b+c not contracted into FMA)",
+   "group": "fast",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/01_Illustration_of_method",
+   "run": [
+    "python",
+    "rtrig.py"
+   ]
+  },
+  {
+   "id": "r_lean",
+   "what": "G1 and R(mu*) of the Lean instantiation of the Lambda corollary (r_lean.py)",
+   "group": "fast",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c",
+   "run": [
+    "python",
+    "r_lean.py"
+   ],
+   "expected": [
+    {
+     "label": "R(mu*) of the paper's instance (G1 = 3.11275, d1 = 100)",
+     "from": {
+      "stdout_regex": "R\\(mu\\*, Dmu, S_dec\\) <= \\[(0\\.99999674769\\d*) "
+     },
+     "check": {
+      "equal": "0.99999674769366500992"
+     }
+    },
+    {
+     "label": "R < 1 for the paper's instance",
+     "from": {
+      "stdout_regex": "R\\(mu\\*, Dmu, S_dec\\) <= \\[0\\.99999674769\\d* .*R<1 : (\\w+)"
+     },
+     "check": {
+      "equal": "True"
+     }
+    },
+    {
+     "label": "hG1 holds for G1 = 3.11275 (trudG(H-100-G1-1)-G1 <= 0)",
+     "from": {
+      "stdout_regex": "trudG\\(H-100-G1-1\\)-G1\\s+= \\[-2\\.6722\\d*e-7 [^\\]]*\\]\\s+<=0 : (\\w+)"
+     },
+     "check": {
+      "equal": "True"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sw_arb",
+   "what": "S_W and mu* in balls (sw_arb.py; sw_arb.json is not committed)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c",
+   "run": [
+    "python",
+    "sw_arb.py"
+   ],
+   "produces": [
+    "sw_arb.json"
+   ],
+   "expected": [
+    {
+     "label": "bracket positive at S_W",
+     "from": {
+      "json": "sw_arb.json",
+      "path": "bracket_positive"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "R(mu*) < 1",
+     "from": {
+      "json": "sw_arb.json",
+      "path": "R_mu_lt_1"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "R(d1) < 1",
+     "from": {
+      "json": "sw_arb.json",
+      "path": "R_d1_lt_1"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "S_W = 0.5384307013639258",
+     "from": {
+      "json": "sw_arb.json",
+      "path": "S_W"
+     },
+     "check": {
+      "prefix": "0.5384307013639257899"
+     }
+    }
+   ]
+  },
+  {
+   "id": "n3_vars",
+   "what": "Overnight, point 3 and the smallest Taylor degrees of rtrig (n3_vars.py; n3_vars.json is not committed)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c",
+   "run": [
+    "python",
+    "n3_vars.py"
+   ],
+   "produces": [
+    "n3_vars.json"
+   ],
+   "not_committed": [
+    "n3_vars.json"
+   ]
+  },
+  {
+   "id": "s0_lower",
+   "what": "Certified lower bound of S0 at H + 10 (s0_lower.py; s0_lower.json is not committed)",
+   "group": "slow",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/tour",
+   "run": [
+    "python",
+    "s0_lower.py",
+    "phases.npz",
+    "3000175332800",
+    "10",
+    "E"
+   ],
+   "produces": [
+    "s0_lower.json"
+   ],
+   "not_committed": [
+    "s0_lower.json"
+   ],
+   "expected": [
+    {
+     "label": "S0_lower = 0.5384306982159615 (the paper's 0.5384306982, truncated)",
+     "from": {
+      "json": "s0_lower.json",
+      "path": "S0_lower"
+     },
+     "check": {
+      "close": [
+       0.5384306982159615,
+       1e-15
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "fixpoint",
+   "what": "mu* and S_W by fixed point (fixpoint.py, calls s0_tour; outputs not committed)",
+   "group": "slow",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/tour",
+   "run": [
+    "python",
+    "fixpoint.py",
+    "phases.npz",
+    "3000175332800",
+    "E"
+   ],
+   "produces": [
+    "fixpoint_phases_E.json",
+    "s0_phases_E.json"
+   ],
+   "admitted": [
+    {
+     "path_regex": "/s0/(margin|tail)$",
+     "rel": 1e-08,
+     "reason": "internal margin and tail of s0_tour at the point S_W: same sign, same S_W, same mu*, same R; gap at the 9th digit of the margin (about 5e-23 absolute), origin not established: phases.npz is regenerated, the one of the committed computation is not provided"
+    }
+   ],
+   "expected": [
+    {
+     "label": "S_W = 0.5384307013639287 (start of the chain)",
+     "from": {
+      "json": "fixpoint_phases_E.json",
+      "path": "S_W"
+     },
+     "check": {
+      "equal": 0.5384307013639287
+     }
+    },
+    {
+     "label": "mu* certified (R < 1)",
+     "from": {
+      "json": "fixpoint_phases_E.json",
+      "path": "certified"
+     },
+     "check": {
+      "equal": true
+     }
+    }
+   ],
+   "not_committed": [
+    "fixpoint_phases_E.json",
+    "s0_phases_E.json"
+   ]
+  },
+  {
+   "id": "chain_budget",
+   "what": "A posteriori check of the stored window chain tour_phases_E.json (chain_budget.py; the chain itself, window_tour_mp.py, is not replayed)",
+   "group": "fast",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/tour",
+   "run": [
+    "python",
+    "chain_budget.py"
+   ],
+   "produces": [
+    "chain_budget.json"
+   ],
+   "expected": [
+    {
+     "label": "every row but S* carries its link: 37 links",
+     "from": {
+      "json": "chain_budget.json",
+      "path": "links"
+     },
+     "check": {
+      "equal": 37
+     }
+    },
+    {
+     "label": "S* of the stored chain = the paper's 0.3122344 (rounded up to 0.312235)",
+     "from": {
+      "json": "chain_budget.json",
+      "path": "S_star"
+     },
+     "check": {
+      "equal": 0.3122344123014287
+     }
+    },
+    {
+     "label": "smallest link after the withdrawal of 2 x 10^-12 = the paper's 0.000200",
+     "from": {
+      "json": "chain_budget.json",
+      "path": "smallest_link_after_withdrawal"
+     },
+     "check": {
+      "close": [
+       0.000200005921132629,
+       1e-15
+      ]
+     }
+    },
+    {
+     "label": "38 widths (37 links)",
+     "from": {
+      "json": "chain_budget.json",
+      "path": "rows"
+     },
+     "check": {
+      "equal": 38
+     }
+    },
+    {
+     "label": "start of the stored chain = S_W of fixpoint.py",
+     "from": {
+      "json": "tour_phases_E.json",
+      "path": "chain/0/S"
+     },
+     "check": {
+      "equal": 0.5384307013639287
+     }
+    },
+    {
+     "label": "S_top of the stored chain = S_W of fixpoint.py",
+     "from": {
+      "json": "tour_phases_E.json",
+      "path": "S_top"
+     },
+     "check": {
+      "equal": 0.5384307013639287
+     }
+    }
+   ],
+   "not_committed": [
+    "chain_budget.json"
+   ]
+  },
+  {
+   "id": "main_g0",
+   "what": "g0 = 1.4195014 (rounded up) on x1 >= H, at Phi (recertify_window.py zero g0)",
+   "group": "fast",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/window",
+   "run": [
+    "python",
+    "recertify_window.py",
+    "zero",
+    "g0",
+    "1e8",
+    "0.5733319735527035",
+    "0.3554770278930664"
+   ],
+   "produces": [
+    "cert_laws_g0.json"
+   ],
+   "expected": [
+    {
+     "label": "g0 <= 1.4195014 (rounded up)",
+     "from": {
+      "json": "cert_laws_g0.json",
+      "path": "results/fine/g"
+     },
+     "check": {
+      "round_up": "1.4195014"
+     }
+    },
+    {
+     "label": "g0 > 1.4195013 (1.4195014 is the rounding up at 7 decimals)",
+     "from": {
+      "json": "cert_laws_g0.json",
+      "path": "results/fine/g"
+     },
+     "check": {
+      "close": [
+       1.41950135,
+       5e-08
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "main_gw",
+   "what": "g_w = 1.0210812 on the window, at Phi (recertify_window.py w gw_close, k = 2, J = 88)",
+   "group": "slow",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/window",
+   "run": [
+    "python",
+    "recertify_window.py",
+    "w",
+    "gw_close",
+    "1e8",
+    "0.34971737504005435",
+    "0.22633875906467438",
+    "0.0",
+    "12",
+    "2",
+    "88"
+   ],
+   "produces": [
+    "cert_laws_gw_close.json"
+   ],
+   "expected": [
+    {
+     "label": "g_w <= 1.0210812 (rounded up)",
+     "from": {
+      "json": "cert_laws_gw_close.json",
+      "path": "results/fine/g"
+     },
+     "check": {
+      "round_up": "1.0210812"
+     }
+    },
+    {
+     "label": "g_w > 1.0210811 (1.0210812 is the rounding up at 7 decimals)",
+     "from": {
+      "json": "cert_laws_gw_close.json",
+      "path": "results/fine/g"
+     },
+     "check": {
+      "close": [
+       1.02108115,
+       5e-08
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "weights_g0",
+   "what": "g at the exact weight, x1 >= H: 1.2954810 (cert_weights.py z g0, cells 2^-12, 2^-14)",
+   "group": "slow",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/window",
+   "run": [
+    "python",
+    "cert_weights.py",
+    "z",
+    "g0",
+    "0.5743747502565384",
+    "0.35949538469314574",
+    "12,14"
+   ],
+   "produces": [
+    "cert_weights_g0.json"
+   ],
+   "admitted": [
+    {
+     "path_regex": "/(hat_g_minus_t|peak_d|peak_gap|peak_lobe|peak_y|y_on_plateau|anchor|sup_gap|r)$",
+     "rel": null,
+     "reason": "diagnostic fields that cert_weights.py writes today and that the committed file lacks (written by an earlier version of the script); every other value identical"
+    }
+   ],
+   "expected": [
+    {
+     "label": "g (x1 >= H, a <= 0.3), cell 2^-12 <= 1.2954810 (rounded up)",
+     "from": {
+      "json": "cert_weights_g0.json",
+      "path": "rows/0/g"
+     },
+     "check": {
+      "round_up": "1.2954810"
+     }
+    },
+    {
+     "label": "g (x1 >= H, a <= 0.3), cell 2^-12 > 1.2954809 (1.2954810 is the rounding up at 7 decimals)",
+     "from": {
+      "json": "cert_weights_g0.json",
+      "path": "rows/0/g"
+     },
+     "check": {
+      "close": [
+       1.2954809500000002,
+       5e-08
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "weights_gw",
+   "what": "g at the exact weight on the window, a = 0, cells down to 2^-13 (cert_weights.py w gw, k = 2, J = 87; outputs not committed)",
+   "group": "slow",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/window",
+   "run": [
+    "python",
+    "cert_weights.py",
+    "w",
+    "gw",
+    "0.37438645541667936",
+    "0.24721603631973266",
+    "12",
+    "2",
+    "87",
+    "10,12,13"
+   ],
+   "produces": [
+    "cert_weights_gw.json",
+    "cert_weights_gw_sums.json"
+   ],
+   "admitted": [
+    {
+     "path_regex": "/(hat_g_minus_t|peak_d|peak_gap|peak_lobe|peak_y|y_on_plateau|anchor|sup_gap|r)$",
+     "rel": null,
+     "reason": "diagnostic fields that cert_weights.py writes today and that the committed file lacks (written by an earlier version of the script); every other value identical"
+    }
+   ],
+   "not_committed": [
+    "cert_weights_gw.json",
+    "cert_weights_gw_sums.json"
+   ]
+  },
+  {
+   "id": "overnight_gw_w2",
+   "what": "g at the exact weight on the window, a = 0: 0.8673381, cells down to 2^-18 (lib_overnight.py w gw_w2; the committed file says it comes from cert_weights_gw_sums.json, which no public script writes: the sums are recomputed)",
+   "group": "slow",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/window",
+   "run": [
+    "python",
+    "lib_overnight.py",
+    "w",
+    "gw_w2",
+    "0.37438645541667936",
+    "0.24721603631973266",
+    "0.0",
+    "hat",
+    "12,14,16,18",
+    "H",
+    "12"
+   ],
+   "produces": [
+    "../overnight/gw_w2.json",
+    "../overnight/sums_gw_w2.json"
+   ],
+   "admitted": [
+    {
+     "path_regex": "/source$",
+     "rel": null,
+     "reason": "field \"source\" only in the committed file: it was written by an unpublished step that reread cert_weights_gw_sums.json; lib_overnight.py does not write this field"
+    },
+    {
+     "path_regex": "/(anchor|sup_gap|r|sup_below_u)$",
+     "rel": null,
+     "reason": "fields that lib_overnight.py w writes and the committed file lacks: it was not written by lib_overnight.py w; g, margins and sums identical"
+    }
+   ],
+   "expected": [
+    {
+     "label": "g (cell 2^-18) <= 0.8673381 (rounded up)",
+     "from": {
+      "json": "../overnight/gw_w2.json",
+      "path": "rows/-1/g"
+     },
+     "check": {
+      "round_up": "0.8673381"
+     }
+    },
+    {
+     "label": "g (cell 2^-18) > 0.8673380 (0.8673381 is the rounding up at 7 decimals)",
+     "from": {
+      "json": "../overnight/gw_w2.json",
+      "path": "rows/-1/g"
+     },
+     "check": {
+      "close": [
+       0.86733805,
+       5e-08
+      ]
+     }
+    }
+   ],
+   "not_committed": [
+    "../overnight/sums_gw_w2.json"
+   ]
+  },
+  {
+   "id": "overnight_z1e15_hat",
+   "what": "g beyond 10^15, weight hat (lib_overnight.py z z1e15_hat)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/window",
+   "run": [
+    "python",
+    "lib_overnight.py",
+    "z",
+    "z1e15_hat",
+    "0.5372491599321365",
+    "0.3242641877412796",
+    "0.0",
+    "hat",
+    "12,14,16,18",
+    "1e15"
+   ],
+   "produces": [
+    "../overnight/z1e15_hat.json"
+   ],
+   "expected": [
+    {
+     "label": "g at 10^15 (hat) <= 1.1801860 (rounded up)",
+     "from": {
+      "json": "../overnight/z1e15_hat.json",
+      "path": "rows/-1/g"
+     },
+     "check": {
+      "round_up": "1.1801860"
+     }
+    },
+    {
+     "label": "g at 10^15 (hat) > 1.1801859 (1.1801860 is the rounding up at 7 decimals)",
+     "from": {
+      "json": "../overnight/z1e15_hat.json",
+      "path": "rows/-1/g"
+     },
+     "check": {
+      "close": [
+       1.18018595,
+       5e-08
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "overnight_z1e15_phi",
+   "what": "g beyond 10^15, weight phi (lib_overnight.py z z1e15_phi)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/window",
+   "run": [
+    "python",
+    "lib_overnight.py",
+    "z",
+    "z1e15_phi",
+    "0.5344441504478454",
+    "0.31926878206729886",
+    "0.0",
+    "phi",
+    "12",
+    "1e15"
+   ],
+   "produces": [
+    "../overnight/z1e15_phi.json"
+   ],
+   "expected": [
+    {
+     "label": "g at 10^15 (phi) <= 1.3140298 (rounded up)",
+     "from": {
+      "json": "../overnight/z1e15_phi.json",
+      "path": "rows/0/g"
+     },
+     "check": {
+      "round_up": "1.3140298"
+     }
+    },
+    {
+     "label": "g at 10^15 (phi) > 1.3140297 (1.3140298 is the rounding up at 7 decimals)",
+     "from": {
+      "json": "../overnight/z1e15_phi.json",
+      "path": "rows/0/g"
+     },
+     "check": {
+      "close": [
+       1.31402975,
+       5e-08
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "overnight_z1e20_hat",
+   "what": "g beyond 10^20, weight hat (lib_overnight.py z z1e20_hat)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/window",
+   "run": [
+    "python",
+    "lib_overnight.py",
+    "z",
+    "z1e20_hat",
+    "0.489123959186554",
+    "0.28190110126876833",
+    "0.0",
+    "hat",
+    "12,14,16,18",
+    "1e20"
+   ],
+   "produces": [
+    "../overnight/z1e20_hat.json"
+   ],
+   "expected": [
+    {
+     "label": "g at 10^20 (hat) <= 1.0346313 (rounded up)",
+     "from": {
+      "json": "../overnight/z1e20_hat.json",
+      "path": "rows/-1/g"
+     },
+     "check": {
+      "round_up": "1.0346313"
+     }
+    },
+    {
+     "label": "g at 10^20 (hat) > 1.0346312 (1.0346313 is the rounding up at 7 decimals)",
+     "from": {
+      "json": "../overnight/z1e20_hat.json",
+      "path": "rows/-1/g"
+     },
+     "check": {
+      "close": [
+       1.0346312500000001,
+       5e-08
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "overnight_z1e20_phi",
+   "what": "g beyond 10^20, weight phi (lib_overnight.py z z1e20_phi)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/window",
+   "run": [
+    "python",
+    "lib_overnight.py",
+    "z",
+    "z1e20_phi",
+    "0.4856684210538864",
+    "0.2756923987150192",
+    "0.0",
+    "phi",
+    "12",
+    "1e20"
+   ],
+   "produces": [
+    "../overnight/z1e20_phi.json"
+   ],
+   "expected": [
+    {
+     "label": "g at 10^20 (phi) <= 1.1825326 (rounded up)",
+     "from": {
+      "json": "../overnight/z1e20_phi.json",
+      "path": "rows/0/g"
+     },
+     "check": {
+      "round_up": "1.1825326"
+     }
+    },
+    {
+     "label": "g at 10^20 (phi) > 1.1825325 (1.1825326 is the rounding up at 7 decimals)",
+     "from": {
+      "json": "../overnight/z1e20_phi.json",
+      "path": "rows/0/g"
+     },
+     "check": {
+      "close": [
+       1.1825325500000001,
+       5e-08
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "overnight_z1e30_hat",
+   "what": "g beyond 10^30, weight hat (lib_overnight.py z z1e30_hat)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/window",
+   "run": [
+    "python",
+    "lib_overnight.py",
+    "z",
+    "z1e30_hat",
+    "0.4369768252849579",
+    "0.237318008685112",
+    "0.0",
+    "hat",
+    "12,14,16,18",
+    "1e30"
+   ],
+   "produces": [
+    "../overnight/z1e30_hat.json"
+   ],
+   "expected": [
+    {
+     "label": "g at 10^30 (hat) <= 0.8825168 (rounded up)",
+     "from": {
+      "json": "../overnight/z1e30_hat.json",
+      "path": "rows/-1/g"
+     },
+     "check": {
+      "round_up": "0.8825168"
+     }
+    },
+    {
+     "label": "g at 10^30 (hat) > 0.8825167 (0.8825168 is the rounding up at 7 decimals)",
+     "from": {
+      "json": "../overnight/z1e30_hat.json",
+      "path": "rows/-1/g"
+     },
+     "check": {
+      "close": [
+       0.88251675,
+       5e-08
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "overnight_z1e30_phi",
+   "what": "g beyond 10^30, weight phi (lib_overnight.py z z1e30_phi)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/window",
+   "run": [
+    "python",
+    "lib_overnight.py",
+    "z",
+    "z1e30_phi",
+    "0.4327226881990433",
+    "0.22892808150005342",
+    "0.0",
+    "phi",
+    "12",
+    "1e30"
+   ],
+   "produces": [
+    "../overnight/z1e30_phi.json"
+   ],
+   "expected": [
+    {
+     "label": "g at 10^30 (phi) <= 1.0468303 (rounded up)",
+     "from": {
+      "json": "../overnight/z1e30_phi.json",
+      "path": "rows/0/g"
+     },
+     "check": {
+      "round_up": "1.0468303"
+     }
+    },
+    {
+     "label": "g at 10^30 (phi) > 1.0468302 (1.0468303 is the rounding up at 7 decimals)",
+     "from": {
+      "json": "../overnight/z1e30_phi.json",
+      "path": "rows/0/g"
+     },
+     "check": {
+      "close": [
+       1.0468302500000002,
+       5e-08
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "overnight_z1e50_hat",
+   "what": "g beyond 10^50, weight hat (lib_overnight.py z z1e50_hat)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/window",
+   "run": [
+    "python",
+    "lib_overnight.py",
+    "z",
+    "z1e50_hat",
+    "0.3880797094545364",
+    "0.19834393926525118",
+    "0.0",
+    "hat",
+    "12,14,16,18",
+    "1e50"
+   ],
+   "produces": [
+    "../overnight/z1e50_hat.json"
+   ],
+   "expected": [
+    {
+     "label": "g at 10^50 (hat) <= 0.7522022 (rounded up)",
+     "from": {
+      "json": "../overnight/z1e50_hat.json",
+      "path": "rows/-1/g"
+     },
+     "check": {
+      "round_up": "0.7522022"
+     }
+    },
+    {
+     "label": "g at 10^50 (hat) > 0.7522021 (0.7522022 is the rounding up at 7 decimals)",
+     "from": {
+      "json": "../overnight/z1e50_hat.json",
+      "path": "rows/-1/g"
+     },
+     "check": {
+      "close": [
+       0.75220215,
+       5e-08
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "overnight_z1e50_phi",
+   "what": "g beyond 10^50, weight phi (lib_overnight.py z z1e50_phi)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/window",
+   "run": [
+    "python",
+    "lib_overnight.py",
+    "z",
+    "z1e50_phi",
+    "0.3839192986965179",
+    "0.18727800588607788",
+    "0.0",
+    "phi",
+    "12",
+    "1e50"
+   ],
+   "produces": [
+    "../overnight/z1e50_phi.json"
+   ],
+   "expected": [
+    {
+     "label": "g at 10^50 (phi) <= 0.9302275 (rounded up)",
+     "from": {
+      "json": "../overnight/z1e50_phi.json",
+      "path": "rows/0/g"
+     },
+     "check": {
+      "round_up": "0.9302275"
+     }
+    },
+    {
+     "label": "g at 10^50 (phi) > 0.9302274 (0.9302275 is the rounding up at 7 decimals)",
+     "from": {
+      "json": "../overnight/z1e50_phi.json",
+      "path": "rows/0/g"
+     },
+     "check": {
+      "close": [
+       0.93022745,
+       5e-08
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "overnight_zH_a0.4_hat",
+   "what": "g at the exact weight, x1 >= H, a = 0.4: 1.2921175 (lib_overnight.py z zH_a0.4_hat; not in the harness)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/window",
+   "run": [
+    "python",
+    "lib_overnight.py",
+    "z",
+    "zH_a0.4_hat",
+    "0.5558830773830414",
+    "0.38210764586925505",
+    "0.4",
+    "hat",
+    "12,14,16,18",
+    "H"
+   ],
+   "produces": [
+    "../overnight/zH_a0.4_hat.json"
+   ],
+   "expected": [
+    {
+     "label": "g (x1 >= H, a = 0.4) <= 1.2921175 (rounded up)",
+     "from": {
+      "json": "../overnight/zH_a0.4_hat.json",
+      "path": "rows/-1/g"
+     },
+     "check": {
+      "round_up": "1.2921175"
+     }
+    },
+    {
+     "label": "g (x1 >= H, a = 0.4) > 1.2921174 (1.2921175 is the rounding up at 7 decimals)",
+     "from": {
+      "json": "../overnight/zH_a0.4_hat.json",
+      "path": "rows/-1/g"
+     },
+     "check": {
+      "close": [
+       1.2921174500000001,
+       5e-08
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "overnight_zH_a0.49_hat",
+   "what": "g at the exact weight, x1 >= H, a = 0.49: 1.1895916 (lib_overnight.py z zH_a0.49_hat; not in the harness)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/window",
+   "run": [
+    "python",
+    "lib_overnight.py",
+    "z",
+    "zH_a0.49_hat",
+    "0.4499254846572876",
+    "0.4118115544319153",
+    "0.49",
+    "hat",
+    "12,14,16,18",
+    "H"
+   ],
+   "produces": [
+    "../overnight/zH_a0.49_hat.json"
+   ],
+   "expected": [
+    {
+     "label": "g (x1 >= H, a = 0.49) <= 1.1895916 (rounded up)",
+     "from": {
+      "json": "../overnight/zH_a0.49_hat.json",
+      "path": "rows/-1/g"
+     },
+     "check": {
+      "round_up": "1.1895916"
+     }
+    },
+    {
+     "label": "g (x1 >= H, a = 0.49) > 1.1895915 (1.1895916 is the rounding up at 7 decimals)",
+     "from": {
+      "json": "../overnight/zH_a0.49_hat.json",
+      "path": "rows/-1/g"
+     },
+     "check": {
+      "close": [
+       1.18959155,
+       5e-08
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "overnight_gw_a0.2",
+   "what": "g at the exact weight on the window, a = 0.2 (lib_overnight.py w gw_a0.2)",
+   "group": "slow",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/window",
+   "run": [
+    "python",
+    "lib_overnight.py",
+    "w",
+    "gw_a0.2",
+    "0.37",
+    "0.2664082497358322",
+    "0.2",
+    "hat",
+    "12,14,16,18",
+    "H",
+    "12"
+   ],
+   "produces": [
+    "../overnight/gw_a0.2.json",
+    "../overnight/sums_gw_a0.2.json"
+   ],
+   "admitted": [
+    {
+     "path_regex": "^/U$",
+     "rel": 1e-14,
+     "reason": "U, bound evaluated partly in double: gap at the 16th digit"
+    },
+    {
+     "path_regex": "/(margin|margin_notch_below|gain_I)$",
+     "rel": null,
+     "reason": "residual margins (~1e-15 to 1e-8) moved by U; their sign is checked separately (expected) and g is identical"
+    }
+   ],
+   "expected": [
+    {
+     "label": "row 0: margin > 0",
+     "from": {
+      "json": "../overnight/gw_a0.2.json",
+      "path": "rows/0/margin"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "row 1: margin > 0",
+     "from": {
+      "json": "../overnight/gw_a0.2.json",
+      "path": "rows/1/margin"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "row 2: margin > 0",
+     "from": {
+      "json": "../overnight/gw_a0.2.json",
+      "path": "rows/2/margin"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "row 3: margin > 0",
+     "from": {
+      "json": "../overnight/gw_a0.2.json",
+      "path": "rows/3/margin"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "row 0: sign of the notch below = committed",
+     "from": {
+      "json": "../overnight/gw_a0.2.json",
+      "path": "rows/0/notch_below_negative"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "row 1: sign of the notch below = committed",
+     "from": {
+      "json": "../overnight/gw_a0.2.json",
+      "path": "rows/1/notch_below_negative"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "row 2: sign of the notch below = committed",
+     "from": {
+      "json": "../overnight/gw_a0.2.json",
+      "path": "rows/2/notch_below_negative"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "row 3: sign of the notch below = committed",
+     "from": {
+      "json": "../overnight/gw_a0.2.json",
+      "path": "rows/3/notch_below_negative"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "final g (rounded up) = committed",
+     "from": {
+      "json": "../overnight/gw_a0.2.json",
+      "path": "rows/-1/g"
+     },
+     "check": {
+      "equal": 0.8640352043439634
+     }
+    }
+   ]
+  },
+  {
+   "id": "overnight_gw_a0.3",
+   "what": "g at the exact weight on the window, a = 0.3 (lib_overnight.py w gw_a0.3)",
+   "group": "slow",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/window",
+   "run": [
+    "python",
+    "lib_overnight.py",
+    "w",
+    "gw_a0.3",
+    "0.3590234375",
+    "0.28251849114894867",
+    "0.3",
+    "hat",
+    "12,14,16,18",
+    "H",
+    "12"
+   ],
+   "produces": [
+    "../overnight/gw_a0.3.json",
+    "../overnight/sums_gw_a0.3.json"
+   ],
+   "admitted": [
+    {
+     "path_regex": "^/U$",
+     "rel": 1e-14,
+     "reason": "U, bound evaluated partly in double: gap at the 16th digit"
+    },
+    {
+     "path_regex": "/(margin|margin_notch_below|gain_I)$",
+     "rel": null,
+     "reason": "residual margins (~1e-15 to 1e-8) moved by U; their sign is checked separately (expected) and g is identical"
+    }
+   ],
+   "expected": [
+    {
+     "label": "row 0: margin > 0",
+     "from": {
+      "json": "../overnight/gw_a0.3.json",
+      "path": "rows/0/margin"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "row 1: margin > 0",
+     "from": {
+      "json": "../overnight/gw_a0.3.json",
+      "path": "rows/1/margin"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "row 2: margin > 0",
+     "from": {
+      "json": "../overnight/gw_a0.3.json",
+      "path": "rows/2/margin"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "row 3: margin > 0",
+     "from": {
+      "json": "../overnight/gw_a0.3.json",
+      "path": "rows/3/margin"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "row 0: sign of the notch below = committed",
+     "from": {
+      "json": "../overnight/gw_a0.3.json",
+      "path": "rows/0/notch_below_negative"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "row 1: sign of the notch below = committed",
+     "from": {
+      "json": "../overnight/gw_a0.3.json",
+      "path": "rows/1/notch_below_negative"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "row 2: sign of the notch below = committed",
+     "from": {
+      "json": "../overnight/gw_a0.3.json",
+      "path": "rows/2/notch_below_negative"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "row 3: sign of the notch below = committed",
+     "from": {
+      "json": "../overnight/gw_a0.3.json",
+      "path": "rows/3/notch_below_negative"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "final g (rounded up) = committed",
+     "from": {
+      "json": "../overnight/gw_a0.3.json",
+      "path": "rows/-1/g"
+     },
+     "check": {
+      "equal": 0.8232526166830212
+     }
+    }
+   ]
+  },
+  {
+   "id": "overnight_gw_a0.49",
+   "what": "g at the exact weight on the window, a = 0.49 (lib_overnight.py w gw_a0.49)",
+   "group": "slow",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/window",
+   "run": [
+    "python",
+    "lib_overnight.py",
+    "w",
+    "gw_a0.49",
+    "0.3058139902353287",
+    "0.23077580332756042",
+    "0.49",
+    "hat",
+    "12,14,16,18",
+    "H",
+    "12"
+   ],
+   "produces": [
+    "../overnight/gw_a0.49.json",
+    "../overnight/sums_gw_a0.49.json"
+   ],
+   "admitted": [
+    {
+     "path_regex": "^/U$",
+     "rel": 1e-14,
+     "reason": "U, bound evaluated partly in double: gap at the 16th digit"
+    },
+    {
+     "path_regex": "/(margin|margin_notch_below|gain_I)$",
+     "rel": null,
+     "reason": "residual margins (~1e-15 to 1e-8) moved by U; their sign is checked separately (expected) and g is identical"
+    }
+   ],
+   "expected": [
+    {
+     "label": "row 0: margin > 0",
+     "from": {
+      "json": "../overnight/gw_a0.49.json",
+      "path": "rows/0/margin"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "row 1: margin > 0",
+     "from": {
+      "json": "../overnight/gw_a0.49.json",
+      "path": "rows/1/margin"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "row 2: margin > 0",
+     "from": {
+      "json": "../overnight/gw_a0.49.json",
+      "path": "rows/2/margin"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "row 3: margin > 0",
+     "from": {
+      "json": "../overnight/gw_a0.49.json",
+      "path": "rows/3/margin"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "row 0: sign of the notch below = committed",
+     "from": {
+      "json": "../overnight/gw_a0.49.json",
+      "path": "rows/0/notch_below_negative"
+     },
+     "check": {
+      "equal": false
+     }
+    },
+    {
+     "label": "row 1: sign of the notch below = committed",
+     "from": {
+      "json": "../overnight/gw_a0.49.json",
+      "path": "rows/1/notch_below_negative"
+     },
+     "check": {
+      "equal": false
+     }
+    },
+    {
+     "label": "row 2: sign of the notch below = committed",
+     "from": {
+      "json": "../overnight/gw_a0.49.json",
+      "path": "rows/2/notch_below_negative"
+     },
+     "check": {
+      "equal": false
+     }
+    },
+    {
+     "label": "row 3: sign of the notch below = committed",
+     "from": {
+      "json": "../overnight/gw_a0.49.json",
+      "path": "rows/3/notch_below_negative"
+     },
+     "check": {
+      "equal": false
+     }
+    },
+    {
+     "label": "final g (rounded up) = committed",
+     "from": {
+      "json": "../overnight/gw_a0.49.json",
+      "path": "rows/-1/g"
+     },
+     "check": {
+      "equal": 0.4470189496046779
+     }
+    },
+    {
+     "label": "g (the value posed by zone/r7_balls.py) <= 0.4470190 (rounded up)",
+     "from": {
+      "json": "../overnight/gw_a0.49.json",
+      "path": "rows/-1/g"
+     },
+     "check": {
+      "round_up": "0.4470190"
+     }
+    },
+    {
+     "label": "g (the value posed by zone/r7_balls.py) > 0.4470189 (0.4470190 is the rounding up at 7 decimals)",
+     "from": {
+      "json": "../overnight/gw_a0.49.json",
+      "path": "rows/-1/g"
+     },
+     "check": {
+      "close": [
+       0.44701895,
+       5e-08
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "overnight_gw_a0.4",
+   "what": "g at the exact weight on the window, a = 0.4 (lib_overnight.py w gw_a0.4)",
+   "group": "slow",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/window",
+   "run": [
+    "python",
+    "lib_overnight.py",
+    "w",
+    "gw_a0.4",
+    "0.338046875",
+    "0.2735004276037216",
+    "0.4",
+    "hat",
+    "12,14,16,18",
+    "H",
+    "12"
+   ],
+   "produces": [
+    "../overnight/gw_a0.4.json",
+    "../overnight/sums_gw_a0.4.json"
+   ],
+   "admitted": [
+    {
+     "path_regex": "^/U$",
+     "rel": 1e-14,
+     "reason": "U, bound evaluated partly in double: gap at the 16th digit"
+    },
+    {
+     "path_regex": "/(margin|margin_notch_below|gain_I)$",
+     "rel": null,
+     "reason": "residual margins (~1e-15 to 1e-8) moved by U; their sign is checked separately (expected) and g is identical"
+    }
+   ],
+   "expected": [
+    {
+     "label": "row 0: margin > 0",
+     "from": {
+      "json": "../overnight/gw_a0.4.json",
+      "path": "rows/0/margin"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "row 1: margin > 0",
+     "from": {
+      "json": "../overnight/gw_a0.4.json",
+      "path": "rows/1/margin"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "row 2: margin > 0",
+     "from": {
+      "json": "../overnight/gw_a0.4.json",
+      "path": "rows/2/margin"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "row 3: margin > 0",
+     "from": {
+      "json": "../overnight/gw_a0.4.json",
+      "path": "rows/3/margin"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "row 0: sign of the notch below = committed",
+     "from": {
+      "json": "../overnight/gw_a0.4.json",
+      "path": "rows/0/notch_below_negative"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "row 1: sign of the notch below = committed",
+     "from": {
+      "json": "../overnight/gw_a0.4.json",
+      "path": "rows/1/notch_below_negative"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "row 2: sign of the notch below = committed",
+     "from": {
+      "json": "../overnight/gw_a0.4.json",
+      "path": "rows/2/notch_below_negative"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "row 3: sign of the notch below = committed",
+     "from": {
+      "json": "../overnight/gw_a0.4.json",
+      "path": "rows/3/notch_below_negative"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "final g (rounded up) = committed",
+     "from": {
+      "json": "../overnight/gw_a0.4.json",
+      "path": "rows/-1/g"
+     },
+     "check": {
+      "equal": 0.700979110551998
+     }
+    },
+    {
+     "label": "g <= 0.7009792 (rounded up)",
+     "from": {
+      "json": "../overnight/gw_a0.4.json",
+      "path": "rows/-1/g"
+     },
+     "check": {
+      "round_up": "0.7009792"
+     }
+    },
+    {
+     "label": "g > 0.7009791 (0.7009792 is the rounding up at 7 decimals)",
+     "from": {
+      "json": "../overnight/gw_a0.4.json",
+      "path": "rows/-1/g"
+     },
+     "check": {
+      "close": [
+       0.70097915,
+       5e-08
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "n5_alone_0.3125",
+   "what": "Floor of X: arches that pass alone, S = 0.3125, X = 10^8 (n5_alone.py; log t3/log_n5_d.txt)",
+   "group": "slow",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t3",
+   "run": [
+    "python",
+    "n5_alone.py",
+    "0.3125",
+    "1e8"
+   ],
+   "expected": [
+    {
+     "label": "arches alone / arches = 0 491",
+     "from": {
+      "stdout_regex": "(\\d+ \\d+)\\s*$"
+     },
+     "check": {
+      "equal": "0 491"
+     }
+    }
+   ]
+  },
+  {
+   "id": "n5_alone_0.328125",
+   "what": "Floor of X: arches that pass alone, S = 0.328125, X = 10^8 (n5_alone.py; log t3/log_n5_d.txt)",
+   "group": "slow",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t3",
+   "run": [
+    "python",
+    "n5_alone.py",
+    "0.328125",
+    "1e8"
+   ],
+   "expected": [
+    {
+     "label": "arches alone / arches = 226 491",
+     "from": {
+      "stdout_regex": "(\\d+ \\d+)\\s*$"
+     },
+     "check": {
+      "equal": "226 491"
+     }
+    }
+   ]
+  },
+  {
+   "id": "n1_0.4375_1000000",
+   "what": "Windows by the margin, S = 0.4375, X = 1000000 (n1_r3.py)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t3",
+   "run": [
+    "python",
+    "n1_r3.py",
+    "0.4375",
+    "1000000"
+   ],
+   "produces": [
+    "n1_0.4375_1000000.json"
+   ]
+  },
+  {
+   "id": "n1_0.42578125_1000000",
+   "what": "Windows by the margin, S = 0.42578125, X = 1000000 (n1_r3.py)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t3",
+   "run": [
+    "python",
+    "n1_r3.py",
+    "0.42578125",
+    "1000000"
+   ],
+   "produces": [
+    "n1_0.42578125_1000000.json"
+   ]
+  },
+  {
+   "id": "n1_0.40234375_1000000",
+   "what": "Windows by the margin, S = 0.40234375, X = 1000000 (n1_r3.py)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t3",
+   "run": [
+    "python",
+    "n1_r3.py",
+    "0.40234375",
+    "1000000"
+   ],
+   "produces": [
+    "n1_0.40234375_1000000.json"
+   ]
+  },
+  {
+   "id": "n1_0.359375_1000000",
+   "what": "Windows by the margin, S = 0.359375, X = 1000000 (n1_r3.py)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t3",
+   "run": [
+    "python",
+    "n1_r3.py",
+    "0.359375",
+    "1000000",
+    "c"
+   ],
+   "produces": [
+    "n1_0.359375_1000000.json"
+   ]
+  },
+  {
+   "id": "n1_0.375_1000000",
+   "what": "Windows by the margin, S = 0.375, X = 1000000 (n1_r3.py)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t3",
+   "run": [
+    "python",
+    "n1_r3.py",
+    "0.375",
+    "1000000",
+    "c"
+   ],
+   "produces": [
+    "n1_0.375_1000000.json"
+   ]
+  },
+  {
+   "id": "n1_0.40625_10000000",
+   "what": "Windows by the margin, S = 0.40625, X = 10000000 (n1_r3.py)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t3",
+   "run": [
+    "python",
+    "n1_r3.py",
+    "0.40625",
+    "10000000"
+   ],
+   "produces": [
+    "n1_0.40625_10000000.json"
+   ]
+  },
+  {
+   "id": "n1_0.39453125_10000000",
+   "what": "Windows by the margin, S = 0.39453125, X = 10000000 (n1_r3.py)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t3",
+   "run": [
+    "python",
+    "n1_r3.py",
+    "0.39453125",
+    "10000000"
+   ],
+   "produces": [
+    "n1_0.39453125_10000000.json"
+   ]
+  },
+  {
+   "id": "n1_0.37109375_10000000",
+   "what": "Windows by the margin, S = 0.37109375, X = 10000000 (n1_r3.py)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t3",
+   "run": [
+    "python",
+    "n1_r3.py",
+    "0.37109375",
+    "10000000"
+   ],
+   "produces": [
+    "n1_0.37109375_10000000.json"
+   ]
+  },
+  {
+   "id": "n1_0.328125_10000000",
+   "what": "Windows by the margin, S = 0.328125, X = 10000000 (n1_r3.py)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t3",
+   "run": [
+    "python",
+    "n1_r3.py",
+    "0.328125",
+    "10000000",
+    "c"
+   ],
+   "produces": [
+    "n1_0.328125_10000000.json"
+   ]
+  },
+  {
+   "id": "n1_0.34375_10000000",
+   "what": "Windows by the margin, S = 0.34375, X = 10000000 (n1_r3.py)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t3",
+   "run": [
+    "python",
+    "n1_r3.py",
+    "0.34375",
+    "10000000",
+    "c"
+   ],
+   "produces": [
+    "n1_0.34375_10000000.json"
+   ]
+  },
+  {
+   "id": "n1_0.5_10000000",
+   "what": "Windows by the margin, S = 0.5, X = 10000000 (n1_r3.py)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t3",
+   "run": [
+    "python",
+    "n1_r3.py",
+    "0.5",
+    "10000000",
+    "a"
+   ],
+   "produces": [
+    "n1_0.5_10000000.json"
+   ]
+  },
+  {
+   "id": "n1_0.37890625_100000000",
+   "what": "Windows by the margin, S = 0.37890625, X = 100000000 (n1_r3.py)",
+   "group": "slow",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t3",
+   "run": [
+    "python",
+    "n1_r3.py",
+    "0.37890625",
+    "100000000"
+   ],
+   "produces": [
+    "n1_0.37890625_100000000.json"
+   ]
+  },
+  {
+   "id": "n1_0.375_100000000",
+   "what": "Windows by the margin, S = 0.375, X = 100000000 (n1_r3.py)",
+   "group": "slow",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t3",
+   "run": [
+    "python",
+    "n1_r3.py",
+    "0.375",
+    "100000000"
+   ],
+   "produces": [
+    "n1_0.375_100000000.json"
+   ]
+  },
+  {
+   "id": "n1_0.34765625_100000000",
+   "what": "Windows by the margin, S = 0.34765625, X = 100000000 (n1_r3.py)",
+   "group": "slow",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t3",
+   "run": [
+    "python",
+    "n1_r3.py",
+    "0.34765625",
+    "100000000"
+   ],
+   "produces": [
+    "n1_0.34765625_100000000.json"
+   ]
+  },
+  {
+   "id": "cert_U_0.51953125_100000",
+   "what": "Fixed family in balls, S = 0.51953125, X = 100000 (b_cert.py U)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t3",
+   "run": [
+    "python",
+    "b_cert.py",
+    "0.51953125",
+    "100000",
+    "U"
+   ],
+   "produces": [
+    "cert_0.51953125_100000_U.json"
+   ],
+   "admitted": [
+    {
+     "path_regex": "/t$",
+     "rel": null,
+     "reason": "elapsed time (seconds) at the window"
+    }
+   ]
+  },
+  {
+   "id": "cert_U_0.47265625_1000000",
+   "what": "Fixed family in balls, S = 0.47265625, X = 1000000 (b_cert.py U)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t3",
+   "run": [
+    "python",
+    "b_cert.py",
+    "0.47265625",
+    "1000000",
+    "U"
+   ],
+   "produces": [
+    "cert_0.47265625_1000000_U.json"
+   ],
+   "admitted": [
+    {
+     "path_regex": "/t$",
+     "rel": null,
+     "reason": "elapsed time (seconds) at the window"
+    }
+   ]
+  },
+  {
+   "id": "cert_U_0.4375_10000000",
+   "what": "Fixed family in balls, S = 0.4375, X = 10000000 (b_cert.py U)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t3",
+   "run": [
+    "python",
+    "b_cert.py",
+    "0.4375",
+    "10000000",
+    "U"
+   ],
+   "produces": [
+    "cert_0.4375_10000000_U.json"
+   ],
+   "admitted": [
+    {
+     "path_regex": "/t$",
+     "rel": null,
+     "reason": "elapsed time (seconds) at the window"
+    }
+   ]
+  },
+  {
+   "id": "cert_U_0.41015625_100000000",
+   "what": "Fixed family in balls, S = 0.41015625, X = 100000000 (b_cert.py U)",
+   "group": "slow",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t3",
+   "run": [
+    "python",
+    "b_cert.py",
+    "0.41015625",
+    "100000000",
+    "U"
+   ],
+   "produces": [
+    "cert_0.41015625_100000000_U.json"
+   ],
+   "admitted": [
+    {
+     "path_regex": "/t$",
+     "rel": null,
+     "reason": "elapsed time (seconds) at the window"
+    }
+   ]
+  },
+  {
+   "id": "cert_U_0.515625_100000",
+   "what": "Fixed family in balls, S = 0.515625, X = 100000 (b_cert.py U; committed certificate, not in the harness)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t3",
+   "run": [
+    "python",
+    "b_cert.py",
+    "0.515625",
+    "100000",
+    "U"
+   ],
+   "produces": [
+    "cert_0.515625_100000_U.json"
+   ],
+   "admitted": [
+    {
+     "path_regex": "/t$",
+     "rel": null,
+     "reason": "elapsed time (seconds) at the window"
+    }
+   ]
+  },
+  {
+   "id": "cert_U_0.46875_1000000",
+   "what": "Fixed family in balls, S = 0.46875, X = 1000000 (b_cert.py U; committed certificate, not in the harness)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t3",
+   "run": [
+    "python",
+    "b_cert.py",
+    "0.46875",
+    "1000000",
+    "U"
+   ],
+   "produces": [
+    "cert_0.46875_1000000_U.json"
+   ],
+   "admitted": [
+    {
+     "path_regex": "/t$",
+     "rel": null,
+     "reason": "elapsed time (seconds) at the window"
+    }
+   ]
+  },
+  {
+   "id": "cert_U_0.43359375_10000000",
+   "what": "Fixed family in balls, S = 0.43359375, X = 10000000 (b_cert.py U; committed certificate, not in the harness)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t3",
+   "run": [
+    "python",
+    "b_cert.py",
+    "0.43359375",
+    "10000000",
+    "U"
+   ],
+   "produces": [
+    "cert_0.43359375_10000000_U.json"
+   ],
+   "admitted": [
+    {
+     "path_regex": "/t$",
+     "rel": null,
+     "reason": "elapsed time (seconds) at the window"
+    }
+   ]
+  },
+  {
+   "id": "cert_U_0.40625_100000000",
+   "what": "Fixed family in balls, S = 0.40625, X = 100000000 (b_cert.py U; committed certificate, not in the harness)",
+   "group": "slow",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t3",
+   "run": [
+    "python",
+    "b_cert.py",
+    "0.40625",
+    "100000000",
+    "U"
+   ],
+   "produces": [
+    "cert_0.40625_100000000_U.json"
+   ],
+   "admitted": [
+    {
+     "path_regex": "/t$",
+     "rel": null,
+     "reason": "elapsed time (seconds) at the window"
+    }
+   ]
+  },
+  {
+   "id": "cert_R1_fake",
+   "what": "Certificate at the centres of the paper and fake zero, S = 0.5, X = 10^7 (b_cert.py R1 fake)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t3",
+   "run": [
+    "python",
+    "b_cert.py",
+    "0.5",
+    "10000000",
+    "R1",
+    "fake"
+   ],
+   "produces": [
+    "cert_0.5_10000000_R1.json"
+   ],
+   "admitted": [
+    {
+     "path_regex": "/t$",
+     "rel": null,
+     "reason": "elapsed time (seconds) at the window"
+    }
+   ]
+  },
+  {
+   "id": "pilot_main_table",
+   "what": "Pilot of the Hand: table of B and t (pilot_main.py table -> table_Bt.npz, not committed)",
+   "group": "slow",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t4",
+   "run": [
+    "python",
+    "pilot_main.py",
+    "table"
+   ],
+   "produces": [
+    "table_Bt.npz"
+   ],
+   "not_committed": [
+    "table_Bt.npz"
+   ]
+  },
+  {
+   "id": "pilot_main_H",
+   "what": "Pilot of the Hand, case H, a = 0, Phi: three starts (pilot_main.py case H 0.0 phi; reads table_Bt.npz)",
+   "group": "slow",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t4",
+   "run": [
+    "python",
+    "pilot_main.py",
+    "case",
+    "H",
+    "0.0",
+    "phi"
+   ],
+   "produces": [
+    "case_H_0.0_phi.json"
+   ],
+   "tol": 1e-06,
+   "tol_abs": 1e-09
+  },
+  {
+   "id": "cert_main_H",
+   "what": "Theorem W at two centres, a = 0.49, x1 >= H (cert_main.py H 0.49 hat free; writes t4/overnight/m_H_0.49_hat_free.json, compared value by value with the committed overnight/m_H_0.49_hat_free.json)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t4",
+   "run": [
+    "python",
+    "cert_main.py",
+    "H",
+    "0.49",
+    "hat",
+    "free"
+   ],
+   "produces": [
+    "overnight/m_H_0.49_hat_free.json"
+   ],
+   "expected": [
+    {
+     "label": "name = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "name"
+     },
+     "check": {
+      "equal": "m_H_0.49_hat_free"
+     }
+    },
+    {
+     "label": "weight = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "weight"
+     },
+     "check": {
+      "equal": "hat"
+     }
+    },
+    {
+     "label": "X = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "X"
+     },
+     "check": {
+      "equal": 100000000
+     }
+    },
+    {
+     "label": "S = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "S"
+     },
+     "check": {
+      "close": [
+       0.46265625,
+       4.6265625e-13
+      ]
+     }
+    },
+    {
+     "label": "t = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "t"
+     },
+     "check": {
+      "close": [
+       0.4138832092285156,
+       4.138832092285156e-13
+      ]
+     }
+    },
+    {
+     "label": "a = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "a"
+     },
+     "check": {
+      "close": [
+       0.49,
+       4.899999999999999e-13
+      ]
+     }
+    },
+    {
+     "label": "T = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "T"
+     },
+     "check": {
+      "equal": "3000175332800"
+     }
+    },
+    {
+     "label": "L = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "L"
+     },
+     "check": {
+      "equal": 0
+     }
+    },
+    {
+     "label": "Q_head = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "Q_head"
+     },
+     "check": {
+      "equal": "[13.4457293340002073641840907392 +/- 4.03e-29]"
+     }
+    },
+    {
+     "label": "tail = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "tail"
+     },
+     "check": {
+      "equal": "[0.000168212905162487400148979313738 +/- 3.65e-34]"
+     }
+    },
+    {
+     "label": "A = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "A"
+     },
+     "check": {
+      "equal": "[26.8918147807447822289048482469 +/- 4.41e-29]"
+     }
+    },
+    {
+     "label": "density = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "density"
+     },
+     "check": {
+      "equal": "[2.56939921833762644837348701370e-6 +/- 1.57e-36]"
+     }
+    },
+    {
+     "label": "kappa = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "kappa"
+     },
+     "check": {
+      "equal": 6
+     }
+    },
+    {
+     "label": "U = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "U"
+     },
+     "check": {
+      "equal": "[-0.878374742206110303662044256041 +/- 1.03e-31]"
+     }
+    },
+    {
+     "label": "Y = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "Y"
+     },
+     "check": {
+      "equal": 3
+     }
+    },
+    {
+     "label": "R = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "R"
+     },
+     "check": {
+      "equal": "[1.3136404e-16 +/- 4.29e-24]"
+     }
+    },
+    {
+     "label": "D = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "D"
+     },
+     "check": {
+      "equal": "[4.279965251067629141275294 +/- 1.18e-25]"
+     }
+    },
+    {
+     "label": "rows/0/m = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/0/m"
+     },
+     "check": {
+      "equal": 12
+     }
+    },
+    {
+     "label": "rows/0/g = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/0/g"
+     },
+     "check": {
+      "close": [
+       1.1920609008219567,
+       1.1920609008219566e-12
+      ]
+     }
+    },
+    {
+     "label": "rows/0/j = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/0/j"
+     },
+     "check": {
+      "equal": 52
+     }
+    },
+    {
+     "label": "rows/0/margin = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/0/margin"
+     },
+     "check": {
+      "equal": "[4.5215117e-16 +/- 4.18e-24]"
+     }
+    },
+    {
+     "label": "rows/0/margin_notch_below = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/0/margin_notch_below"
+     },
+     "check": {
+      "equal": "[-9.7057031e-16 +/- 1.67e-24]"
+     }
+    },
+    {
+     "label": "rows/0/notch_below_negative = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/0/notch_below_negative"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "rows/0/gain_I = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/0/gain_I"
+     },
+     "check": {
+      "equal": null
+     }
+    },
+    {
+     "label": "rows/0/rule_held = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/0/rule_held"
+     },
+     "check": {
+      "equal": false
+     }
+    },
+    {
+     "label": "rows/0/g_raw = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/0/g_raw"
+     },
+     "check": {
+      "close": [
+       1.1920609008219567,
+       1.1920609008219566e-12
+      ]
+     }
+    },
+    {
+     "label": "rows/0/at_edge_S_sqrt2 = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/0/at_edge_S_sqrt2"
+     },
+     "check": {
+      "equal": false
+     }
+    },
+    {
+     "label": "rows/0/lobe_cond = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/0/lobe_cond"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "rows/0/peak = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/0/peak"
+     },
+     "check": {
+      "equal": "[0.0075230178015821751356 +/- 3.78e-23]"
+     }
+    },
+    {
+     "label": "rows/0/peak_y = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/0/peak_y"
+     },
+     "check": {
+      "close": [
+       1.023065512760453,
+       1.023065512760453e-12
+      ]
+     }
+    },
+    {
+     "label": "rows/0/peak_d = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/0/peak_d"
+     },
+     "check": {
+      "close": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "label": "rows/0/cells = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/0/cells"
+     },
+     "check": {
+      "equal": 7538
+     }
+    },
+    {
+     "label": "rows/0/stats/trapezoid = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/0/stats/trapezoid"
+     },
+     "check": {
+      "equal": 6758
+     }
+    },
+    {
+     "label": "rows/0/stats/midpoint = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/0/stats/midpoint"
+     },
+     "check": {
+      "equal": 365
+     }
+    },
+    {
+     "label": "rows/0/stats/plateau = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/0/stats/plateau"
+     },
+     "check": {
+      "equal": 148
+     }
+    },
+    {
+     "label": "rows/0/stats/gauss = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/0/stats/gauss"
+     },
+     "check": {
+      "equal": 260
+     }
+    },
+    {
+     "label": "rows/0/stats/fallback = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/0/stats/fallback"
+     },
+     "check": {
+      "equal": 7
+     }
+    },
+    {
+     "label": "rows/0/slope_gain = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/0/slope_gain"
+     },
+     "check": {
+      "equal": "[0.1305129185 +/- 6.64e-12]"
+     }
+    },
+    {
+     "label": "rows/0/slope_cost = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/0/slope_cost"
+     },
+     "check": {
+      "equal": "[0.01557413830 +/- 4.52e-12]"
+     }
+    },
+    {
+     "label": "rows/0/slope_ok = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/0/slope_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "rows/1/m = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/1/m"
+     },
+     "check": {
+      "equal": 14
+     }
+    },
+    {
+     "label": "rows/1/g = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/1/g"
+     },
+     "check": {
+      "close": [
+       1.1920609027147293,
+       1.1920609027147292e-12
+      ]
+     }
+    },
+    {
+     "label": "rows/1/j = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/1/j"
+     },
+     "check": {
+      "equal": 26
+     }
+    },
+    {
+     "label": "rows/1/margin = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/1/margin"
+     },
+     "check": {
+      "equal": "[2.9797482e-8 +/- 3.61e-16]"
+     }
+    },
+    {
+     "label": "rows/1/margin_notch_below = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/1/margin_notch_below"
+     },
+     "check": {
+      "equal": "[-6.5679743e-8 +/- 2.36e-16]"
+     }
+    },
+    {
+     "label": "rows/1/notch_below_negative = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/1/notch_below_negative"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "rows/1/gain_I = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/1/gain_I"
+     },
+     "check": {
+      "close": [
+       3.965555434681802e-09,
+       3.965555434681802e-21
+      ]
+     }
+    },
+    {
+     "label": "rows/1/rule_held = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/1/rule_held"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "rows/1/g_raw = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/1/g_raw"
+     },
+     "check": {
+      "close": [
+       1.1920608980642267,
+       1.1920608980642267e-12
+      ]
+     }
+    },
+    {
+     "label": "rows/1/at_edge_S_sqrt2 = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/1/at_edge_S_sqrt2"
+     },
+     "check": {
+      "equal": false
+     }
+    },
+    {
+     "label": "rows/1/lobe_cond = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/1/lobe_cond"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "rows/1/peak = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/1/peak"
+     },
+     "check": {
+      "equal": "[0.0075231206748829638831 +/- 2.88e-23]"
+     }
+    },
+    {
+     "label": "rows/1/peak_y = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/1/peak_y"
+     },
+     "check": {
+      "close": [
+       1.0230640822489785,
+       1.0230640822489785e-12
+      ]
+     }
+    },
+    {
+     "label": "rows/1/peak_d = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/1/peak_d"
+     },
+     "check": {
+      "close": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "label": "rows/1/cells = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/1/cells"
+     },
+     "check": {
+      "equal": 30144
+     }
+    },
+    {
+     "label": "rows/1/stats/trapezoid = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/1/stats/trapezoid"
+     },
+     "check": {
+      "equal": 27037
+     }
+    },
+    {
+     "label": "rows/1/stats/midpoint = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/1/stats/midpoint"
+     },
+     "check": {
+      "equal": 1463
+     }
+    },
+    {
+     "label": "rows/1/stats/plateau = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/1/stats/plateau"
+     },
+     "check": {
+      "equal": 601
+     }
+    },
+    {
+     "label": "rows/1/stats/gauss = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/1/stats/gauss"
+     },
+     "check": {
+      "equal": 1036
+     }
+    },
+    {
+     "label": "rows/1/stats/fallback = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/1/stats/fallback"
+     },
+     "check": {
+      "equal": 7
+     }
+    },
+    {
+     "label": "rows/1/slope_gain = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/1/slope_gain"
+     },
+     "check": {
+      "equal": "[0.1305129185 +/- 6.64e-12]"
+     }
+    },
+    {
+     "label": "rows/1/slope_cost = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/1/slope_cost"
+     },
+     "check": {
+      "equal": "[0.01557413742 +/- 2.69e-12]"
+     }
+    },
+    {
+     "label": "rows/1/slope_ok = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "rows/1/slope_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "form = committed ../overnight/m_H_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_H_0.49_hat_free.json",
+      "path": "form"
+     },
+     "check": {
+      "equal": "free"
+     }
+    }
+   ],
+   "not_committed": [
+    "overnight/m_H_0.49_hat_free.json"
+   ]
+  },
+  {
+   "id": "cert_main_1e20",
+   "what": "Theorem W at two centres, a = 0.49, x1 >= 1e20 (cert_main.py 1e20 0.49 hat free; writes t4/overnight/m_1e20_0.49_hat_free.json, compared value by value with the committed overnight/m_1e20_0.49_hat_free.json)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t4",
+   "run": [
+    "python",
+    "cert_main.py",
+    "1e20",
+    "0.49",
+    "hat",
+    "free"
+   ],
+   "produces": [
+    "overnight/m_1e20_0.49_hat_free.json"
+   ],
+   "expected": [
+    {
+     "label": "name = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "name"
+     },
+     "check": {
+      "equal": "m_1e20_0.49_hat_free"
+     }
+    },
+    {
+     "label": "weight = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "weight"
+     },
+     "check": {
+      "equal": "hat"
+     }
+    },
+    {
+     "label": "X = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "X"
+     },
+     "check": {
+      "equal": 100000000
+     }
+    },
+    {
+     "label": "S = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "S"
+     },
+     "check": {
+      "close": [
+       0.40737548828125,
+       4.0737548828124997e-13
+      ]
+     }
+    },
+    {
+     "label": "t = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "t"
+     },
+     "check": {
+      "close": [
+       0.3283233642578125,
+       3.283233642578125e-13
+      ]
+     }
+    },
+    {
+     "label": "a = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "a"
+     },
+     "check": {
+      "close": [
+       0.49,
+       4.899999999999999e-13
+      ]
+     }
+    },
+    {
+     "label": "T = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "T"
+     },
+     "check": {
+      "equal": "100000000000000000000"
+     }
+    },
+    {
+     "label": "L = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "L"
+     },
+     "check": {
+      "equal": 0
+     }
+    },
+    {
+     "label": "Q_head = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "Q_head"
+     },
+     "check": {
+      "equal": "[22.0940188581545426989415921635 +/- 2.88e-30]"
+     }
+    },
+    {
+     "label": "tail = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "tail"
+     },
+     "check": {
+      "equal": "[0.0127204061783037297332656398219 +/- 2.32e-32]"
+     }
+    },
+    {
+     "label": "A = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "A"
+     },
+     "check": {
+      "equal": "[44.2138247934715671081638657844 +/- 1.56e-29]"
+     }
+    },
+    {
+     "label": "density = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "density"
+     },
+     "check": {
+      "equal": "[3.97922333198041094771894649310e-5 +/- 4.03e-35]"
+     }
+    },
+    {
+     "label": "kappa = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "kappa"
+     },
+     "check": {
+      "equal": 6
+     }
+    },
+    {
+     "label": "U = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "U"
+     },
+     "check": {
+      "equal": "[-1.59695288371420048633049971046 +/- 4.81e-30]"
+     }
+    },
+    {
+     "label": "Y = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "Y"
+     },
+     "check": {
+      "equal": 3
+     }
+    },
+    {
+     "label": "R = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "R"
+     },
+     "check": {
+      "equal": "[1.2893342e-21 +/- 4.06e-29]"
+     }
+    },
+    {
+     "label": "D = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "D"
+     },
+     "check": {
+      "equal": "[7.036848768879998483510149 +/- 3.88e-25]"
+     }
+    },
+    {
+     "label": "rows/0/m = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/0/m"
+     },
+     "check": {
+      "equal": 12
+     }
+    },
+    {
+     "label": "rows/0/g = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/0/g"
+     },
+     "check": {
+      "close": [
+       0.9728567520329539,
+       9.728567520329538e-13
+      ]
+     }
+    },
+    {
+     "label": "rows/0/j = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/0/j"
+     },
+     "check": {
+      "equal": 52
+     }
+    },
+    {
+     "label": "rows/0/margin = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/0/margin"
+     },
+     "check": {
+      "equal": "[1.0864560e-15 +/- 3.31e-23]"
+     }
+    },
+    {
+     "label": "rows/0/margin_notch_below = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/0/margin_notch_below"
+     },
+     "check": {
+      "equal": "[-1.6545835e-15 +/- 4.35e-23]"
+     }
+    },
+    {
+     "label": "rows/0/notch_below_negative = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/0/notch_below_negative"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "rows/0/gain_I = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/0/gain_I"
+     },
+     "check": {
+      "equal": null
+     }
+    },
+    {
+     "label": "rows/0/rule_held = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/0/rule_held"
+     },
+     "check": {
+      "equal": false
+     }
+    },
+    {
+     "label": "rows/0/g_raw = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/0/g_raw"
+     },
+     "check": {
+      "close": [
+       0.9728567520329539,
+       9.728567520329538e-13
+      ]
+     }
+    },
+    {
+     "label": "rows/0/at_edge_S_sqrt2 = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/0/at_edge_S_sqrt2"
+     },
+     "check": {
+      "equal": false
+     }
+    },
+    {
+     "label": "rows/0/lobe_cond = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/0/lobe_cond"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "rows/0/peak = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/0/peak"
+     },
+     "check": {
+      "equal": "[0.023838493377691063842 +/- 3.42e-22]"
+     }
+    },
+    {
+     "label": "rows/0/peak_y = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/0/peak_y"
+     },
+     "check": {
+      "close": [
+       0.8687146157889258,
+       8.687146157889258e-13
+      ]
+     }
+    },
+    {
+     "label": "rows/0/peak_d = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/0/peak_d"
+     },
+     "check": {
+      "close": [
+       0.5,
+       5e-13
+      ]
+     }
+    },
+    {
+     "label": "rows/0/cells = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/0/cells"
+     },
+     "check": {
+      "equal": 7117
+     }
+    },
+    {
+     "label": "rows/0/stats/trapezoid = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/0/stats/trapezoid"
+     },
+     "check": {
+      "equal": 6215
+     }
+    },
+    {
+     "label": "rows/0/stats/midpoint = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/0/stats/midpoint"
+     },
+     "check": {
+      "equal": 450
+     }
+    },
+    {
+     "label": "rows/0/stats/plateau = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/0/stats/plateau"
+     },
+     "check": {
+      "equal": 418
+     }
+    },
+    {
+     "label": "rows/0/stats/gauss = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/0/stats/gauss"
+     },
+     "check": {
+      "equal": 23
+     }
+    },
+    {
+     "label": "rows/0/stats/fallback = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/0/stats/fallback"
+     },
+     "check": {
+      "equal": 11
+     }
+    },
+    {
+     "label": "rows/0/slope_gain = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/0/slope_gain"
+     },
+     "check": {
+      "equal": "[0.1149185035 +/- 4.05e-11]"
+     }
+    },
+    {
+     "label": "rows/0/slope_cost = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/0/slope_cost"
+     },
+     "check": {
+      "equal": "[0.02124632360 +/- 1.91e-13]"
+     }
+    },
+    {
+     "label": "rows/0/slope_ok = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/0/slope_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "rows/1/m = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/1/m"
+     },
+     "check": {
+      "equal": 14
+     }
+    },
+    {
+     "label": "rows/1/g = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/1/g"
+     },
+     "check": {
+      "close": [
+       0.9728567600250244,
+       9.728567600250244e-13
+      ]
+     }
+    },
+    {
+     "label": "rows/1/j = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/1/j"
+     },
+     "check": {
+      "equal": 24
+     }
+    },
+    {
+     "label": "rows/1/margin = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/1/margin"
+     },
+     "check": {
+      "equal": "[4.3600664e-7 +/- 1.79e-17]"
+     }
+    },
+    {
+     "label": "rows/1/margin_notch_below = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/1/margin_notch_below"
+     },
+     "check": {
+      "equal": "[-2.9978558e-7 +/- 3.52e-15]"
+     }
+    },
+    {
+     "label": "rows/1/notch_below_negative = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/1/notch_below_negative"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "rows/1/gain_I = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/1/gain_I"
+     },
+     "check": {
+      "close": [
+       4.570147386621267e-08,
+       4.570147386621267e-20
+      ]
+     }
+    },
+    {
+     "label": "rows/1/rule_held = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/1/rule_held"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "rows/1/g_raw = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/1/g_raw"
+     },
+     "check": {
+      "close": [
+       0.9728567247052398,
+       9.728567247052396e-13
+      ]
+     }
+    },
+    {
+     "label": "rows/1/at_edge_S_sqrt2 = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/1/at_edge_S_sqrt2"
+     },
+     "check": {
+      "equal": false
+     }
+    },
+    {
+     "label": "rows/1/lobe_cond = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/1/lobe_cond"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "rows/1/peak = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/1/peak"
+     },
+     "check": {
+      "equal": "[0.023838493377691070594 +/- 3.66e-22]"
+     }
+    },
+    {
+     "label": "rows/1/peak_y = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/1/peak_y"
+     },
+     "check": {
+      "close": [
+       0.8687146151652623,
+       8.687146151652622e-13
+      ]
+     }
+    },
+    {
+     "label": "rows/1/peak_d = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/1/peak_d"
+     },
+     "check": {
+      "close": [
+       0.5,
+       5e-13
+      ]
+     }
+    },
+    {
+     "label": "rows/1/cells = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/1/cells"
+     },
+     "check": {
+      "equal": 28464
+     }
+    },
+    {
+     "label": "rows/1/stats/trapezoid = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/1/stats/trapezoid"
+     },
+     "check": {
+      "equal": 24877
+     }
+    },
+    {
+     "label": "rows/1/stats/midpoint = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/1/stats/midpoint"
+     },
+     "check": {
+      "equal": 1805
+     }
+    },
+    {
+     "label": "rows/1/stats/plateau = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/1/stats/plateau"
+     },
+     "check": {
+      "equal": 1682
+     }
+    },
+    {
+     "label": "rows/1/stats/gauss = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/1/stats/gauss"
+     },
+     "check": {
+      "equal": 89
+     }
+    },
+    {
+     "label": "rows/1/stats/fallback = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/1/stats/fallback"
+     },
+     "check": {
+      "equal": 11
+     }
+    },
+    {
+     "label": "rows/1/slope_gain = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/1/slope_gain"
+     },
+     "check": {
+      "equal": "[0.1149185035 +/- 4.05e-11]"
+     }
+    },
+    {
+     "label": "rows/1/slope_cost = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/1/slope_cost"
+     },
+     "check": {
+      "equal": "[0.02124631466 +/- 3.63e-12]"
+     }
+    },
+    {
+     "label": "rows/1/slope_ok = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "rows/1/slope_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "form = committed ../overnight/m_1e20_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e20_0.49_hat_free.json",
+      "path": "form"
+     },
+     "check": {
+      "equal": "free"
+     }
+    }
+   ],
+   "not_committed": [
+    "overnight/m_1e20_0.49_hat_free.json"
+   ]
+  },
+  {
+   "id": "cert_main_1e100",
+   "what": "Theorem W at two centres, a = 0.49, x1 >= 1e100 (cert_main.py 1e100 0.49 hat free; writes t4/overnight/m_1e100_0.49_hat_free.json, compared value by value with the committed overnight/m_1e100_0.49_hat_free.json)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/t4",
+   "run": [
+    "python",
+    "cert_main.py",
+    "1e100",
+    "0.49",
+    "hat",
+    "free"
+   ],
+   "produces": [
+    "overnight/m_1e100_0.49_hat_free.json"
+   ],
+   "expected": [
+    {
+     "label": "name = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "name"
+     },
+     "check": {
+      "equal": "m_1e100_0.49_hat_free"
+     }
+    },
+    {
+     "label": "weight = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "weight"
+     },
+     "check": {
+      "equal": "hat"
+     }
+    },
+    {
+     "label": "X = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "X"
+     },
+     "check": {
+      "equal": 100000000
+     }
+    },
+    {
+     "label": "S = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "S"
+     },
+     "check": {
+      "close": [
+       0.3419493103027344,
+       3.419493103027344e-13
+      ]
+     }
+    },
+    {
+     "label": "t = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "t"
+     },
+     "check": {
+      "close": [
+       0.1888275146484375,
+       1.888275146484375e-13
+      ]
+     }
+    },
+    {
+     "label": "a = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "a"
+     },
+     "check": {
+      "close": [
+       0.49,
+       4.899999999999999e-13
+      ]
+     }
+    },
+    {
+     "label": "T = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "T"
+     },
+     "check": {
+      "equal": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+     }
+    },
+    {
+     "label": "L = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "L"
+     },
+     "check": {
+      "equal": 0
+     }
+    },
+    {
+     "label": "Q_head = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "Q_head"
+     },
+     "check": {
+      "equal": "[42.0857675600548637045538547703 +/- 3.01e-29]"
+     }
+    },
+    {
+     "label": "tail = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "tail"
+     },
+     "check": {
+      "equal": "[1.23252497774292841996756902424 +/- 7.75e-31]"
+     }
+    },
+    {
+     "label": "A = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "A"
+     },
+     "check": {
+      "equal": "[228.420632232995217865558911174 +/- 4.63e-28]"
+     }
+    },
+    {
+     "label": "density = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "density"
+     },
+     "check": {
+      "equal": "[13.6767896982576076455054146717 +/- 4.62e-30]"
+     }
+    },
+    {
+     "label": "kappa = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "kappa"
+     },
+     "check": {
+      "equal": 6
+     }
+    },
+    {
+     "label": "U = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "U"
+     },
+     "check": {
+      "equal": "[-0.135499232619408411956689230031 +/- 1.43e-31]"
+     }
+    },
+    {
+     "label": "Y = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "Y"
+     },
+     "check": {
+      "equal": 3
+     }
+    },
+    {
+     "label": "R = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "R"
+     },
+     "check": {
+      "equal": "[1.2297252e-30 +/- 4.25e-38]"
+     }
+    },
+    {
+     "label": "D = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "D"
+     },
+     "check": {
+      "equal": "[36.35427272405710811841635 +/- 6.95e-25]"
+     }
+    },
+    {
+     "label": "rows/0/m = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/0/m"
+     },
+     "check": {
+      "equal": 12
+     }
+    },
+    {
+     "label": "rows/0/g = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/0/g"
+     },
+     "check": {
+      "close": [
+       0.6380518061267186,
+       6.380518061267186e-13
+      ]
+     }
+    },
+    {
+     "label": "rows/0/j = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/0/j"
+     },
+     "check": {
+      "equal": 52
+     }
+    },
+    {
+     "label": "rows/0/margin = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/0/margin"
+     },
+     "check": {
+      "equal": "[1.9441181e-15 +/- 2.84e-24]"
+     }
+    },
+    {
+     "label": "rows/0/margin_notch_below = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/0/margin_notch_below"
+     },
+     "check": {
+      "equal": "[-2.2673491e-14 +/- 1.49e-22]"
+     }
+    },
+    {
+     "label": "rows/0/notch_below_negative = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/0/notch_below_negative"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "rows/0/gain_I = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/0/gain_I"
+     },
+     "check": {
+      "equal": null
+     }
+    },
+    {
+     "label": "rows/0/rule_held = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/0/rule_held"
+     },
+     "check": {
+      "equal": false
+     }
+    },
+    {
+     "label": "rows/0/g_raw = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/0/g_raw"
+     },
+     "check": {
+      "close": [
+       0.6380518061267186,
+       6.380518061267186e-13
+      ]
+     }
+    },
+    {
+     "label": "rows/0/at_edge_S_sqrt2 = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/0/at_edge_S_sqrt2"
+     },
+     "check": {
+      "equal": false
+     }
+    },
+    {
+     "label": "rows/0/lobe_cond = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/0/lobe_cond"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "rows/0/peak = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/0/peak"
+     },
+     "check": {
+      "equal": "[0.17802046517745330355 +/- 4.32e-21]"
+     }
+    },
+    {
+     "label": "rows/0/peak_y = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/0/peak_y"
+     },
+     "check": {
+      "close": [
+       0.6295042321582058,
+       6.295042321582059e-13
+      ]
+     }
+    },
+    {
+     "label": "rows/0/peak_d = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/0/peak_d"
+     },
+     "check": {
+      "close": [
+       0.5,
+       5e-13
+      ]
+     }
+    },
+    {
+     "label": "rows/0/cells = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/0/cells"
+     },
+     "check": {
+      "equal": 6478
+     }
+    },
+    {
+     "label": "rows/0/stats/trapezoid = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/0/stats/trapezoid"
+     },
+     "check": {
+      "equal": 5472
+     }
+    },
+    {
+     "label": "rows/0/stats/midpoint = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/0/stats/midpoint"
+     },
+     "check": {
+      "equal": 530
+     }
+    },
+    {
+     "label": "rows/0/stats/plateau = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/0/stats/plateau"
+     },
+     "check": {
+      "equal": 462
+     }
+    },
+    {
+     "label": "rows/0/stats/gauss = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/0/stats/gauss"
+     },
+     "check": {
+      "equal": 0
+     }
+    },
+    {
+     "label": "rows/0/stats/fallback = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/0/stats/fallback"
+     },
+     "check": {
+      "equal": 14
+     }
+    },
+    {
+     "label": "rows/0/slope_gain = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/0/slope_gain"
+     },
+     "check": {
+      "equal": "[0.09646211949 +/- 2.94e-12]"
+     }
+    },
+    {
+     "label": "rows/0/slope_cost = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/0/slope_cost"
+     },
+     "check": {
+      "equal": "[0.05282233082 +/- 1.20e-12]"
+     }
+    },
+    {
+     "label": "rows/0/slope_ok = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/0/slope_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "rows/1/m = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/1/m"
+     },
+     "check": {
+      "equal": 14
+     }
+    },
+    {
+     "label": "rows/1/g = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/1/g"
+     },
+     "check": {
+      "close": [
+       0.6380519866943359,
+       6.380519866943359e-13
+      ]
+     }
+    },
+    {
+     "label": "rows/1/j = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/1/j"
+     },
+     "check": {
+      "equal": 20
+     }
+    },
+    {
+     "label": "rows/1/margin = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/1/margin"
+     },
+     "check": {
+      "equal": "[5.1488519e-5 +/- 1.80e-13]"
+     }
+    },
+    {
+     "label": "rows/1/margin_notch_below = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/1/margin_notch_below"
+     },
+     "check": {
+      "equal": "[-5.4243569e-5 +/- 2.64e-13]"
+     }
+    },
+    {
+     "label": "rows/1/notch_below_negative = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/1/notch_below_negative"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "rows/1/gain_I = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/1/gain_I"
+     },
+     "check": {
+      "close": [
+       8.099523864040875e-07,
+       8.099523864040874e-19
+      ]
+     }
+    },
+    {
+     "label": "rows/1/rule_held = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/1/rule_held"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "rows/1/g_raw = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/1/g_raw"
+     },
+     "check": {
+      "close": [
+       0.6380515222811273,
+       6.380515222811273e-13
+      ]
+     }
+    },
+    {
+     "label": "rows/1/at_edge_S_sqrt2 = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/1/at_edge_S_sqrt2"
+     },
+     "check": {
+      "equal": false
+     }
+    },
+    {
+     "label": "rows/1/lobe_cond = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/1/lobe_cond"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "rows/1/peak = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/1/peak"
+     },
+     "check": {
+      "equal": "[0.17802046517745330366 +/- 1.12e-21]"
+     }
+    },
+    {
+     "label": "rows/1/peak_y = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/1/peak_y"
+     },
+     "check": {
+      "close": [
+       0.6295042318506088,
+       6.295042318506088e-13
+      ]
+     }
+    },
+    {
+     "label": "rows/1/peak_d = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/1/peak_d"
+     },
+     "check": {
+      "close": [
+       0.5,
+       5e-13
+      ]
+     }
+    },
+    {
+     "label": "rows/1/cells = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/1/cells"
+     },
+     "check": {
+      "equal": 25906
+     }
+    },
+    {
+     "label": "rows/1/stats/trapezoid = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/1/stats/trapezoid"
+     },
+     "check": {
+      "equal": 21905
+     }
+    },
+    {
+     "label": "rows/1/stats/midpoint = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/1/stats/midpoint"
+     },
+     "check": {
+      "equal": 2130
+     }
+    },
+    {
+     "label": "rows/1/stats/plateau = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/1/stats/plateau"
+     },
+     "check": {
+      "equal": 1857
+     }
+    },
+    {
+     "label": "rows/1/stats/gauss = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/1/stats/gauss"
+     },
+     "check": {
+      "equal": 0
+     }
+    },
+    {
+     "label": "rows/1/stats/fallback = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/1/stats/fallback"
+     },
+     "check": {
+      "equal": 14
+     }
+    },
+    {
+     "label": "rows/1/slope_gain = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/1/slope_gain"
+     },
+     "check": {
+      "equal": "[0.09646211949 +/- 2.94e-12]"
+     }
+    },
+    {
+     "label": "rows/1/slope_cost = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/1/slope_cost"
+     },
+     "check": {
+      "equal": "[0.05282211746 +/- 4.81e-12]"
+     }
+    },
+    {
+     "label": "rows/1/slope_ok = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "rows/1/slope_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "form = committed ../overnight/m_1e100_0.49_hat_free.json",
+     "from": {
+      "json": "overnight/m_1e100_0.49_hat_free.json",
+      "path": "form"
+     },
+     "check": {
+      "equal": "free"
+     }
+    }
+   ],
+   "not_committed": [
+    "overnight/m_1e100_0.49_hat_free.json"
+   ]
+  },
+  {
+   "id": "weights_test",
+   "what": "Tests B to G of the exact weight (weights_test.py; weights_test.json is not committed)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/07_Theorem_5_2_c/window",
+   "run": [
+    "python",
+    "weights_test.py"
+   ],
+   "produces": [
+    "weights_test.json"
+   ],
+   "not_committed": [
+    "weights_test.json"
+   ]
+  },
+  {
+   "id": "sieve_gauge_arb",
+   "what": "Gauge of the sieve openings, in balls (sieve_gauge_arb.py)",
+   "group": "fast",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/06_Observation_5_2_b",
+   "run": [
+    "python",
+    "sieve_gauge_arb.py"
+   ],
+   "produces": [
+    "sieve_gauge_arb.json"
+   ]
+  },
+  {
+   "id": "cert385",
+   "what": "Method certificate, 385 wheels (cert_rt2.py weil_blocks385.json)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/01_Illustration_of_method",
+   "run": [
+    "python",
+    "cert_rt2.py",
+    "weil_blocks385.json"
+   ],
+   "produces": [
+    "cert_rt385.json"
+   ],
+   "expected": [
+    {
+     "label": "wheels",
+     "from": {
+      "json": "cert_rt385.json",
+      "path": "wheels"
+     },
+     "check": {
+      "equal": 385
+     }
+    },
+    {
+     "label": "proved global margin 0.0372 (truncated)",
+     "from": {
+      "json": "cert_rt385.json",
+      "path": "proved_global_margin"
+     },
+     "check": {
+      "prefix": "0.0372"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a_psi_bound",
+   "what": "a_psi <= 4.2283 (Proposition 5.4.a, used by mv.py): max over 0 <= y <= 1 of |Re psi(1/4 + i y)| certified in balls, by the endpoints and the monotonicity in y, and independently by a validated subdivision of [0, 1] (a_psi_bound.py)",
+   "group": "fast",
+   "cwd": "check/5_The_P_cycle/54_Almost_all_centres/02_Values_of_Proposition_5_4_a",
+   "run": [
+    "python",
+    "a_psi_bound.py"
+   ],
+   "expected": [
+    {
+     "label": "the bound 4.2283 holds",
+     "from": {
+      "stdout_regex": "\"bound_holds\": (\\w+)"
+     },
+     "check": {
+      "equal": "true"
+     }
+    }
+   ],
+   "compare_stdout_json_with": "check/5_The_P_cycle/54_Almost_all_centres/02_Values_of_Proposition_5_4_a/a_psi_bound.json"
+  },
+  {
+   "id": "mv",
+   "what": "Almost all centres, mean-value bound (mv.py, X = 10^7)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/54_Almost_all_centres/02_Values_of_Proposition_5_4_a",
+   "run": [
+    "python",
+    "mv.py"
+   ],
+   "expected": [
+    {
+     "label": "fraction at S = 0.54 on [H, 2H] <= 0.0082 (rounded up)",
+     "from": {
+      "stdout_regex": "^0.54 (?:\\S+ ){4}(\\S+)"
+     },
+     "check": {
+      "round_up": "0.0082"
+     }
+    },
+    {
+     "label": "fraction at S = 0.54 on [H, 2H] > 0.0081 (0.0082 is the rounding up at 4 decimals)",
+     "from": {
+      "stdout_regex": "^0.54 (?:\\S+ ){4}(\\S+)"
+     },
+     "check": {
+      "close": [
+       0.008150000000000001,
+       5e-05
+      ]
+     }
+    },
+    {
+     "label": "fraction at S = 0.4 on [H, 2H] <= 0.0154 (rounded up)",
+     "from": {
+      "stdout_regex": "^0.4 (?:\\S+ ){4}(\\S+)"
+     },
+     "check": {
+      "round_up": "0.0154"
+     }
+    },
+    {
+     "label": "fraction at S = 0.4 on [H, 2H] > 0.0153 (0.0154 is the rounding up at 4 decimals)",
+     "from": {
+      "stdout_regex": "^0.4 (?:\\S+ ){4}(\\S+)"
+     },
+     "check": {
+      "close": [
+       0.01535,
+       5e-05
+      ]
+     }
+    },
+    {
+     "label": "fraction at S = 0.3 on [H, 2H] <= 0.0283 (rounded up)",
+     "from": {
+      "stdout_regex": "^0.3 (?:\\S+ ){4}(\\S+)"
+     },
+     "check": {
+      "round_up": "0.0283"
+     }
+    },
+    {
+     "label": "fraction at S = 0.3 on [H, 2H] > 0.0282 (0.0283 is the rounding up at 4 decimals)",
+     "from": {
+      "stdout_regex": "^0.3 (?:\\S+ ){4}(\\S+)"
+     },
+     "check": {
+      "close": [
+       0.028249999999999997,
+       5e-05
+      ]
+     }
+    },
+    {
+     "label": "fraction at S = 0.2 on [H, 2H] <= 0.0663 (rounded up)",
+     "from": {
+      "stdout_regex": "^0.2 (?:\\S+ ){4}(\\S+)"
+     },
+     "check": {
+      "round_up": "0.0663"
+     }
+    },
+    {
+     "label": "fraction at S = 0.2 on [H, 2H] > 0.0662 (0.0663 is the rounding up at 4 decimals)",
+     "from": {
+      "stdout_regex": "^0.2 (?:\\S+ ){4}(\\S+)"
+     },
+     "check": {
+      "close": [
+       0.06625,
+       5e-05
+      ]
+     }
+    },
+    {
+     "label": "fraction at S = 0.15 on [H, 2H] <= 0.165 (rounded up)",
+     "from": {
+      "stdout_regex": "^0.15 (?:\\S+ ){4}(\\S+)"
+     },
+     "check": {
+      "round_up": "0.165"
+     }
+    },
+    {
+     "label": "fraction at S = 0.15 on [H, 2H] > 0.164 (0.165 is the rounding up at 3 decimals)",
+     "from": {
+      "stdout_regex": "^0.15 (?:\\S+ ){4}(\\S+)"
+     },
+     "check": {
+      "close": [
+       0.1645,
+       0.0005
+      ]
+     }
+    },
+    {
+     "label": "fraction at T = 10^20, S = 0.54 <= 0.0030 (rounded up)",
+     "from": {
+      "stdout_regex": "^0.54 (?:\\S+ ){7}(\\S+)"
+     },
+     "check": {
+      "round_up": "0.0030"
+     }
+    },
+    {
+     "label": "fraction at T = 10^20, S = 0.54 > 0.0029 (0.0030 is the rounding up at 4 decimals)",
+     "from": {
+      "stdout_regex": "^0.54 (?:\\S+ ){7}(\\S+)"
+     },
+     "check": {
+      "close": [
+       0.00295,
+       5e-05
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "thr",
+   "what": "Thresholds where the mean-value bound becomes empty (thr.py 1e7)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/54_Almost_all_centres/02_Values_of_Proposition_5_4_a",
+   "run": [
+    "python",
+    "thr.py",
+    "1e7"
+   ],
+   "expected": [
+    {
+     "label": "bound empty below S ~ 0.141 on [H, 2H]",
+     "from": {
+      "stdout_regex": "^3000175332800 Preissmann ratio<1 certified at S=([0-9.]+)"
+     },
+     "check": {
+      "close": [
+       0.141,
+       0.001
+      ]
+     }
+    },
+    {
+     "label": "bound empty below S ~ 0.108 at T = 10^20",
+     "from": {
+      "stdout_regex": "^100000000000000000000 Preissmann ratio<1 certified at S=([0-9.]+)"
+     },
+     "check": {
+      "close": [
+       0.108,
+       0.001
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "gen_wheels",
+   "what": "Generative sieve up to 10^7 (remark of section 7.1; gen_wheels.py)",
+   "group": "fast",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/09_Notches_closed_on_the_window",
+   "run": [
+    "python",
+    "gen_wheels.py"
+   ],
+   "produces": [
+    "gen_1e+07.json"
+   ],
+   "expected": [
+    {
+     "label": "births up to 10^7 = pi(10^7)",
+     "from": {
+      "json": "gen_1e+07.json",
+      "path": "births"
+     },
+     "check": {
+      "equal": 664579
+     }
+    },
+    {
+     "label": "no prime missed",
+     "from": {
+      "json": "gen_1e+07.json",
+      "path": "missed"
+     },
+     "check": {
+      "equal": 0
+     }
+    }
+   ],
+   "not_committed": [
+    "gen_1e+07.json"
+   ]
+  },
+  {
+   "id": "barrier",
+   "what": "Theorem B, barrier (sinc^4 below Nyquist; barrier.py)",
+   "group": "fast",
+   "cwd": "check/5_The_P_cycle/51_Barrier_for_upper_bounds/01_Theorem_B",
+   "run": [
+    "python",
+    "barrier.py"
+   ],
+   "produces": [
+    "barrier.json"
+   ],
+   "tol": 1e-09
+  },
+  {
+   "id": "thmB",
+   "what": "Two-wheel witness (witness_theorem_b.py)",
+   "group": "fast",
+   "cwd": "check/5_The_P_cycle/51_Barrier_for_upper_bounds/01_Theorem_B",
+   "run": [
+    "python",
+    "witness_theorem_b.py"
+   ],
+   "produces": [
+    "witness_theorem_b.json"
+   ],
+   "tol": 1e-09
+  },
+  {
+   "id": "psi_check",
+   "what": "Lemma: Re psi(1/4+iy) >= log y - 1/y^2 (psi_check.py)",
+   "group": "fast",
+   "cwd": "check/5_The_P_cycle/51_Barrier_for_upper_bounds/06_Proposition_5_1_a",
+   "run": [
+    "python",
+    "psi_check.py"
+   ],
+   "expected": [
+    {
+     "label": "minimal margin positive",
+     "from": {
+      "stdout_regex": "min margin[^:]*:\\s*([-0-9.e]+)"
+     },
+     "check": {
+      "positive": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "r7_balls",
+   "what": "R7 in balls: U <= 2 on the twelve rows (r7_balls.py)",
+   "group": "fast",
+   "cwd": "check/5_The_P_cycle/51_Barrier_for_upper_bounds/06_Proposition_5_1_a",
+   "run": [
+    "python",
+    "r7_balls.py"
+   ],
+   "expected": [
+    {
+     "label": "all rows certified",
+     "from": {
+      "stdout_regex": "all rows certified : (\\w+)"
+     },
+     "check": {
+      "equal": "True"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zone_w",
+   "what": "Zone map S0(c) (w.py; w.json is not committed)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/51_Barrier_for_upper_bounds/06_Proposition_5_1_a",
+   "run": [
+    "python",
+    "w.py"
+   ],
+   "produces": [
+    "w.json"
+   ],
+   "tol": 1e-09,
+   "not_committed": [
+    "w.json"
+   ]
+  },
+  {
+   "id": "zone_cert",
+   "what": "auxiliary sufficient threshold S_upper >= S0(c), in balls, at the centres 10^3 ... 10^300 (zone_aligned.py cert)",
+   "group": "slow",
+   "cwd": "check/5_The_P_cycle/51_Barrier_for_upper_bounds/06_Proposition_5_1_a",
+   "run": [
+    "python",
+    "zone_aligned.py",
+    "cert",
+    "12"
+   ],
+   "produces": [
+    "zone_cert.json"
+   ],
+   "expected": [
+    {
+     "label": "S0(10^3) <= 1.05 (rounded up)",
+     "from": {
+      "json": "zone_cert.json",
+      "path": "rows/0/S_upper"
+     },
+     "check": {
+      "round_up": "1.05"
+     }
+    },
+    {
+     "label": "S0(10^3) > 1.04 (1.05 is the rounding up at 2 decimals)",
+     "from": {
+      "json": "zone_cert.json",
+      "path": "rows/0/S_upper"
+     },
+     "check": {
+      "close": [
+       1.0450000000000002,
+       0.005
+      ]
+     }
+    },
+    {
+     "label": "S0(10^6) <= 0.721 (rounded up)",
+     "from": {
+      "json": "zone_cert.json",
+      "path": "rows/1/S_upper"
+     },
+     "check": {
+      "round_up": "0.721"
+     }
+    },
+    {
+     "label": "S0(10^6) > 0.720 (0.721 is the rounding up at 3 decimals)",
+     "from": {
+      "json": "zone_cert.json",
+      "path": "rows/1/S_upper"
+     },
+     "check": {
+      "close": [
+       0.7205,
+       0.0005
+      ]
+     }
+    },
+    {
+     "label": "S0(10^20) <= 0.465 (rounded up)",
+     "from": {
+      "json": "zone_cert.json",
+      "path": "rows/2/S_upper"
+     },
+     "check": {
+      "round_up": "0.465"
+     }
+    },
+    {
+     "label": "S0(10^20) > 0.464 (0.465 is the rounding up at 3 decimals)",
+     "from": {
+      "json": "zone_cert.json",
+      "path": "rows/2/S_upper"
+     },
+     "check": {
+      "close": [
+       0.4645,
+       0.0005
+      ]
+     }
+    },
+    {
+     "label": "S0(10^100) <= 0.326 (rounded up)",
+     "from": {
+      "json": "zone_cert.json",
+      "path": "rows/3/S_upper"
+     },
+     "check": {
+      "round_up": "0.326"
+     }
+    },
+    {
+     "label": "S0(10^100) > 0.325 (0.326 is the rounding up at 3 decimals)",
+     "from": {
+      "json": "zone_cert.json",
+      "path": "rows/3/S_upper"
+     },
+     "check": {
+      "close": [
+       0.3255,
+       0.0005
+      ]
+     }
+    },
+    {
+     "label": "S0(10^300) <= 0.279 (rounded up)",
+     "from": {
+      "json": "zone_cert.json",
+      "path": "rows/4/S_upper"
+     },
+     "check": {
+      "round_up": "0.279"
+     }
+    },
+    {
+     "label": "S0(10^300) > 0.278 (0.279 is the rounding up at 3 decimals)",
+     "from": {
+      "json": "zone_cert.json",
+      "path": "rows/4/S_upper"
+     },
+     "check": {
+      "close": [
+       0.2785,
+       0.0005
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "product_heat",
+   "what": "Echo of the three theorems, 60 worlds (product_heat.py -> product_heat.json)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/51_Barrier_for_upper_bounds/06_Proposition_5_1_a",
+   "run": [
+    "python",
+    "product_heat.py"
+   ],
+   "produces": [
+    "product_heat.json"
+   ],
+   "tol": 1e-06,
+   "tol_abs": 1e-12,
+   "admitted": [
+    {
+     "path_regex": "/E3\\[\\d+\\]/emerg$",
+     "rel": null,
+     "reason": "threshold \"emerg\" of the worlds where emergence FAILS (emerg_ok false in both runs): the value returned on failure is not determined; counts 60/60 and 56/60 identical"
+    }
+   ],
+   "expected": [
+    {
+     "label": "conv_ok in world 0 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/0/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 1 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/1/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 2 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/2/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 3 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/3/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 4 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/4/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 5 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/5/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 6 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/6/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 7 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/7/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 8 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/8/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 9 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/9/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 10 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/10/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 11 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/11/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 12 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/12/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 13 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/13/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 14 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/14/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 15 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/15/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 16 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/16/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 17 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/17/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 18 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/18/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 19 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/19/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 20 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/20/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 21 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/21/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 22 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/22/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 23 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/23/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 24 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/24/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 25 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/25/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 26 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/26/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 27 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/27/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 28 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/28/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 29 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/29/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 30 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/30/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 31 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/31/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 32 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/32/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 33 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/33/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 34 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/34/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 35 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/35/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 36 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/36/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 37 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/37/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 38 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/38/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 39 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/39/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 40 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/40/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 41 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/41/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 42 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/42/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 43 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/43/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 44 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/44/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 45 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/45/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 46 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/46/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 47 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/47/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 48 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/48/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 49 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/49/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 50 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/50/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 51 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/51/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 52 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/52/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 53 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/53/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 54 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/54/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 55 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/55/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 56 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/56/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 57 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/57/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 58 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/58/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "conv_ok in world 59 (60 of 60)",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3/59/conv_ok"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "E3_agree 56 of 60",
+     "from": {
+      "json": "product_heat.json",
+      "path": "E3_agree"
+     },
+     "check": {
+      "equal": 56
+     }
+    }
+   ]
+  },
+  {
+   "id": "fake_zero",
+   "what": "Effect of one fake off-line zero on (psi(x) - x)/sqrt(x), x <= 10^7 (fake_zero.py; Figure 12)",
+   "group": "fast",
+   "cwd": "check/5_The_P_cycle/51_Barrier_for_upper_bounds/02_Corollary_B_1",
+   "run": [
+    "python",
+    "fake_zero.py"
+   ],
+   "expected": [
+    {
+     "label": "true world: max |psi(x) - x|/sqrt(x) = 0.75",
+     "from": {
+      "stdout_regex": "^True world: .* = ([0-9.]+)$"
+     },
+     "check": {
+      "equal": "0.75"
+     }
+    },
+    {
+     "label": "beta = 0.75: max deviation up to 10^7 = 3.84",
+     "from": {
+      "stdout_regex": "^beta=0\\.75: max\\|deviation\\|/sqrt\\(x\\) up to 10000000 =\\s+([0-9.]+)$"
+     },
+     "check": {
+      "equal": "3.84"
+     }
+    }
+   ]
+  },
+  {
+   "id": "law_sx_small",
+   "what": "Law of S*(X), X = 100000,1000000,3000000 (law_sx.py; reads ../07_Theorem_5_2_c/phases.npz)",
+   "group": "slow",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/11_The_law_of_S_star",
+   "run": [
+    "python",
+    "law_sx.py",
+    "100000,1000000,3000000",
+    "small"
+   ],
+   "produces": [
+    "law_sx_small.json"
+   ],
+   "tol": 1e-09
+  },
+  {
+   "id": "law_sx_big",
+   "what": "Law of S*(X), X = 10000000,30000000,100000000 (law_sx.py; reads ../07_Theorem_5_2_c/phases.npz)",
+   "group": "slow",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/11_The_law_of_S_star",
+   "run": [
+    "python",
+    "law_sx.py",
+    "10000000,30000000,100000000",
+    "big"
+   ],
+   "produces": [
+    "law_sx_big.json"
+   ],
+   "tol": 1e-09
+  },
+  {
+   "id": "notch_closed",
+   "what": "Closed notches on the window, delta_closed = S*/(2 S0-) (notch_closed.py; reads ../11_The_law_of_S_star/law_sx_small.json and law_sx_big.json)",
+   "group": "fast",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/09_Notches_closed_on_the_window",
+   "run": [
+    "python",
+    "notch_closed.py"
+   ],
+   "produces": [
+    "notch_closed.json"
+   ],
+   "expected": [
+    {
+     "label": "delta >= 0.28995 at X = 10^8 (section 5.2)",
+     "from": {
+      "json": "notch_closed.json",
+      "path": "certified/delta_closed"
+     },
+     "check": {
+      "equal": 0.28995
+     }
+    }
+   ]
+  },
+  {
+   "id": "trace_counts_zeros",
+   "what": "The trace counts the zeros: lattice identity, trace bound, zeros side against primes side (trace_counts_zeros.py; Figure 16)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/53_Returning_readings/01_Corollary_A_prime",
+   "run": [
+    "python",
+    "trace_counts_zeros.py"
+   ],
+   "produces": [
+    "results.json"
+   ],
+   "tol": 1e-06,
+   "tol_abs": 1e-12,
+   "expected": [
+    {
+     "label": "N(10, 810) = 498 zeros",
+     "from": {
+      "json": "results.json",
+      "path": "zeros/N_in_[10,810]"
+     },
+     "check": {
+      "equal": 498
+     }
+    },
+    {
+     "label": "trace at S = 0.7: 498.20 (Figure 16)",
+     "from": {
+      "json": "results.json",
+      "path": "T2d/results/0.7/T_zeros"
+     },
+     "check": {
+      "close": [
+       498.2,
+       0.005
+      ]
+     }
+    },
+    {
+     "label": "zeros side = primes side, the paper reproduced",
+     "from": {
+      "json": "results.json",
+      "path": "T2d/reproduces_paper"
+     },
+     "check": {
+      "equal": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "T46",
+   "what": "The delta^2 law at four heights, field T4 (measure_delta_squared_law.py; field T6, the amplification thresholds with an interpolated psi, is not read by the paper)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/53_Returning_readings/01_Corollary_A_prime",
+   "run": [
+    "python",
+    "measure_delta_squared_law.py"
+   ],
+   "produces": [
+    "T46.json"
+   ],
+   "tol": 1e-06,
+   "tol_abs": 1e-12,
+   "admitted": [
+    {
+     "path_regex": "^/T6/",
+     "rel": 0.0001,
+     "reason": "field T6 declared superseded (interpolated psi, common.py); replaced by explicit_formula_threshold.py; field T4, the only valid one, is identical"
+    }
+   ]
+  },
+  {
+   "id": "explicit_formula_threshold",
+   "what": "Explicit-formula detection threshold with a directly evaluated psi (explicit_formula_threshold.py; reads T46.json and window_50_60.json; Figures 17 and 31)",
+   "group": "moderate",
+   "cwd": "check/5_The_P_cycle/53_Returning_readings/01_Corollary_A_prime",
+   "run": [
+    "python",
+    "explicit_formula_threshold.py"
+   ],
+   "produces": [
+    "explicit_formula_threshold.json"
+   ],
+   "tol": 1e-06,
+   "tol_abs": 1e-12,
+   "admitted": [
+    {
+     "path_regex": "/T6/.*/published/",
+     "rel": 0.0001,
+     "reason": "\"published\" values of the former superseded computation, read in T46.json (field T6), itself regenerated"
+    },
+    {
+     "path_regex": "^/reading$",
+     "rel": null,
+     "reason": "comment sentence reworded in the script after the committed computation; no number changes"
+    }
+   ]
+  },
+  {
+   "id": "gram_negative_385",
+   "what": "Negative control: Neg385, one entry altered, is refused by the kernel",
+   "group": "slow",
+   "cwd": "check/5_The_P_cycle/52_Certified_window/01_Illustration_of_method",
+   "run": [
+    "lean_check",
+    "Neg385.lean"
+   ],
+   "expect_exit": 1,
+   "timeout": 1800,
+   "expected": [
+    {
+     "label": "exactly one error line (the refused decide +kernel)",
+     "from": {
+      "stdout_regex": "(?s)\\A(?:(?!: error).)*?(: error)(?:(?!: error).)*\\Z"
+     },
+     "check": {
+      "equal": ": error"
+     }
+    },
+    {
+     "label": "sorryAx in the axioms line of the head (wheels385_weil)",
+     "from": {
+      "stdout_regex": "wheels385_weil' depends on axioms: \\[[^\\]]*(sorryAx)"
+     },
+     "check": {
+      "equal": "sorryAx"
+     }
+    }
+   ]
+  }
+ ]
+}

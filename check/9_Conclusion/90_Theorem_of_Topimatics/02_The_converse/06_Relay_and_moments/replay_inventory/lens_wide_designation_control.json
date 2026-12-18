@@ -1,0 +1,22 @@
+{
+  "arguments": [
+    "lens.py",
+    "wide_designation_control"
+  ],
+  "exit": 0,
+  "seconds": 0.347,
+  "identical_to_archive": true,
+  "output": {
+    "request": {
+      "id": "wide_designation_control",
+      "sigma": "1/2",
+      "height": "18",
+      "radius": "5"
+    },
+    "disk": {
+      "count": null,
+      "arcs_max": 1024
+    },
+    "fixity": "undecided"
+  }
+}

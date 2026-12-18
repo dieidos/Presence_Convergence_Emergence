@@ -1,0 +1,48 @@
+{
+  "rouche": {
+    "request": {
+      "id": "successor43",
+      "sigma": "1/2",
+      "height": "519/4",
+      "radius": "1/4"
+    },
+    "state": "undecided",
+    "disk": {
+      "count": null,
+      "arcs_max": 1024
+    },
+    "envelope": {
+      "count": null,
+      "arcs_max": 1024,
+      "sigma": "1/2",
+      "height": "519/4",
+      "radius": "1/4"
+    },
+    "symmetry": "s -> 1-conj(s)",
+    "precision_bits": 128,
+    "N": 64,
+    "order": 8
+  },
+  "FLINT_indexing": {
+    "sigma": "1/2",
+    "height": "519/4",
+    "radius": "1/4",
+    "band": [
+      "257/2",
+      "131"
+    ],
+    "N_at_bounds": [
+      42,
+      43
+    ],
+    "candidates": [
+      {
+        "index": 43,
+        "ordinate": "[129.5787041999560509858 +/- 3.20e-20]",
+        "distance": "[0.1712958000439490142320 +/- 3.40e-23]",
+        "inside": true
+      }
+    ],
+    "count": 1
+  }
+}

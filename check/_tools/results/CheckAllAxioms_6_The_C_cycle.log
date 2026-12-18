@@ -1,0 +1,680 @@
+'Topimatic.EF8.explicitFormula_zeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ProofEntries.SpectralPositivity.rh_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ProofEntries.PrimePositivity.rh_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaVerificationRectangle.rh_of_generic_verifier_of_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaVerificationRectangle.rh_of_order_verifier_of_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaVerificationRectangle.rh_of_full_verifier_of_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaVerificationRectangle.receipts_iff_RH_bin_of_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaVerificationRectangle.receipts_iff_RH_full_bytes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.BoxCheck.bmul_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.cmul_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.cexp_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.npow_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.bpmul_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.term_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.termErr_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.pabsUB_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.bpshift_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.peval_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.arctan_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.piBallN_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.invPiBallN_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.coefBall_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.deriv2_zr_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.norm_E_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.heads_err' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.panel_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.panelTest_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.pi_gt_d30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.piOkB_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.pi_lt_d30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.cutOk_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ScaledPieces.derivative_count_soundAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ScaledPieces.simple_of_derivative_bin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.verifyBoxesBinWith_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.verifyBoxesDerivWith_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.panelOkAt_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.verifyBoxesBin_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.verifyBoxesDeriv_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.rh_of_verified_boxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.simple_of_verified_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.verifyBoxesSlicedWith_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.verifyBoxesDerivSlicedWith_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.verifyChunksBin_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BoxCheck.verifyChunksDeriv_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaVerificationRectangle.flows_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaVerificationRectangle.count_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaVerificationRectangle.fixed_below_thin_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaVerificationRectangle.fixed_between_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaVerificationRectangle.two_cuts_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaVerificationRectangle.EntirePanels.checked_winding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaVerificationRectangle.derivative_count_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaVerificationRectangle.simple_of_derivative_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaVerificationRectangle.fixed_of_reflects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaVerificationRectangle.accept_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaVerificationRectangle.rh_of_generic_verifier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaVerificationRectangle.acceptWithOrder_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaVerificationRectangle.rh_of_order_verifier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaVerificationRectangle.count_independent_of_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaVerificationRectangle.fixed_iff_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaVerificationRectangle.exists_isolating_verificationRectangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaVerificationRectangle.coverage_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaVerificationRectangle.receipts_iff_RH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaVerificationRectangle.receipts_iff_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ScaledPieces.parts_on_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ScaledPieces.parts_dz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ScaledPieces.isCompact_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ScaledPieces.qBound_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ScaledPieces.sumQBound_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaContourPiece.Span.width_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ScaledPieces.boxAround_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ScaledPieces.sq_lo_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ScaledPieces.qBound_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ScaledPieces.snap_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ScaledPieces.winding_spanAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ScaledPieces.count_soundAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ScaledPieces.decNat_encNat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ScaledPieces.receiveBin_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ScaledPieces.sumQBound_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ScaledPieces.flows_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ScaledPieces.boxAround_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ScaledPieces.exists_sound_panels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaVerificationRectangle.certifiable_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaVerificationRectangle.acceptScaled_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaVerificationRectangle.receipts_iff_RH_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaVerificationRectangle.receipts_iff_closure_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaVerificationRectangle.acceptFull_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaVerificationRectangle.receipts_iff_RH_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaVerificationRectangle.receipts_iff_closure_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaVerificationRectangle.thin_cells_exhaust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaVerificationRectangle.verified_up_to' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaVerificationRectangle.verified_up_to_of_cuts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaVerificationRectangle.order_le_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaVerificationRectangle.fixed_of_fibre_fills' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaVerificationRectangle.order_le_slice_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaVerificationRectangle.simple_of_thin_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaVerificationRectangle.fixed_of_slice_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PlaceSheaf.isSheaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PlaceSheaf.isSheaf_placeZariskiSite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PlaceSheaf.block_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PlaceSheaf.transmit_eq_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PlaceSheaf.toSection_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PlaceSheaf.toSection_namedClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.RealizationExtension.extends_iff_schur_posSemidef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.RealizationExtension.rank_schur_le_of_extends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.RealizationExtension.extends_with_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.RealizationExtension.least_new_dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaVerificationRectangle.below_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaVerificationRectangle.winding_eq_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaVerificationRectangle.rectInt_logDeriv_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaVerificationRectangle.no_zero_of_winding_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaVerificationRectangle.differentiable_entireRegularized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaVerificationRectangle.simple_of_derivative_winding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.MainTate.mainOpen_iff_tate_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.CohomologyTransmission.dimension_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.CohomologyTransmission.maximal_increment_iff_positive_transmission' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.CohomologyTransmission.full_cohomology_iff_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.CohomologyTransmission.increment_with_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.CohomologyTransmission.rh_iff_positive_cohomology' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.MirrorAct.fixed_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.MirrorAct.fixed_full_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.MirrorAct.norm_fixed_eq_two_smul' depends on axioms: [propext, Quot.sound]
+'Topimatic.MirrorAct.H0_orbit_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.MirrorAct.free_orbit_H0_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.MirrorAct.free_orbit_H1_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.MirrorAct.rh_iff_mirrorDiscrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.MirrorAct.zeros_fixed_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.MirrorAct.zeros_fixed_full_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.MirrorAct.rh_iff_each_zero_brings_Z2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaHeart.zeta_at_remaining_first_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaHeart.discriminant_after_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaHeart.zeta_at_singleton_first_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaHeart.zeta_at_pair_barycentre_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaHeart.zeta_zero_of_cofinal_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaHeart.zeta_closure_iff_RH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaHeart.mandOrbitClass_ne_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaHeart.mandClass_on_zeta_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaHeart.rh_iff_all_mand_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaHeart.prime_positivity_iff_all_mand_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaHeart.mand_return_of_majority' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaHeart.mand_return_of_order_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaHeart.mand_returns_of_vanishing_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaHeart.mand_returns_of_local_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.Fibre.closure_iff_fibres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.Fibre.blessed_of_card_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.Fibre.closure_iff_multiple_fibres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHand.zeta_slices_iff_RH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHand.closure_iff_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHand.closure_iff_slices_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaHeart.closure_iff_cofinal_dyadic_widths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaHeart.closure_iff_cofinal_Sadm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaHeart.movedIndices' depends on axioms: [propext, Quot.sound]
+'Topimatic.AliciaHeart.blessed_below_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaHeart.finite_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaHeart.closure_from_majorants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaHeart.progress_of_odd_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaHeart.progress_of_odd_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaHandTransfer.transmit_namedClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaHandTransfer.round_trip_namedClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaHandTransfer.transmission_keeps_verdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaHandTransfer.three_hands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaHandTransfer.counted_contact_three_hands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaHandTransfer.relay_keeps_verdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ProofEntries.FullCohomology.receipts_iff_orbit_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.ProofEntries.FullCohomology.centred_second_iff_orbit_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaBlessingAudit.blessed_height_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.part_inter' depends on axioms: [propext, Quot.sound]
+'Topimatic.AliciaBlessingAudit.shared_part_of_precedent_count' depends on axioms: [propext, Quot.sound]
+'Topimatic.AliciaBlessingAudit.singleton_mirror_lens' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.respond_to_counted_enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.part_blessed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.blessed_subblock_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.part_monotone' depends on axioms: [propext, Quot.sound]
+'Topimatic.AliciaBlessingAudit.part_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.part_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.part_cohomology_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.maximal_increment_iff_new_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaBlessingAudit.universal_growth_iff_heart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.zeta_universal_growth_iff_RH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.conjugate_part_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.oneFixedOnePair_involutive' does not depend on any axioms
+'Topimatic.AliciaBlessingAudit.retained_blessing_with_free_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.SignedGluing.defect_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.mand_class_iff_polarisation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.all_notches_iff_double_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.double_moment_gt_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.mark_of_singleton_height_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.double_mark_iff_height_cut_or_coincidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaBlessingAudit.rh_iff_height_determines_ordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaBlessingAudit.probe_error_on_two_occurrences' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaBlessingAudit.double_mark_of_arbitrarily_small_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaBlessingAudit.zeta_two_topimatics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.rh_iff_all_double_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.double_mark_iff_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.rh_iff_all_double_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.emergence_iff_all_double_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaBlessingAudit.gaussian_pair_discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.hand_fibre_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.hand_fibre_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.double_midpoint_hand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.midpoint_iff_collective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.midpoint_hand_iff_discriminant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaBlessingAudit.place_descent_named_hand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.place_overlap_hand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.place_descent_of_pair_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.midpoint_nonneg_of_counted_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaBlessingAudit.flat_of_collective_at_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.collective_iff_midpoint_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.negative_iff_midpoint_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.pair_residual_of_external_blessing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaBlessingAudit.pair_residual_of_external_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaBlessingAudit.open_heart_has_unanswered_orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaBlessingAudit.closure_of_orbit_precedents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.replay_named_gift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.heart_iff_orbit_precedents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.canonical_response_for_every_request' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaBlessingAudit.mirror_pair_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.closure_of_aggregate_mirror_budgets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaBlessingAudit.aggregate_pivot_from_height_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaBlessingAudit.aggregate_receipt_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.disk_mirror_pivot_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.disk_mirror_pivot_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.double_aggregate_eq_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.block_fixed_iff_polynomial_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaBlessingAudit.support_roots_of_moment_recurrence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaBlessingAudit.block_fixed_of_recurrence_and_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaBlessingAudit.recurrence_of_monomial_traces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.support_hankel_nonsingular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.support_recurrence_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.labelled_newton_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.exchanged_pair_within_moment_tolerance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.AliciaBlessingAudit.rh_of_eventual_place_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.rh_iff_signed_sieve_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.Cell1323.rectangle_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.Cell1323.mark_of_contour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.Cell1323.mark_of_line_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.closure_of_received_heights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.momentDiscriminant_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.transported_moment_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaBlessingAudit.moment_fill_of_budgets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaGenericCell.slice_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaGenericCell.blessed_of_thin_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaGenericCell.blessed_of_two_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaReadingMirror.blessed_named' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaReadingMirror.tate_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.AliciaReadingMirror.replay' depends on axioms: [propext]
+'Topimatic.AliciaHeart.closure_iff_halving_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.Transmission.positive_iff_transmits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.Transmission.hand_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.Transmission.transmits_iff_hand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.Transmission.hand_pair_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.Transmission.transport_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.Transmission.rh_of_model_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.Transport.tail_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.Transport.transport_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.localisation_remainder_schur' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.localisation_lower_schur' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.smoothedDensity_combination_eq_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.scale_positivity_zeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.digamma_eq_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.norm_digamma_sub_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.abs_phi_sub_phiM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.abs_phiM_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.arch_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.archRadius_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.truncCalc_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.totalRadius_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.tailI_le_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.Q_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.QRadius_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.positiveVerdict_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.negativeVerdict_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.undecided_resolves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.decided_of_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.zero_stays_undecided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.primeRadiusClosed_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.Q_ball_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.closedQRadius_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.positiveVerdictC_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.negativeVerdictC_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.undecidedC_resolves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.verdictC_of_external_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.verdictC_resolves_along' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.zeroC_stays_undecided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.no_negativeVerdictC_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.rh_iff_no_negativeVerdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.rh_iff_no_rational_negativeVerdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.rh_iff_no_fair_negativeVerdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PointOne.rh_iff_no_scheduled_negativeVerdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.SignedGluing.signed_budget_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.SignedGluing.positive_of_signed_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.SignedGluing.all_defects_zero_iff_RH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BudgetA12.coercive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.BudgetA12.budget_A12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EF.gauss_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EF.prime_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EF.prime_line_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EF.xi_logDeriv_one_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EF.xi_logDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EF3.heights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EF.rectInt_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EF.rectInt_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EF.rectInt_logDeriv_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EF5.rect_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EF5.tendsto_zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EF5.tendsto_horiz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EF5.vertical_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EF6.left_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EF6.line_two_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EF7.norm_digamma_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EF7.norm_Q_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EF7.integrable_hLine_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EF7.integrable_Q_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EF7.rectInt_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EF7.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EF7.integral_V' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EF8.two_pi_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EF8.re_HH_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EF8.re_integral_gQ_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EF8.re_prime_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EmergenceReturn.primeMatrix_eq_Wm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EmergenceReturn.schur_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EmergenceReturn.prime_schur_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EmergenceReturn.complete_return_iff_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EmergenceReturn.incomplete_positive_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EmergenceReturn.prime_schur_hand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.SignedGluingCases.budget_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.SignedGluingCases.finite_smoothedDensity_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.SiteHandReturn.read_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.SiteHandReturn.read_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.SiteHandReturn.lower_le_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.SiteHandReturn.lower_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.SiteHandReturn.finite_certificate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.SiteHandReturn.emergence_supplies_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.SiteHandReturn.replay_progress_or_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.SiteHandReturn.replay_finds_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.SiteHandReturn.adaptive_emergence_success' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.SiteHandReturn.residual_certificate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.SiteHandReturn.negative_persists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EmergenceReturn.connection_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EmergenceReturn.connection_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EmergenceReturn.return_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.EmergenceReturn.return_reference_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.SignedGluingCases.finite_smoothedDensity_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.CollectiveTransmission.residual_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.CollectiveTransmission.inverse_energy_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.CollectiveTransmission.residual_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.CollectiveTransmission.collective_positive_of_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.LastSchurComplementQuadraticAudit.created_share' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.LastSchurComplementQuadraticAudit.created_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.LastSchurComplementQuadraticAudit.created_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.LastSchurComplementQuadraticAudit.universal_free_creation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.LastSchurComplementQuadraticAudit.prescribed_block_matches_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.LastSchurComplementQuadraticAudit.zeta_created_block_matches_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.SignedGluingCases.signed_3_to_5_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.SignedGluingCases.signed_3_to_5_weil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.excludesZero_of_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.panels_exclude_of_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.sumQBound_width_of_panels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.publicProver_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.publicProver_covers_iff_RH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.publicProver_covers_iff_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.BoxEvaluator.build_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.cut_of_small_boxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.BoxEvaluator.reaches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.kernelProver_covers_iff_RH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.Code.reached' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.bmul_rad_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.Tight.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.Tight.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.CTight.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.CTight.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.csqLoop_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.cexp_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.cexpOk_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.npow_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.invPiBallN_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.piBallN_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.LTame.pmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.LTame.pshift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.LTame.pderiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.LTame.csum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.LTame.pabsUB_bdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.expB_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.UcoefB_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.headApproxB_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.bqNHorner_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.panelApprox_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.zetaEvenBall_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.piTame_curry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.PCont.pmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.PCont.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.UB.mul_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.CTame.cnormUB_ub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.pabsUB_ub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.termErr_ub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.headErr_ub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.panelApprox_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.panelExact_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.panelErr_ub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.boxOk_boxOfEnc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.kernelPublicProver_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.rh_of_kernelPublicProver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.kernelPublicProver_covers_iff_RH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.sideLoop_sideBoxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.cutOkSliced_cutPanels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.compHi_sub_compLo_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.reSpan_boxOfEnc_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.epsReal2_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.epsBall2_ub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.qOf_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.qOf_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.remBounds_snd_ub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.tailNum_ub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.smallPart_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.split3_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.epsNum_ub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.enc_re_width_ub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.enc_im_width_ub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.panel_tests_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.panel_widths_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.logNatBOk_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.logNatB_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.SideTame.nextN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.sideBaseB_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.sideBoxes_eq' depends on axioms: [propext, Quot.sound]
+'Topimatic.PublicProver.sidePre_iff' depends on axioms: [propext, Quot.sound]
+'Topimatic.PublicProver.sideBaseBOk_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.next_iterate_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.panel_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.slice_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.ER_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.centre_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.slice_of_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.kernel_shrinks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.PublicProver.publicProver_kernel_covers_iff_RH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.step_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.blessed_up_to' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.closure_iff_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.closure_iff_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.namedClass_ne_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.transmit_namedClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.transmission_keeps_verdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.step_transmits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.readingMirror_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.readingMirror_fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.reading_slice_blessed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.reading_closure_iff_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.reading_closure_iff_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.blessed_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.blessed_biUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.blessed_of_subset_iUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.block_disjoint_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.block_union_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.step_iff_of_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.forall_block_succ_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.forall_iff_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.closure_iff_slices_of_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.stationary_closure_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.readWith_iff_blessed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.advice_silent_on_blessed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.advise_eq_none_iff' depends on axioms: [propext]
+'Topimatic.HandToHandGeneric.silence_iff_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.silence_iff_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.reading_margin_iff_silence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.ring_eq_of_filter_eq' does not depend on any axioms
+'Topimatic.HandToHandGeneric.ring_append_unforged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.ring_succ' depends on axioms: [propext, Quot.sound]
+'Topimatic.HandToHandGeneric.foldl_eq_ring' depends on axioms: [propext]
+'Topimatic.HandToHandGeneric.free_never_forges' does not depend on any axioms
+'Topimatic.HandToHandGeneric.not_vivid_of_fixed' does not depend on any axioms
+'Topimatic.HandToHandGeneric.vivid_iff_blessed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.agreement_does_not_give_positivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.HandToHandGeneric.zeta_silence_iff_RH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.EducationHeredity.closure_iff_base_heredity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.HandToHandGeneric.EducationHeredity.not_mem_block_of_mem_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.HandToHandGeneric.EducationHeredity.mem_block_of_mem_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.HandToHandGeneric.EducationHeredity.flip_involutive' depends on axioms: [propext]
+'Topimatic.HandToHandGeneric.EducationHeredity.education_does_not_reach_next_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.HandToHandGeneric.EducationHeredity.blessed_block_kept' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.HandToHandGeneric.EducationHeredity.heredity_without_closure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.HandToHandGeneric.EducationHeredity.zeta_heredity_iff_RH' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.HandToHandGeneric.EducationHeredity.pivot_heredity_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.HandToHandGeneric.EducationHeredity.zero_pivot_breaks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.HandToHandGeneric.EducationHeredity.margin_pivot_passes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.HandToHandGeneric.EducationHeredity.overlap_holds_at_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.HandToHandGeneric.EducationHeredity.zeta_new_pivots_iff_RH' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.HandToHandGeneric.EducationHeredity.blessed_iff_filled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.HandToHandGeneric.EducationHeredity.blessed_block_iff_filled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.HandToHandGeneric.EducationHeredity.educate_step_iff_fill_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.HandToHandGeneric.EducationHeredity.educate_to_the_end_iff_fill_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.HandToHandGeneric.EducationHeredity.zeta_educate_to_the_end_iff_RH' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.HandToHandGeneric.EducationHeredity.transmit_covers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.HandToHandGeneric.EducationHeredity.approach_fills_each_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.HandToHandGeneric.EducationHeredity.cexMirror_involutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.HandToHandGeneric.EducationHeredity.approach_not_closure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.HandToHandGeneric.EducationHeredity.zeta_approach_iff_RH' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.HandToHandGeneric.EducationHeredity.slice_cover_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Topimatic.ChainPivots.root_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.root_le_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.chain_uniform_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.pivot_le_of_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.chain_breaks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.chain_pivots_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.chain_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.s5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.two_lt_s5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.s5_lt_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.bφ_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.bφ_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.golden_chain_pivots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.golden_chain_p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.golden_mobius_period_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.golden_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.chain_sine_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.golden_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.golden_chain_dets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.golden_three_hands_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.golden_four_hands_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.golden_chain_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.critical_chain_closed_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.critical_chain_never_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.critical_chain_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.lag_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.subcritical_lag_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.rho_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.subcritical_lag_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.critical_lag_not_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.sqrt_five_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.two_lt_sqrt_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.sqrt_five_lt_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.golden_perequation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.ChainPivots.golden_pivot_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.RollingWheel.rolling_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.RollingWheel.rolling_golden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.RollingWheel.abs_cos_le_half_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.RollingWheel.rolling_chain_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.step_is_external_trigger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.HandToHandGeneric.no_trigger_no_step' depends on axioms: [propext, Classical.choice, Quot.sound]

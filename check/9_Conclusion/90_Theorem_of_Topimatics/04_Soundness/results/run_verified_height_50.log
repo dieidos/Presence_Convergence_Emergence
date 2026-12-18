@@ -1,0 +1,13 @@
+pieces read: 35 cuts (10 wide, 25 thin); refused: []
+wide [1/2, 14] count 0 | no thin cell needed | verified
+wide [14, 18] count 1 | thin cells 2, sum 1, all ≤ 1: true | verified
+wide [18, 22] count 1 | thin cells 2, sum 1, all ≤ 1: true | verified
+wide [22, 26] count 1 | thin cells 2, sum 1, all ≤ 1: true | verified
+wide [26, 30] count 0 | thin cells 2, sum 0, all ≤ 1: true | verified
+wide [30, 34] count 2 | thin cells 2, sum 2, all ≤ 1: true | verified
+wide [34, 38] count 1 | thin cells 2, sum 1, all ≤ 1: true | verified
+wide [38, 42] count 1 | thin cells 2, sum 1, all ≤ 1: true | verified
+wide [42, 46] count 1 | thin cells 2, sum 1, all ≤ 1: true | verified
+wide [46, 50] count 2 | thin cells 9, sum 2, all ≤ 1: true | verified
+wide pieces contiguous: true
+summary: every occurrence with height in (1/2, 50) is on the critical line, under the soundness of the boxes and of the enclosure of pi

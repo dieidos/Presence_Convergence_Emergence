@@ -1,0 +1,4 @@
+'Topimatic.CalendarVerdict.classify_eventually_eq_verdictC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.CalendarVerdict.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.CalendarVerdict.zero_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.CalendarVerdict.classify_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

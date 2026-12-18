@@ -1,0 +1,38 @@
+{
+ "0.5-arange": {
+  "step": 0.25,
+  "covered": 800.0,
+  "total": 498.24991266237186,
+  "exact_windows": 17
+ },
+ "0.5-exact": {
+  "step": 0.25,
+  "covered": 800.0,
+  "total": 498.24991266237186,
+  "exact_windows": 17
+ },
+ "0.7-arange": {
+  "step": 0.35,
+  "covered": 805.0,
+  "total": 501.9976850766347,
+  "exact_windows": 16
+ },
+ "0.7-exact": {
+  "step": 0.3508771929824561,
+  "covered": 800.0,
+  "total": 498.2020460876133,
+  "exact_windows": 16
+ },
+ "1.0-arange": {
+  "step": 0.5,
+  "covered": 800.0,
+  "total": 498.11200084308575,
+  "exact_windows": 13
+ },
+ "1.0-exact": {
+  "step": 0.5,
+  "covered": 800.0,
+  "total": 498.11200084308575,
+  "exact_windows": 13
+ }
+}

@@ -1,0 +1,10 @@
+{
+  "band": [
+    "1",
+    "128"
+  ],
+  "relative_zero_number": 30,
+  "budget_per_step": 16384,
+  "state": "undecided",
+  "reason": "contour budget exhausted"
+}

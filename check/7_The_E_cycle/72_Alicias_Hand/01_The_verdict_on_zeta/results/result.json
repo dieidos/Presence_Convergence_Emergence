@@ -1,0 +1,44 @@
+{
+  "python_flint": "0.9.0",
+  "S": 2,
+  "centres": [
+    14,
+    21
+  ],
+  "coefficients": [
+    1,
+    -1
+  ],
+  "oracle": [
+    {
+      "N": 32,
+      "half_width_in_S": 5,
+      "bits": 96,
+      "Q": "[2.004 +/- 5.99e-4]"
+    },
+    {
+      "N": 256,
+      "half_width_in_S": 8,
+      "bits": 160,
+      "Q": "[2.00356271826 +/- 4.44e-12]"
+    }
+  ],
+  "independent_rectangles": {
+    "N": 128,
+    "half_width_in_S": 5,
+    "bits": 128,
+    "cells": 256,
+    "digamma_order": 256,
+    "Q": "[2e+0 +/- 0.157]"
+  },
+  "lean_schedule": {
+    "m": 73,
+    "N": 81,
+    "M": 73,
+    "R": 148,
+    "n": 2219006624
+  },
+  "closedQRadius": "[0.996068293158302 +/- 4.71e-16]",
+  "Q_minus_twice_radius": "[0.01142613194 +/- 3.30e-12]",
+  "verdict_at_step": "positive"
+}

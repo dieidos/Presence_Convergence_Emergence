@@ -1,0 +1,706 @@
+{
+ "points_per_circle": 2048,
+ "radius": 32,
+ "rows": [
+  {
+   "zero_number": 1,
+   "anchor_height": "15",
+   "closed_bound": "4.93397e+16",
+   "measured_max": "1.32163e+8",
+   "ratio": "3.733e+8"
+  },
+  {
+   "zero_number": 2,
+   "anchor_height": "21",
+   "closed_bound": "6.33859e+16",
+   "measured_max": "1.77488e+9",
+   "ratio": "3.571e+7"
+  },
+  {
+   "zero_number": 3,
+   "anchor_height": "25",
+   "closed_bound": "8.08470e+16",
+   "measured_max": "8.57597e+9",
+   "ratio": "9.427e+6"
+  },
+  {
+   "zero_number": 4,
+   "anchor_height": "31",
+   "closed_bound": "1.34365e+17",
+   "measured_max": "7.36631e+10",
+   "ratio": "1.824e+6"
+  },
+  {
+   "zero_number": 5,
+   "anchor_height": "33",
+   "closed_bound": "1.65531e+17",
+   "measured_max": "1.43143e+11",
+   "ratio": "1.156e+6"
+  },
+  {
+   "zero_number": 6,
+   "anchor_height": "37",
+   "closed_bound": "2.64539e+17",
+   "measured_max": "5.03533e+11",
+   "ratio": "5.254e+5"
+  },
+  {
+   "zero_number": 7,
+   "anchor_height": "41",
+   "closed_bound": "4.46096e+17",
+   "measured_max": "1.62423e+12",
+   "ratio": "2.747e+5"
+  },
+  {
+   "zero_number": 8,
+   "anchor_height": "43",
+   "closed_bound": "5.87435e+17",
+   "measured_max": "2.83057e+12",
+   "ratio": "2.075e+5"
+  },
+  {
+   "zero_number": 9,
+   "anchor_height": "385/8",
+   "closed_bound": "1.21799e+18",
+   "measured_max": "1.08207e+13",
+   "ratio": "1.126e+5"
+  },
+  {
+   "zero_number": 10,
+   "anchor_height": "399/8",
+   "closed_bound": "1.56863e+18",
+   "measured_max": "1.66821e+13",
+   "ratio": "9.403e+4"
+  },
+  {
+   "zero_number": 11,
+   "anchor_height": "53",
+   "closed_bound": "2.46681e+18",
+   "measured_max": "3.50985e+13",
+   "ratio": "7.028e+4"
+  },
+  {
+   "zero_number": 12,
+   "anchor_height": "57",
+   "closed_bound": "4.39095e+18",
+   "measured_max": "8.64691e+13",
+   "ratio": "5.078e+4"
+  },
+  {
+   "zero_number": 13,
+   "anchor_height": "59",
+   "closed_bound": "5.84284e+18",
+   "measured_max": "1.33122e+14",
+   "ratio": "4.389e+4"
+  },
+  {
+   "zero_number": 14,
+   "anchor_height": "61",
+   "closed_bound": "7.75667e+18",
+   "measured_max": "2.02436e+14",
+   "ratio": "3.832e+4"
+  },
+  {
+   "zero_number": 15,
+   "anchor_height": "65",
+   "closed_bound": "1.35598e+19",
+   "measured_max": "4.52225e+14",
+   "ratio": "2.998e+4"
+  },
+  {
+   "zero_number": 16,
+   "anchor_height": "67",
+   "closed_bound": "1.78491e+19",
+   "measured_max": "6.65322e+14",
+   "ratio": "2.683e+4"
+  },
+  {
+   "zero_number": 17,
+   "anchor_height": "69",
+   "closed_bound": "2.34221e+19",
+   "measured_max": "9.69196e+14",
+   "ratio": "2.417e+4"
+  },
+  {
+   "zero_number": 18,
+   "anchor_height": "73",
+   "closed_bound": "3.99459e+19",
+   "measured_max": "1.99865e+15",
+   "ratio": "1.999e+4"
+  },
+  {
+   "zero_number": 19,
+   "anchor_height": "75",
+   "closed_bound": "5.19138e+19",
+   "measured_max": "2.83219e+15",
+   "ratio": "1.833e+4"
+  },
+  {
+   "zero_number": 20,
+   "anchor_height": "77",
+   "closed_bound": "6.72485e+19",
+   "measured_max": "3.98068e+15",
+   "ratio": "1.689e+4"
+  },
+  {
+   "zero_number": 21,
+   "anchor_height": "79",
+   "closed_bound": "8.68316e+19",
+   "measured_max": "5.55171e+15",
+   "ratio": "1.564e+4"
+  },
+  {
+   "zero_number": 22,
+   "anchor_height": "83",
+   "closed_bound": "1.43384e+20",
+   "measured_max": "1.05507e+16",
+   "ratio": "1.359e+4"
+  },
+  {
+   "zero_number": 23,
+   "anchor_height": "85",
+   "closed_bound": "1.83383e+20",
+   "measured_max": "1.43941e+16",
+   "ratio": "1.274e+4"
+  },
+  {
+   "zero_number": 24,
+   "anchor_height": "87",
+   "closed_bound": "2.33815e+20",
+   "measured_max": "1.95067e+16",
+   "ratio": "1.199e+4"
+  },
+  {
+   "zero_number": 25,
+   "anchor_height": "89",
+   "closed_bound": "2.97210e+20",
+   "measured_max": "2.62680e+16",
+   "ratio": "1.131e+4"
+  },
+  {
+   "zero_number": 26,
+   "anchor_height": "93",
+   "closed_bound": "4.75954e+20",
+   "measured_max": "4.67447e+16",
+   "ratio": "1.018e+4"
+  },
+  {
+   "zero_number": 27,
+   "anchor_height": "757/8",
+   "closed_bound": "5.74378e+20",
+   "measured_max": "5.86892e+16",
+   "ratio": "9.787e+3"
+  },
+  {
+   "zero_number": 28,
+   "anchor_height": "767/8",
+   "closed_bound": "6.62881e+20",
+   "measured_max": "6.97571e+16",
+   "ratio": "9.503e+3"
+  },
+  {
+   "zero_number": 29,
+   "anchor_height": "99",
+   "closed_bound": "9.43962e+20",
+   "measured_max": "1.06427e+17",
+   "ratio": "8.870e+3"
+  },
+  {
+   "zero_number": 30,
+   "anchor_height": "101",
+   "closed_bound": "1.17945e+21",
+   "measured_max": "1.38534e+17",
+   "ratio": "8.514e+3"
+  },
+  {
+   "zero_number": 31,
+   "anchor_height": "103",
+   "closed_bound": "1.46976e+21",
+   "measured_max": "1.79446e+17",
+   "ratio": "8.190e+3"
+  },
+  {
+   "zero_number": 32,
+   "anchor_height": "105",
+   "closed_bound": "1.82671e+21",
+   "measured_max": "2.31369e+17",
+   "ratio": "7.895e+3"
+  },
+  {
+   "zero_number": 33,
+   "anchor_height": "107",
+   "closed_bound": "2.26452e+21",
+   "measured_max": "2.97008e+17",
+   "ratio": "7.624e+3"
+  },
+  {
+   "zero_number": 34,
+   "anchor_height": "889/8",
+   "closed_bound": "3.49937e+21",
+   "measured_max": "4.89963e+17",
+   "ratio": "7.142e+3"
+  },
+  {
+   "zero_number": 35,
+   "anchor_height": "895/8",
+   "closed_bound": "3.78330e+21",
+   "measured_max": "5.35658e+17",
+   "ratio": "7.063e+3"
+  },
+  {
+   "zero_number": 36,
+   "anchor_height": "115",
+   "closed_bound": "5.21767e+21",
+   "measured_max": "7.72088e+17",
+   "ratio": "6.758e+3"
+  },
+  {
+   "zero_number": 37,
+   "anchor_height": "117",
+   "closed_bound": "6.39038e+21",
+   "measured_max": "9.70640e+17",
+   "ratio": "6.584e+3"
+  },
+  {
+   "zero_number": 38,
+   "anchor_height": "119",
+   "closed_bound": "7.80887e+21",
+   "measured_max": "1.21561e+18",
+   "ratio": "6.424e+3"
+  },
+  {
+   "zero_number": 39,
+   "anchor_height": "121",
+   "closed_bound": "9.52097e+21",
+   "measured_max": "1.51692e+18",
+   "ratio": "6.277e+3"
+  },
+  {
+   "zero_number": 40,
+   "anchor_height": "123",
+   "closed_bound": "1.15831e+22",
+   "measured_max": "1.88655e+18",
+   "ratio": "6.140e+3"
+  },
+  {
+   "zero_number": 41,
+   "anchor_height": "125",
+   "closed_bound": "1.40617e+22",
+   "measured_max": "2.33830e+18",
+   "ratio": "6.014e+3"
+  },
+  {
+   "zero_number": 42,
+   "anchor_height": "127",
+   "closed_bound": "1.70349e+22",
+   "measured_max": "2.88854e+18",
+   "ratio": "5.897e+3"
+  },
+  {
+   "zero_number": 43,
+   "anchor_height": "129",
+   "closed_bound": "2.05943e+22",
+   "measured_max": "3.55635e+18",
+   "ratio": "5.791e+3"
+  },
+  {
+   "zero_number": 44,
+   "anchor_height": "131",
+   "closed_bound": "2.48473e+22",
+   "measured_max": "4.36529e+18",
+   "ratio": "5.692e+3"
+  },
+  {
+   "zero_number": 45,
+   "anchor_height": "133",
+   "closed_bound": "2.99193e+22",
+   "measured_max": "5.34283e+18",
+   "ratio": "5.600e+3"
+  },
+  {
+   "zero_number": 46,
+   "anchor_height": "135",
+   "closed_bound": "3.59569e+22",
+   "measured_max": "6.51984e+18",
+   "ratio": "5.515e+3"
+  },
+  {
+   "zero_number": 47,
+   "anchor_height": "1105/8",
+   "closed_bound": "4.77386e+22",
+   "measured_max": "8.84694e+18",
+   "ratio": "5.396e+3"
+  },
+  {
+   "zero_number": 48,
+   "anchor_height": "1117/8",
+   "closed_bound": "5.46077e+22",
+   "measured_max": "1.02185e+19",
+   "ratio": "5.344e+3"
+  },
+  {
+   "zero_number": 49,
+   "anchor_height": "141",
+   "closed_bound": "6.17138e+22",
+   "measured_max": "1.16476e+19",
+   "ratio": "5.298e+3"
+  },
+  {
+   "zero_number": 50,
+   "anchor_height": "143",
+   "closed_bound": "7.36213e+22",
+   "measured_max": "1.40599e+19",
+   "ratio": "5.236e+3"
+  },
+  {
+   "zero_number": 51,
+   "anchor_height": "1169/8",
+   "closed_bound": "9.66494e+22",
+   "measured_max": "1.87659e+19",
+   "ratio": "5.150e+3"
+  },
+  {
+   "zero_number": 52,
+   "anchor_height": "1179/8",
+   "closed_bound": "1.07638e+23",
+   "measured_max": "2.10274e+19",
+   "ratio": "5.119e+3"
+  },
+  {
+   "zero_number": 53,
+   "anchor_height": "1201/8",
+   "closed_bound": "1.36098e+23",
+   "measured_max": "2.69250e+19",
+   "ratio": "5.055e+3"
+  },
+  {
+   "zero_number": 54,
+   "anchor_height": "1207/8",
+   "closed_bound": "1.45012e+23",
+   "measured_max": "2.87824e+19",
+   "ratio": "5.038e+3"
+  },
+  {
+   "zero_number": 55,
+   "anchor_height": "153",
+   "closed_bound": "1.73350e+23",
+   "measured_max": "3.47077e+19",
+   "ratio": "4.995e+3"
+  },
+  {
+   "zero_number": 56,
+   "anchor_height": "1249/8",
+   "closed_bound": "2.24648e+23",
+   "measured_max": "4.54799e+19",
+   "ratio": "4.940e+3"
+  },
+  {
+   "zero_number": 57,
+   "anchor_height": "1261/8",
+   "closed_bound": "2.54069e+23",
+   "measured_max": "5.16834e+19",
+   "ratio": "4.916e+3"
+  },
+  {
+   "zero_number": 58,
+   "anchor_height": "159",
+   "closed_bound": "2.84194e+23",
+   "measured_max": "5.80569e+19",
+   "ratio": "4.895e+3"
+  },
+  {
+   "zero_number": 59,
+   "anchor_height": "161",
+   "closed_bound": "3.34075e+23",
+   "measured_max": "6.86483e+19",
+   "ratio": "4.866e+3"
+  },
+  {
+   "zero_number": 60,
+   "anchor_height": "163",
+   "closed_bound": "3.92126e+23",
+   "measured_max": "8.09965e+19",
+   "ratio": "4.841e+3"
+  },
+  {
+   "zero_number": 61,
+   "anchor_height": "165",
+   "closed_bound": "4.59591e+23",
+   "measured_max": "9.53578e+19",
+   "ratio": "4.820e+3"
+  },
+  {
+   "zero_number": 62,
+   "anchor_height": "167",
+   "closed_bound": "5.37888e+23",
+   "measured_max": "1.12052e+20",
+   "ratio": "4.800e+3"
+  },
+  {
+   "zero_number": 63,
+   "anchor_height": "1353/8",
+   "closed_bound": "6.34761e+23",
+   "measured_max": "1.32755e+20",
+   "ratio": "4.781e+3"
+  },
+  {
+   "zero_number": 64,
+   "anchor_height": "1359/8",
+   "closed_bound": "6.72713e+23",
+   "measured_max": "1.40873e+20",
+   "ratio": "4.775e+3"
+  },
+  {
+   "zero_number": 65,
+   "anchor_height": "173",
+   "closed_bound": "8.55090e+23",
+   "measured_max": "1.79855e+20",
+   "ratio": "4.754e+3"
+  },
+  {
+   "zero_number": 66,
+   "anchor_height": "175",
+   "closed_bound": "9.95265e+23",
+   "measured_max": "2.09783e+20",
+   "ratio": "4.744e+3"
+  },
+  {
+   "zero_number": 67,
+   "anchor_height": "177",
+   "closed_bound": "1.15689e+24",
+   "measured_max": "2.44326e+20",
+   "ratio": "4.735e+3"
+  },
+  {
+   "zero_number": 68,
+   "anchor_height": "1427/8",
+   "closed_bound": "1.28202e+24",
+   "measured_max": "2.71080e+20",
+   "ratio": "4.729e+3"
+  },
+  {
+   "zero_number": 69,
+   "anchor_height": "1439/8",
+   "closed_bound": "1.43303e+24",
+   "measured_max": "3.03343e+20",
+   "ratio": "4.724e+3"
+  },
+  {
+   "zero_number": 70,
+   "anchor_height": "183",
+   "closed_bound": "1.80306e+24",
+   "measured_max": "3.82163e+20",
+   "ratio": "4.718e+3"
+  },
+  {
+   "zero_number": 71,
+   "anchor_height": "1479/8",
+   "closed_bound": "2.06649e+24",
+   "measured_max": "4.38132e+20",
+   "ratio": "4.717e+3"
+  },
+  {
+   "zero_number": 72,
+   "anchor_height": "1485/8",
+   "closed_bound": "2.18169e+24",
+   "measured_max": "4.62596e+20",
+   "ratio": "4.716e+3"
+  },
+  {
+   "zero_number": 73,
+   "anchor_height": "187",
+   "closed_bound": "2.40876e+24",
+   "measured_max": "5.10800e+20",
+   "ratio": "4.716e+3"
+  },
+  {
+   "zero_number": 74,
+   "anchor_height": "189",
+   "closed_bound": "2.77909e+24",
+   "measured_max": "5.89276e+20",
+   "ratio": "4.716e+3"
+  },
+  {
+   "zero_number": 75,
+   "anchor_height": "1537/8",
+   "closed_bound": "3.46681e+24",
+   "measured_max": "7.34271e+20",
+   "ratio": "4.721e+3"
+  },
+  {
+   "zero_number": 76,
+   "anchor_height": "1545/8",
+   "closed_bound": "3.71878e+24",
+   "measured_max": "7.87205e+20",
+   "ratio": "4.724e+3"
+  },
+  {
+   "zero_number": 77,
+   "anchor_height": "195",
+   "closed_bound": "4.23838e+24",
+   "measured_max": "8.96207e+20",
+   "ratio": "4.729e+3"
+  },
+  {
+   "zero_number": 78,
+   "anchor_height": "197",
+   "closed_bound": "4.86761e+24",
+   "measured_max": "1.02799e+21",
+   "ratio": "4.735e+3"
+  },
+  {
+   "zero_number": 79,
+   "anchor_height": "199",
+   "closed_bound": "5.58409e+24",
+   "measured_max": "1.17750e+21",
+   "ratio": "4.742e+3"
+  },
+  {
+   "zero_number": 80,
+   "anchor_height": "201",
+   "closed_bound": "6.39907e+24",
+   "measured_max": "1.34666e+21",
+   "ratio": "4.752e+3"
+  },
+  {
+   "zero_number": 81,
+   "anchor_height": "203",
+   "closed_bound": "7.32517e+24",
+   "measured_max": "1.53806e+21",
+   "ratio": "4.763e+3"
+  },
+  {
+   "zero_number": 82,
+   "anchor_height": "1633/8",
+   "closed_bound": "7.90016e+24",
+   "measured_max": "1.65664e+21",
+   "ratio": "4.769e+3"
+  },
+  {
+   "zero_number": 83,
+   "anchor_height": "1643/8",
+   "closed_bound": "8.58879e+24",
+   "measured_max": "1.79842e+21",
+   "ratio": "4.776e+3"
+  },
+  {
+   "zero_number": 84,
+   "anchor_height": "207",
+   "closed_bound": "9.56874e+24",
+   "measured_max": "1.99956e+21",
+   "ratio": "4.785e+3"
+  },
+  {
+   "zero_number": 85,
+   "anchor_height": "209",
+   "closed_bound": "1.09195e+25",
+   "measured_max": "2.27534e+21",
+   "ratio": "4.799e+3"
+  },
+  {
+   "zero_number": 86,
+   "anchor_height": "211",
+   "closed_bound": "1.24485e+25",
+   "measured_max": "2.58561e+21",
+   "ratio": "4.815e+3"
+  },
+  {
+   "zero_number": 87,
+   "anchor_height": "213",
+   "closed_bound": "1.41775e+25",
+   "measured_max": "2.93497e+21",
+   "ratio": "4.831e+3"
+  },
+  {
+   "zero_number": 88,
+   "anchor_height": "215",
+   "closed_bound": "1.61309e+25",
+   "measured_max": "3.32824e+21",
+   "ratio": "4.847e+3"
+  },
+  {
+   "zero_number": 89,
+   "anchor_height": "217",
+   "closed_bound": "1.83358e+25",
+   "measured_max": "3.76969e+21",
+   "ratio": "4.864e+3"
+  },
+  {
+   "zero_number": 90,
+   "anchor_height": "219",
+   "closed_bound": "2.08223e+25",
+   "measured_max": "4.26398e+21",
+   "ratio": "4.883e+3"
+  },
+  {
+   "zero_number": 91,
+   "anchor_height": "1765/8",
+   "closed_bound": "2.30730e+25",
+   "measured_max": "4.70890e+21",
+   "ratio": "4.900e+3"
+  },
+  {
+   "zero_number": 92,
+   "anchor_height": "1771/8",
+   "closed_bound": "2.41873e+25",
+   "measured_max": "4.92858e+21",
+   "ratio": "4.908e+3"
+  },
+  {
+   "zero_number": 93,
+   "anchor_height": "1793/8",
+   "closed_bound": "2.87221e+25",
+   "measured_max": "5.81939e+21",
+   "ratio": "4.936e+3"
+  },
+  {
+   "zero_number": 94,
+   "anchor_height": "1799/8",
+   "closed_bound": "3.00912e+25",
+   "measured_max": "6.08719e+21",
+   "ratio": "4.943e+3"
+  },
+  {
+   "zero_number": 95,
+   "anchor_height": "227",
+   "closed_bound": "3.43120e+25",
+   "measured_max": "6.90828e+21",
+   "ratio": "4.967e+3"
+  },
+  {
+   "zero_number": 96,
+   "anchor_height": "229",
+   "closed_bound": "3.87886e+25",
+   "measured_max": "7.77231e+21",
+   "ratio": "4.991e+3"
+  },
+  {
+   "zero_number": 97,
+   "anchor_height": "1851/8",
+   "closed_bound": "4.48185e+25",
+   "measured_max": "8.92901e+21",
+   "ratio": "5.019e+3"
+  },
+  {
+   "zero_number": 98,
+   "anchor_height": "1855/8",
+   "closed_bound": "4.61957e+25",
+   "measured_max": "9.19235e+21",
+   "ratio": "5.025e+3"
+  },
+  {
+   "zero_number": 99,
+   "anchor_height": "233",
+   "closed_bound": "4.94414e+25",
+   "measured_max": "9.81167e+21",
+   "ratio": "5.039e+3"
+  },
+  {
+   "zero_number": 100,
+   "anchor_height": "1893/8",
+   "closed_bound": "6.14226e+25",
+   "measured_max": "1.20773e+22",
+   "ratio": "5.086e+3"
+  }
+ ]
+}

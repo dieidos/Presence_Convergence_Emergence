@@ -1,0 +1,12 @@
+Q = [2.00356271826 +/- 4.44e-12]
+35 r = [2.0483665 +/- 3.24e-8]  Q-r>0: False  Q-2r>0: False
+36 r = [1.9929436 +/- 3.89e-8]  Q-r>0: True  Q-2r>0: False
+37 r = [1.9404424 +/- 1.01e-8]  Q-r>0: True  Q-2r>0: False
+38 r = [1.8906378 +/- 1.94e-8]  Q-r>0: True  Q-2r>0: False
+71 r = [1.0237445 +/- 2.04e-9]  Q-r>0: True  Q-2r>0: False
+72 r = [1.0097168 +/- 4.27e-8]  Q-r>0: True  Q-2r>0: False
+73 r = [0.99606829 +/- 3.16e-9]  Q-r>0: True  Q-2r>0: True
+74 r = [0.98278393 +/- 2.71e-9]  Q-r>0: True  Q-2r>0: True
+75 r = [0.96984929 +/- 9.26e-10]  Q-r>0: True  Q-2r>0: True
+first step with Q > r_m (true value of Q): 36
+first step with Q > 2 r_m (an independent enclosure suffices): 73

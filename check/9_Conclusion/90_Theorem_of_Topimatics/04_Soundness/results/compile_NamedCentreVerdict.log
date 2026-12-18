@@ -1,0 +1,8 @@
+'VerdictIntegration.unused_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VerdictIntegration.unused_center_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VerdictIntegration.exact_boundary_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VerdictIntegration.exact_boundary_from_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VerdictIntegration.mass_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VerdictIntegration.contact_slope_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VerdictIntegration.unused_centres_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VerdictIntegration.farey_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]

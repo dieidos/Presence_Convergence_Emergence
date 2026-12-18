@@ -1,0 +1,97 @@
+{
+ "steps": [
+  {
+   "id": "signed_gluing",
+   "what": "Signed 3 → 5 test (signed_gluing.py; reads proof/Proof/6_The_C_cycle/64_Collective_reception/A12_13_RationalBudget.lean)",
+   "group": "moderate",
+   "cwd": "check/6_The_C_cycle/64_Collective_reception/03_Signed_3_to_5_test/palm",
+   "run": [
+    "python",
+    "signed_gluing.py"
+   ],
+   "produces": [
+    "signed_gluing.json"
+   ]
+  },
+  {
+   "id": "alicia_balls",
+   "what": "Balls of the palm (alicia_balls.py; alicia_balls.json is not committed)",
+   "group": "moderate",
+   "cwd": "check/6_The_C_cycle/64_Collective_reception/03_Signed_3_to_5_test/palm",
+   "run": [
+    "python",
+    "alicia_balls.py",
+    "--output",
+    "alicia_balls.json"
+   ],
+   "produces": [
+    "alicia_balls.json"
+   ],
+   "not_committed": [
+    "alicia_balls.json"
+   ]
+  },
+  {
+   "id": "scale",
+   "what": "The Scale, wheels of adapted width (scale.py -> scale.json)",
+   "group": "moderate",
+   "cwd": "check/6_The_C_cycle/63_Transporting_the_margin/03_Scale_Theorem",
+   "run": [
+    "python",
+    "scale.py"
+   ],
+   "produces": [
+    "scale.json"
+   ],
+   "tol": 1e-06,
+   "tol_abs": 1e-12
+  },
+  {
+   "id": "place_by_place_smoothed_density",
+   "what": "Minimal volume by place and contributions of the places (place_by_place_smoothed_density.py; Figures 25 and 26)",
+   "group": "moderate",
+   "cwd": "check/6_The_C_cycle/64_Collective_reception/01_Reading",
+   "run": [
+    "python",
+    "place_by_place_smoothed_density.py"
+   ],
+   "produces": [
+    "place_by_place_smoothed_density.json"
+   ],
+   "tol": 1e-06,
+   "tol_abs": 1e-12
+  },
+  {
+   "id": "gram_negative",
+   "what": "Negative control: the 3 to 5 certificate with one entry lowered by 0.1 is refused by the kernel",
+   "group": "moderate",
+   "cwd": "check/6_The_C_cycle/64_Collective_reception/03_Signed_3_to_5_test",
+   "run": [
+    "lean_check",
+    "Neg3to5.lean"
+   ],
+   "expect_exit": 1,
+   "timeout": 1800,
+   "expected": [
+    {
+     "label": "exactly one error line (the refused decide +kernel)",
+     "from": {
+      "stdout_regex": "(?s)\\A(?:(?!: error).)*?(: error)(?:(?!: error).)*\\Z"
+     },
+     "check": {
+      "equal": ": error"
+     }
+    },
+    {
+     "label": "sorryAx in the axioms line of the head (signed_3_to_5_weil)",
+     "from": {
+      "stdout_regex": "signed_3_to_5_weil' depends on axioms: \\[[^\\]]*(sorryAx)"
+     },
+     "check": {
+      "equal": "sorryAx"
+     }
+    }
+   ]
+  }
+ ]
+}

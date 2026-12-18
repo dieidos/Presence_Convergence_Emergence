@@ -1,0 +1,27 @@
+{
+  "arguments": [
+    "lens.py",
+    "disk_2533_25"
+  ],
+  "exit": 0,
+  "seconds": 0.484,
+  "identical_to_archive": true,
+  "output": {
+    "request": {
+      "id": "disk_2533_25",
+      "sigma": "9/16",
+      "height": "2533/25",
+      "radius": "1/8"
+    },
+    "disk": {
+      "count": 1,
+      "arcs": 256,
+      "margin_floor_2p30": 38045377
+    },
+    "fixity": "fixed",
+    "lens": {
+      "count": 1,
+      "panels_per_arc": 64
+    }
+  }
+}

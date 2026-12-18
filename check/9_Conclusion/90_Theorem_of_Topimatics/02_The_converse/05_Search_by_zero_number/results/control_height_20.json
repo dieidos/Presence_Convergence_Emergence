@@ -1,0 +1,26 @@
+{
+  "request": {
+    "id": "control_height_20",
+    "sigma": "1/2",
+    "height": "20",
+    "radius": "1/8"
+  },
+  "state": "no_occurrence",
+  "disk": {
+    "count": 0,
+    "arcs": 64,
+    "margin_floor_2p30": 603446959
+  },
+  "envelope": {
+    "count": 0,
+    "arcs": 64,
+    "margin_floor_2p30": 603446959,
+    "sigma": "1/2",
+    "height": "20",
+    "radius": "1/8"
+  },
+  "symmetry": "s -> 1-conj(s)",
+  "precision_bits": 128,
+  "N": 64,
+  "order": 8
+}

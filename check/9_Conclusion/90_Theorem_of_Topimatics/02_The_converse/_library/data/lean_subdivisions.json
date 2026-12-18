@@ -1,0 +1,47 @@
+[
+ {
+  "function": "(s-1)*zeta(s)",
+  "half_width": "1/8",
+  "bottom": "62",
+  "top": "64",
+  "subdivisions": 2,
+  "piece": "fine_031.json",
+  "reason": "at one subdivision, a box is refused by the Lean kernel test"
+ },
+ {
+  "function": "(s-1)*zeta(s)",
+  "half_width": "1/8",
+  "bottom": "90",
+  "top": "92",
+  "subdivisions": 2,
+  "piece": "fine_045.json",
+  "reason": "at one subdivision, a box is refused by the Lean kernel test"
+ },
+ {
+  "function": "(s-1)*zeta(s)",
+  "half_width": "1/8",
+  "bottom": "96",
+  "top": "98",
+  "subdivisions": 2,
+  "piece": "fine_055.json",
+  "reason": "at one subdivision, a box is refused by the Lean kernel test"
+ },
+ {
+  "function": "(s-1)*zeta(s)",
+  "half_width": "1/8",
+  "bottom": "136",
+  "top": "138",
+  "subdivisions": 2,
+  "piece": "fine_082.json",
+  "reason": "at one subdivision, a box is refused by the Lean kernel test"
+ },
+ {
+  "function": "d/ds[(s-1)*zeta(s)]",
+  "half_width": "1/8",
+  "bottom": "58",
+  "top": "60",
+  "subdivisions": 2,
+  "piece": "zero_013_f_prime.json",
+  "reason": "at one subdivision, a box is refused by the Lean kernel test"
+ }
+]

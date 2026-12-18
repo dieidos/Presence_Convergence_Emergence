@@ -1,0 +1,3132 @@
+{
+ "steps": [
+  {
+   "id": "T1",
+   "what": "Duality between the primes side and the zeros side of the explicit formula, on 200 random test functions (check_duality.py)",
+   "group": "fast",
+   "cwd": "check/7_The_E_cycle/73_Convergence/08_Reading",
+   "run": [
+    "python",
+    "check_duality.py"
+   ],
+   "produces": [
+    "check_duality.json"
+   ],
+   "tol": 1e-09,
+   "admitted": [
+    {
+     "path_regex": "/(max|median)$",
+     "rel": 1e-06,
+     "reason": "double-precision experiment: relative gap measured between test functions; the last digit depends on the summation order (numpy, mpmath)"
+    }
+   ]
+  },
+  {
+   "id": "T3",
+   "what": "Counting zeros from the primes side, by windows of length 40 between heights 10 and 810 (count_zeros_from_primes.py)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/73_Convergence/08_Reading",
+   "run": [
+    "python",
+    "count_zeros_from_primes.py"
+   ],
+   "produces": [
+    "count_zeros_from_primes.json"
+   ],
+   "tol": 1e-09,
+   "admitted": [
+    {
+     "path_regex": "/(max|median)$",
+     "rel": 1e-06,
+     "reason": "double-precision experiment: relative gap measured between test functions; the last digit depends on the summation order (numpy, mpmath)"
+    }
+   ]
+  },
+  {
+   "id": "T3b",
+   "what": "The count of step T3 with the np.arange grid and with an exact grid covering each window once (compare_count_grids.py)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/73_Convergence/08_Reading",
+   "run": [
+    "python",
+    "compare_count_grids.py"
+   ],
+   "produces": [
+    "compare_count_grids.json"
+   ],
+   "tol": 1e-09,
+   "admitted": [
+    {
+     "path_regex": "/(max|median)$",
+     "rel": 1e-06,
+     "reason": "double-precision experiment: relative gap measured between test functions; the last digit depends on the summation order (numpy, mpmath)"
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "what": "Zeros placed from the previous one, gamma_3 to gamma_500 (place_zeros_from_primes.py)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/73_Convergence/08_Reading",
+   "run": [
+    "python",
+    "place_zeros_from_primes.py"
+   ],
+   "produces": [
+    "place_zeros_from_primes.json"
+   ],
+   "tol": 1e-06,
+   "tol_abs": 1e-12
+  },
+  {
+   "id": "domination",
+   "what": "Domination of the quadruplet, -16 M_S (domination_check.py)",
+   "group": "fast",
+   "cwd": "check/7_The_E_cycle/73_Convergence/07_False_world",
+   "run": [
+    "python",
+    "domination_check.py"
+   ],
+   "produces": [
+    "domination.json"
+   ],
+   "tol": 1e-09
+  },
+  {
+   "id": "major",
+   "what": "Major theorem at H (major_run.py cert; module major.py; reads the committed upper_cert_H.json; outputs not committed)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/09_Middle_Finger_Theorem",
+   "run": [
+    "python",
+    "major_run.py",
+    "cert"
+   ],
+   "produces": [
+    "major_H_cert.json",
+    "phi_check.json"
+   ],
+   "tol": 1e-09,
+   "admitted": [
+    {
+     "path_regex": "^/(with_archive_K|archive_middle_rows)$",
+     "rel": null,
+     "reason": "sections that major_run.py writes only with a second argument (a reference K, fields K_cert and middle_rows): no public file provides it; the sections widths_033_034 and widths_all, computed with the certified K, are identical"
+    }
+   ],
+   "not_committed": [
+    "major_H_cert.json",
+    "phi_check.json"
+   ]
+  },
+  {
+   "id": "upper_cert",
+   "what": "K(S) certified on [H, H+10] at S = 0.33 and 0.34 (upper_cert.py run 0.33 0.34 -> out/upper_S*.json, compared with the two committed rows of upper_cert_H.json; merge is not run, so upper_cert_H.json keeps its eight rows)",
+   "group": "slow",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/09_Middle_Finger_Theorem",
+   "run": [
+    "python",
+    "upper_cert.py",
+    "run",
+    "0.33",
+    "0.34"
+   ],
+   "produces": [
+    "out/upper_S0.33.json",
+    "out/upper_S0.34.json"
+   ],
+   "expected": [
+    {
+     "label": "S = 0.33: S = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.33.json",
+      "path": "S"
+     },
+     "check": {
+      "close": [
+       0.33,
+       3.3e-13
+      ]
+     }
+    },
+    {
+     "label": "S = 0.33: H = committed row of upper_cert_H.json",
+     "from": {
+      "json": "out/upper_S0.33.json",
+      "path": "H"
+     },
+     "check": {
+      "equal": 3000175332800
+     }
+    },
+    {
+     "label": "S = 0.33: L = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.33.json",
+      "path": "L"
+     },
+     "check": {
+      "close": [
+       10.0,
+       1e-11
+      ]
+     }
+    },
+    {
+     "label": "S = 0.33: X0 = committed row of upper_cert_H.json",
+     "from": {
+      "json": "out/upper_S0.33.json",
+      "path": "X0"
+     },
+     "check": {
+      "equal": 99999989
+     }
+    },
+    {
+     "label": "S = 0.33: N = committed row of upper_cert_H.json",
+     "from": {
+      "json": "out/upper_S0.33.json",
+      "path": "N"
+     },
+     "check": {
+      "equal": 5762859
+     }
+    },
+    {
+     "label": "S = 0.33: kappa = committed row of upper_cert_H.json",
+     "from": {
+      "json": "out/upper_S0.33.json",
+      "path": "kappa"
+     },
+     "check": {
+      "equal": 6
+     }
+    },
+    {
+     "label": "S = 0.33: theta = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.33.json",
+      "path": "theta"
+     },
+     "check": {
+      "close": [
+       1.3899784974493086,
+       1.3899784974493085e-12
+      ]
+     }
+    },
+    {
+     "label": "S = 0.33: a_psi = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.33.json",
+      "path": "a_psi"
+     },
+     "check": {
+      "close": [
+       4.228252668032415,
+       4.228252668032414e-12
+      ]
+     }
+    },
+    {
+     "label": "S = 0.33: Aplus = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.33.json",
+      "path": "Aplus"
+     },
+     "check": {
+      "close": [
+       26.891814780750842,
+       2.6891814780750843e-11
+      ]
+     }
+    },
+    {
+     "label": "S = 0.33: errP = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.33.json",
+      "path": "errP"
+     },
+     "check": {
+      "close": [
+       2.686133864829118,
+       2.686133864829118e-12
+      ]
+     }
+    },
+    {
+     "label": "S = 0.33: T0_tail = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.33.json",
+      "path": "T0_tail"
+     },
+     "check": {
+      "close": [
+       2.686133733476941,
+       2.686133733476941e-12
+      ]
+     }
+    },
+    {
+     "label": "S = 0.33: errD = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.33.json",
+      "path": "errD"
+     },
+     "check": {
+      "close": [
+       1.2146797838752783e-06,
+       1.2146797838752783e-18
+      ]
+     }
+    },
+    {
+     "label": "S = 0.33: M2 = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.33.json",
+      "path": "M2"
+     },
+     "check": {
+      "close": [
+       10283.986956621224,
+       1.0283986956621223e-08
+      ]
+     }
+    },
+    {
+     "label": "S = 0.33: B0_head = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.33.json",
+      "path": "B0_head"
+     },
+     "check": {
+      "close": [
+       102.62737821671037,
+       1.0262737821671037e-10
+      ]
+     }
+    },
+    {
+     "label": "S = 0.33: tol = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.33.json",
+      "path": "tol"
+     },
+     "check": {
+      "close": [
+       0.0002,
+       2e-16
+      ]
+     }
+    },
+    {
+     "label": "S = 0.33: tau = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.33.json",
+      "path": "tau"
+     },
+     "check": {
+      "close": [
+       -5.015337609712069,
+       5.015337609712069e-12
+      ]
+     }
+    },
+    {
+     "label": "S = 0.33: P_min_sampled = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.33.json",
+      "path": "P_min_sampled"
+     },
+     "check": {
+      "close": [
+       -5.015137609712077,
+       5.0151376097120764e-12
+      ]
+     }
+    },
+    {
+     "label": "S = 0.33: t_at_min = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.33.json",
+      "path": "t_at_min"
+     },
+     "check": {
+      "close": [
+       3.80645751953125,
+       3.80645751953125e-12
+      ]
+     }
+    },
+    {
+     "label": "S = 0.33: P_lower_cert = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.33.json",
+      "path": "P_lower_cert"
+     },
+     "check": {
+      "close": [
+       -7.701461408335723,
+       7.701461408335722e-12
+      ]
+     }
+    },
+    {
+     "label": "S = 0.33: points_explore = committed row of upper_cert_H.json",
+     "from": {
+      "json": "out/upper_S0.33.json",
+      "path": "points_explore"
+     },
+     "check": {
+      "equal": 653
+     }
+    },
+    {
+     "label": "S = 0.33: points_cert = committed row of upper_cert_H.json",
+     "from": {
+      "json": "out/upper_S0.33.json",
+      "path": "points_cert"
+     },
+     "check": {
+      "equal": 653
+     }
+    },
+    {
+     "label": "S = 0.33: intervals = committed row of upper_cert_H.json",
+     "from": {
+      "json": "out/upper_S0.33.json",
+      "path": "intervals"
+     },
+     "check": {
+      "equal": 652
+     }
+    },
+    {
+     "label": "S = 0.33: K_cert = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.33.json",
+      "path": "K_cert"
+     },
+     "check": {
+      "close": [
+       3.9372713145729663,
+       3.9372713145729665e-12
+      ]
+     }
+    },
+    {
+     "label": "S = 0.33: K_sampled_noerr = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.33.json",
+      "path": "K_sampled_noerr"
+     },
+     "check": {
+      "close": [
+       3.4371246658503996,
+       3.4371246658503994e-12
+      ]
+     }
+    },
+    {
+     "label": "S = 0.33: K_sampled_with_errP = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.33.json",
+      "path": "K_sampled_with_errP"
+     },
+     "check": {
+      "close": [
+       3.9372359522123825,
+       3.937235952212382e-12
+      ]
+     }
+    },
+    {
+     "label": "S = 0.34: S = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.34.json",
+      "path": "S"
+     },
+     "check": {
+      "close": [
+       0.34,
+       3.4e-13
+      ]
+     }
+    },
+    {
+     "label": "S = 0.34: H = committed row of upper_cert_H.json",
+     "from": {
+      "json": "out/upper_S0.34.json",
+      "path": "H"
+     },
+     "check": {
+      "equal": 3000175332800
+     }
+    },
+    {
+     "label": "S = 0.34: L = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.34.json",
+      "path": "L"
+     },
+     "check": {
+      "close": [
+       10.0,
+       1e-11
+      ]
+     }
+    },
+    {
+     "label": "S = 0.34: X0 = committed row of upper_cert_H.json",
+     "from": {
+      "json": "out/upper_S0.34.json",
+      "path": "X0"
+     },
+     "check": {
+      "equal": 99999989
+     }
+    },
+    {
+     "label": "S = 0.34: N = committed row of upper_cert_H.json",
+     "from": {
+      "json": "out/upper_S0.34.json",
+      "path": "N"
+     },
+     "check": {
+      "equal": 5762859
+     }
+    },
+    {
+     "label": "S = 0.34: kappa = committed row of upper_cert_H.json",
+     "from": {
+      "json": "out/upper_S0.34.json",
+      "path": "kappa"
+     },
+     "check": {
+      "equal": 6
+     }
+    },
+    {
+     "label": "S = 0.34: theta = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.34.json",
+      "path": "theta"
+     },
+     "check": {
+      "close": [
+       1.3899784974493086,
+       1.3899784974493085e-12
+      ]
+     }
+    },
+    {
+     "label": "S = 0.34: a_psi = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.34.json",
+      "path": "a_psi"
+     },
+     "check": {
+      "close": [
+       4.228252668032415,
+       4.228252668032414e-12
+      ]
+     }
+    },
+    {
+     "label": "S = 0.34: Aplus = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.34.json",
+      "path": "Aplus"
+     },
+     "check": {
+      "close": [
+       26.89181478075086,
+       2.689181478075086e-11
+      ]
+     }
+    },
+    {
+     "label": "S = 0.34: errP = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.34.json",
+      "path": "errP"
+     },
+     "check": {
+      "close": [
+       1.4010365982965167,
+       1.4010365982965168e-12
+      ]
+     }
+    },
+    {
+     "label": "S = 0.34: T0_tail = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.34.json",
+      "path": "T0_tail"
+     },
+     "check": {
+      "close": [
+       1.4010364864229874,
+       1.4010364864229875e-12
+      ]
+     }
+    },
+    {
+     "label": "S = 0.34: errD = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.34.json",
+      "path": "errD"
+     },
+     "check": {
+      "close": [
+       9.850729608476202e-07,
+       9.850729608476203e-19
+      ]
+     }
+    },
+    {
+     "label": "S = 0.34: M2 = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.34.json",
+      "path": "M2"
+     },
+     "check": {
+      "close": [
+       8007.37836373577,
+       8.00737836373577e-09
+      ]
+     }
+    },
+    {
+     "label": "S = 0.34: B0_head = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.34.json",
+      "path": "B0_head"
+     },
+     "check": {
+      "close": [
+       87.40840414688176,
+       8.740840414688176e-11
+      ]
+     }
+    },
+    {
+     "label": "S = 0.34: tol = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.34.json",
+      "path": "tol"
+     },
+     "check": {
+      "close": [
+       0.0002,
+       2e-16
+      ]
+     }
+    },
+    {
+     "label": "S = 0.34: tau = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.34.json",
+      "path": "tau"
+     },
+     "check": {
+      "close": [
+       -4.812948369068924,
+       4.812948369068924e-12
+      ]
+     }
+    },
+    {
+     "label": "S = 0.34: P_min_sampled = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.34.json",
+      "path": "P_min_sampled"
+     },
+     "check": {
+      "close": [
+       -4.812748369068929,
+       4.812748369068929e-12
+      ]
+     }
+    },
+    {
+     "label": "S = 0.34: t_at_min = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.34.json",
+      "path": "t_at_min"
+     },
+     "check": {
+      "close": [
+       3.8055419921875,
+       3.8055419921875e-12
+      ]
+     }
+    },
+    {
+     "label": "S = 0.34: P_lower_cert = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.34.json",
+      "path": "P_lower_cert"
+     },
+     "check": {
+      "close": [
+       -6.213983290751353,
+       6.2139832907513526e-12
+      ]
+     }
+    },
+    {
+     "label": "S = 0.34: points_explore = committed row of upper_cert_H.json",
+     "from": {
+      "json": "out/upper_S0.34.json",
+      "path": "points_explore"
+     },
+     "check": {
+      "equal": 557
+     }
+    },
+    {
+     "label": "S = 0.34: points_cert = committed row of upper_cert_H.json",
+     "from": {
+      "json": "out/upper_S0.34.json",
+      "path": "points_cert"
+     },
+     "check": {
+      "equal": 557
+     }
+    },
+    {
+     "label": "S = 0.34: intervals = committed row of upper_cert_H.json",
+     "from": {
+      "json": "out/upper_S0.34.json",
+      "path": "intervals"
+     },
+     "check": {
+      "equal": 556
+     }
+    },
+    {
+     "label": "S = 0.34: K_cert = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.34.json",
+      "path": "K_cert"
+     },
+     "check": {
+      "close": [
+       3.771247882232974,
+       3.771247882232974e-12
+      ]
+     }
+    },
+    {
+     "label": "S = 0.34: K_sampled_noerr = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.34.json",
+      "path": "K_sampled_noerr"
+     },
+     "check": {
+      "close": [
+       3.502456752281337,
+       3.502456752281337e-12
+      ]
+     }
+    },
+    {
+     "label": "S = 0.34: K_sampled_with_errP = committed row of upper_cert_H.json (rel 1e-12)",
+     "from": {
+      "json": "out/upper_S0.34.json",
+      "path": "K_sampled_with_errP"
+     },
+     "check": {
+      "close": [
+       3.7712098389568833,
+       3.7712098389568835e-12
+      ]
+     }
+    }
+   ],
+   "timeout": 14400,
+   "not_committed": [
+    "out/upper_S0.33.json",
+    "out/upper_S0.34.json"
+   ]
+  },
+  {
+   "id": "pilot_major_phases",
+   "what": "Phases at H, X = 10^8, in balls (pilot_major.py phases -> cache/ph_H.npz, not committed; read by cert_major.py K)",
+   "group": "slow",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/09_Middle_Finger_Theorem",
+   "run": [
+    "python",
+    "pilot_major.py",
+    "phases"
+   ],
+   "produces": [
+    "cache/ph_H.npz"
+   ],
+   "not_committed": [
+    "cache/ph_H.npz"
+   ]
+  },
+  {
+   "id": "K_cert_0.3359375",
+   "what": "K(S) certified upper bound on [H, H+10], S = 0.3359375 (cert_major.py K)",
+   "group": "slow",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/09_Middle_Finger_Theorem",
+   "run": [
+    "python",
+    "cert_major.py",
+    "K",
+    "0.3359375",
+    "7"
+   ],
+   "produces": [
+    "certificates/K_cert_0.3359375.json"
+   ],
+   "timeout": 14400
+  },
+  {
+   "id": "K_cert_0.33203125",
+   "what": "K(S) certified upper bound on [H, H+10], S = 0.33203125 (cert_major.py K)",
+   "group": "slow",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/09_Middle_Finger_Theorem",
+   "run": [
+    "python",
+    "cert_major.py",
+    "K",
+    "0.33203125",
+    "7"
+   ],
+   "produces": [
+    "certificates/K_cert_0.33203125.json"
+   ],
+   "timeout": 14400
+  },
+  {
+   "id": "K_cert_0.3203125",
+   "what": "K(S) certified upper bound on [H, H+10], S = 0.3203125 (cert_major.py K)",
+   "group": "slow",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/09_Middle_Finger_Theorem",
+   "run": [
+    "python",
+    "cert_major.py",
+    "K",
+    "0.3203125",
+    "7"
+   ],
+   "produces": [
+    "certificates/K_cert_0.3203125.json"
+   ],
+   "timeout": 14400
+  },
+  {
+   "id": "K_cert_0.3046875",
+   "what": "K(S) certified upper bound on [H, H+10], S = 0.3046875 (cert_major.py K)",
+   "group": "slow",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/09_Middle_Finger_Theorem",
+   "run": [
+    "python",
+    "cert_major.py",
+    "K",
+    "0.3046875",
+    "7"
+   ],
+   "produces": [
+    "certificates/K_cert_0.3046875.json"
+   ],
+   "timeout": 14400
+  },
+  {
+   "id": "K_cert_0.2890625",
+   "what": "K(S) certified upper bound on [H, H+10], S = 0.2890625 (cert_major.py K)",
+   "group": "slow",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/09_Middle_Finger_Theorem",
+   "run": [
+    "python",
+    "cert_major.py",
+    "K",
+    "0.2890625",
+    "7"
+   ],
+   "produces": [
+    "certificates/K_cert_0.2890625.json"
+   ],
+   "timeout": 14400
+  },
+  {
+   "id": "K_cert_0.26953125",
+   "what": "K(S) certified upper bound on [H, H+10], S = 0.26953125 (cert_major.py K)",
+   "group": "slow",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/09_Middle_Finger_Theorem",
+   "run": [
+    "python",
+    "cert_major.py",
+    "K",
+    "0.26953125",
+    "7"
+   ],
+   "produces": [
+    "certificates/K_cert_0.26953125.json"
+   ],
+   "timeout": 14400
+  },
+  {
+   "id": "K_cert_0.2421875",
+   "what": "K(S) certified upper bound on [H, H+10], S = 0.2421875 (cert_major.py K)",
+   "group": "slow",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/09_Middle_Finger_Theorem",
+   "run": [
+    "python",
+    "cert_major.py",
+    "K",
+    "0.2421875",
+    "7"
+   ],
+   "produces": [
+    "certificates/K_cert_0.2421875.json"
+   ],
+   "timeout": 14400
+  },
+  {
+   "id": "O_cert_0.3359375",
+   "what": "r(delta) and threshold, cell 2^-12, S = 0.3359375 (cert_major.py O; reads K_cert_0.3359375.json)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/09_Middle_Finger_Theorem",
+   "run": [
+    "python",
+    "cert_major.py",
+    "O",
+    "0.3359375",
+    "0.28,0.3,0.35,0.4,0.45,0.49",
+    "12"
+   ],
+   "produces": [
+    "certificates/O_cert_0.3359375_12.json"
+   ]
+  },
+  {
+   "id": "O_cert_0.33203125",
+   "what": "r(delta) and threshold, cell 2^-12, S = 0.33203125 (cert_major.py O; reads K_cert_0.33203125.json)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/09_Middle_Finger_Theorem",
+   "run": [
+    "python",
+    "cert_major.py",
+    "O",
+    "0.33203125",
+    "0.28,0.3,0.35,0.4,0.45,0.49",
+    "12"
+   ],
+   "produces": [
+    "certificates/O_cert_0.33203125_12.json"
+   ]
+  },
+  {
+   "id": "O_cert_0.3203125",
+   "what": "r(delta) and threshold, cell 2^-12, S = 0.3203125 (cert_major.py O; reads K_cert_0.3203125.json)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/09_Middle_Finger_Theorem",
+   "run": [
+    "python",
+    "cert_major.py",
+    "O",
+    "0.3203125",
+    "0.28,0.3,0.35,0.4,0.45,0.49",
+    "12"
+   ],
+   "produces": [
+    "certificates/O_cert_0.3203125_12.json"
+   ]
+  },
+  {
+   "id": "O_cert_0.3046875",
+   "what": "r(delta) and threshold, cell 2^-12, S = 0.3046875 (cert_major.py O; reads K_cert_0.3046875.json)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/09_Middle_Finger_Theorem",
+   "run": [
+    "python",
+    "cert_major.py",
+    "O",
+    "0.3046875",
+    "0.28,0.3,0.35,0.4,0.45,0.49",
+    "12"
+   ],
+   "produces": [
+    "certificates/O_cert_0.3046875_12.json"
+   ]
+  },
+  {
+   "id": "O_cert_0.2890625",
+   "what": "r(delta) and threshold, cell 2^-12, S = 0.2890625 (cert_major.py O; reads K_cert_0.2890625.json)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/09_Middle_Finger_Theorem",
+   "run": [
+    "python",
+    "cert_major.py",
+    "O",
+    "0.2890625",
+    "0.28,0.3,0.35,0.4,0.45,0.49",
+    "12"
+   ],
+   "produces": [
+    "certificates/O_cert_0.2890625_12.json"
+   ]
+  },
+  {
+   "id": "O_cert_0.26953125",
+   "what": "r(delta) and threshold, cell 2^-12, S = 0.26953125 (cert_major.py O; reads K_cert_0.26953125.json)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/09_Middle_Finger_Theorem",
+   "run": [
+    "python",
+    "cert_major.py",
+    "O",
+    "0.26953125",
+    "0.28,0.3,0.35,0.4,0.45,0.49",
+    "12"
+   ],
+   "produces": [
+    "certificates/O_cert_0.26953125_12.json"
+   ]
+  },
+  {
+   "id": "O_cert_0.2421875",
+   "what": "r(delta) and threshold, cell 2^-12, S = 0.2421875 (cert_major.py O; reads K_cert_0.2421875.json)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/09_Middle_Finger_Theorem",
+   "run": [
+    "python",
+    "cert_major.py",
+    "O",
+    "0.2421875",
+    "0.28,0.3,0.35,0.4,0.45,0.49",
+    "12"
+   ],
+   "produces": [
+    "certificates/O_cert_0.2421875_12.json"
+   ]
+  },
+  {
+   "id": "dh_balls",
+   "what": "Davenport-Heilbronn in balls, primes side (dh_balls.py)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/71_Presence/02_Observation_7_1_a",
+   "run": [
+    "python",
+    "dh_balls.py"
+   ],
+   "produces": [
+    "dh_balls.json"
+   ]
+  },
+  {
+   "id": "idea12",
+   "what": "Nested dissection on the band of 3 (idea12.py -> idea12.json)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/74_Band_squares/06_What_fixes_the_margin",
+   "run": [
+    "python",
+    "idea12.py"
+   ],
+   "produces": [
+    "idea12.json"
+   ],
+   "tol": 1e-06,
+   "tol_abs": 1e-12
+  },
+  {
+   "id": "b_steplemma",
+   "what": "Step lemma, normalised model (b_steplemma.py -> results_B.json)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/25_Towards_the_invariant",
+   "run": [
+    "python",
+    "b_steplemma.py"
+   ],
+   "produces": [
+    "results_B.json"
+   ],
+   "tol": 1e-06,
+   "admitted": [
+    {
+     "path_regex": "/adversary",
+     "rel": 1.0,
+     "reason": "adversary searched by scipy.optimize.minimize (fixed start, rng 7): the trajectory depends on the scipy and BLAS versions; these values are not cited by the paper"
+    },
+    {
+     "path_regex": "lam_full",
+     "rel": 1.0,
+     "reason": "smallest eigenvalue of the whole matrix when it is ~1e-15 to 1e-9: rounding noise, same sign in both computations (a change of sign would not be admitted)"
+    },
+    {
+     "path_regex": "lam_full(_min)?$",
+     "abs": 1e-14,
+     "reason": "eigenvalue zero at double precision (|lambda| < 1e-14 in both computations): its sign has no meaning; the paper cites none of these cases"
+    }
+   ]
+  },
+  {
+   "id": "invariant_zeros_100",
+   "what": "Gram midpoints and zeros (mpmath) of the stretch at height 100 (zeros.py 100 -> zeros/100.json, not committed; read by c_double.py)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/25_Towards_the_invariant",
+   "run": [
+    "python",
+    "zeros.py",
+    "100"
+   ],
+   "produces": [
+    "zeros/100.json"
+   ],
+   "not_committed": [
+    "zeros/100.json"
+   ]
+  },
+  {
+   "id": "invariant_zeros_300",
+   "what": "Gram midpoints and zeros (mpmath) of the stretch at height 300 (zeros.py 300 -> zeros/300.json, not committed; read by c_double.py)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/25_Towards_the_invariant",
+   "run": [
+    "python",
+    "zeros.py",
+    "300"
+   ],
+   "produces": [
+    "zeros/300.json"
+   ],
+   "not_committed": [
+    "zeros/300.json"
+   ]
+  },
+  {
+   "id": "invariant_zeros_1000",
+   "what": "Gram midpoints and zeros (mpmath) of the stretch at height 1000 (zeros.py 1000 -> zeros/1000.json, not committed; read by c_double.py)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/25_Towards_the_invariant",
+   "run": [
+    "python",
+    "zeros.py",
+    "1000"
+   ],
+   "produces": [
+    "zeros/1000.json"
+   ],
+   "not_committed": [
+    "zeros/1000.json"
+   ]
+  },
+  {
+   "id": "invariant_zeros_3000",
+   "what": "Gram midpoints and zeros (mpmath) of the stretch at height 3000 (zeros.py 3000 -> zeros/3000.json, not committed; read by c_double.py)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/25_Towards_the_invariant",
+   "run": [
+    "python",
+    "zeros.py",
+    "3000"
+   ],
+   "produces": [
+    "zeros/3000.json"
+   ],
+   "not_committed": [
+    "zeros/3000.json"
+   ]
+  },
+  {
+   "id": "invariant_zeros_10000",
+   "what": "Gram midpoints and zeros (mpmath) of the stretch at height 10000 (zeros.py 10000 -> zeros/10000.json, not committed; read by c_double.py)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/25_Towards_the_invariant",
+   "run": [
+    "python",
+    "zeros.py",
+    "10000"
+   ],
+   "produces": [
+    "zeros/10000.json"
+   ],
+   "not_committed": [
+    "zeros/10000.json"
+   ]
+  },
+  {
+   "id": "c_double",
+   "what": "Double Cauchy test of the interface (c_double.py -> results_C.json; reads zeros/T.json)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/25_Towards_the_invariant",
+   "run": [
+    "python",
+    "c_double.py"
+   ],
+   "produces": [
+    "results_C.json"
+   ],
+   "tol": 1e-06,
+   "tol_abs": 1e-12
+  },
+  {
+   "id": "riccati",
+   "what": "The interface as a Riccati map on the band of 3: two starts fifty times apart (riccati.py; Observation 7.4.c)",
+   "group": "fast",
+   "cwd": "check/7_The_E_cycle/74_Band_squares/04_Observation_7_4_b",
+   "run": [
+    "python",
+    "riccati.py"
+   ],
+   "expected": [
+    {
+     "label": "T = 1000: the two runs agree to 1e-6 after 6 wheels",
+     "from": {
+      "stdout_regex": "^T 1000 n \\d+ .*after (\\d+) wheels"
+     },
+     "check": {
+      "equal": "6"
+     }
+    },
+    {
+     "label": "T = 5000: the two runs agree to 1e-6 after 6 wheels",
+     "from": {
+      "stdout_regex": "^T 5000 n \\d+ .*after (\\d+) wheels"
+     },
+     "check": {
+      "equal": "6"
+     }
+    },
+    {
+     "label": "T = 100: the two runs agree to 1e-6 after 7 wheels",
+     "from": {
+      "stdout_regex": "^T 100 n \\d+ .*after (\\d+) wheels"
+     },
+     "check": {
+      "equal": "7"
+     }
+    },
+    {
+     "label": "T = 464: the two runs agree to 1e-6 after 6 wheels",
+     "from": {
+      "stdout_regex": "^T 464 n \\d+ .*after (\\d+) wheels"
+     },
+     "check": {
+      "equal": "6"
+     }
+    },
+    {
+     "label": "T = 2154: the two runs agree to 1e-6 after 7 wheels",
+     "from": {
+      "stdout_regex": "^T 2154 n \\d+ .*after (\\d+) wheels"
+     },
+     "check": {
+      "equal": "7"
+     }
+    },
+    {
+     "label": "T = 10000: the two runs agree to 1e-6 after 6 wheels",
+     "from": {
+      "stdout_regex": "^T 10000 n \\d+ .*after (\\d+) wheels"
+     },
+     "check": {
+      "equal": "6"
+     }
+    }
+   ]
+  },
+  {
+   "id": "band_squares_rt_long",
+   "what": "Long stretch certified in triples, T = 1000, 360 wheels (long.py)",
+   "group": "slow",
+   "cwd": "check/7_The_E_cycle/74_Band_squares/04_Observation_7_4_b",
+   "run": [
+    "python",
+    "long.py"
+   ],
+   "produces": [
+    "results/triples_rt_T1000_N360.json"
+   ],
+   "tol": 1e-06,
+   "admitted": [
+    {
+     "path_regex": "/blocks",
+     "rel": null,
+     "reason": "block decomposition returned by an SDP solver (clarabel): it is not unique and changes at the 3rd digit; the script rechecks it in balls (blocks_pd), which is the certificate"
+    },
+    {
+     "path_regex": "/(tau|certified_lower|rowsum)$",
+     "rel": 1e-05,
+     "reason": "tau and certified lower bound drawn from these blocks: relative gap ~1e-7"
+    }
+   ],
+   "expected": [
+    {
+     "label": "blocks positive definite (certified)",
+     "from": {
+      "json": "results/triples_rt_T1000_N360.json",
+      "path": "blocks_pd"
+     },
+     "check": {
+      "equal": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "band_squares_rt_long_5000",
+   "what": "Long stretch in triples, T = 5000, 360 wheels, squares of 3, same family and same width rule as the 120-wheel stretch at T = 5000 (long.py 5000 360): the blocks are positive definite but the row bound does not conclude (certified lower bound negative)",
+   "group": "slow",
+   "cwd": "check/7_The_E_cycle/74_Band_squares/04_Observation_7_4_b",
+   "run": [
+    "python",
+    "long.py",
+    "5000",
+    "360"
+   ],
+   "produces": [
+    "results/triples_rt_T5000_N360.json"
+   ],
+   "tol": 1e-06,
+   "timeout": 43200,
+   "admitted": [
+    {
+     "path_regex": "/blocks",
+     "rel": null,
+     "reason": "block decomposition returned by an SDP solver (clarabel): it is not unique and changes at the 3rd digit; the script rechecks it in balls (blocks_pd), which is the certificate"
+    },
+    {
+     "path_regex": "/(tau|certified_lower|rowsum)$",
+     "rel": 1e-05,
+     "reason": "tau and certified lower bound drawn from these blocks: relative gap ~1e-7"
+    }
+   ],
+   "expected": [
+    {
+     "label": "blocks positive definite (certified)",
+     "from": {
+      "json": "results/triples_rt_T5000_N360.json",
+      "path": "blocks_pd"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "tau of the squares of 3",
+     "from": {
+      "json": "results/triples_rt_T5000_N360.json",
+      "path": "tau"
+     },
+     "check": {
+      "close": [
+       0.0035413591777683226,
+       1e-08
+      ]
+     }
+    },
+    {
+     "label": "row bound beyond the squares of 3",
+     "from": {
+      "json": "results/triples_rt_T5000_N360.json",
+      "path": "rowsum"
+     },
+     "check": {
+      "close": [
+       0.004564943501028945,
+       1e-08
+      ]
+     }
+    },
+    {
+     "label": "lower bound at q = 3: negative, the row bound does not conclude",
+     "from": {
+      "json": "results/triples_rt_T5000_N360.json",
+      "path": "certified_lower"
+     },
+     "check": {
+      "close": [
+       -0.0010235843232606224,
+       1e-08
+      ]
+     }
+    },
+    {
+     "label": "width S = 0.55 * 2 pi / log(T / 2 pi) at T = 5000",
+     "from": {
+      "json": "results/triples_rt_T5000_N360.json",
+      "path": "S"
+     },
+     "check": {
+      "close": [
+       0.5173810992431814,
+       1e-12
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "band_squares_rt_long_5000_k4",
+   "what": "Same stretch, T = 5000, 360 wheels, squares of 4 (long.py 5000 360 4): certified lower bound positive",
+   "group": "slow",
+   "cwd": "check/7_The_E_cycle/74_Band_squares/04_Observation_7_4_b",
+   "run": [
+    "python",
+    "long.py",
+    "5000",
+    "360",
+    "4"
+   ],
+   "produces": [
+    "results/triples_rt_T5000_N360_k4.json"
+   ],
+   "tol": 1e-06,
+   "timeout": 43200,
+   "admitted": [
+    {
+     "path_regex": "/blocks",
+     "rel": null,
+     "reason": "block decomposition returned by an SDP solver (clarabel): it is not unique and changes at the 3rd digit; the script rechecks it in balls (blocks_pd), which is the certificate"
+    },
+    {
+     "path_regex": "/(tau|certified_lower|rowsum)$",
+     "rel": 1e-05,
+     "reason": "tau and certified lower bound drawn from these blocks: relative gap ~1e-7"
+    }
+   ],
+   "expected": [
+    {
+     "label": "blocks positive definite (certified)",
+     "from": {
+      "json": "results/triples_rt_T5000_N360_k4.json",
+      "path": "blocks_pd"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "certified lower bound at q = 4",
+     "from": {
+      "json": "results/triples_rt_T5000_N360_k4.json",
+      "path": "certified_lower"
+     },
+     "check": {
+      "close": [
+       0.003205989098309593,
+       1e-08
+      ]
+     }
+    },
+    {
+     "label": "certified lower bound > 0",
+     "from": {
+      "json": "results/triples_rt_T5000_N360_k4.json",
+      "path": "certified_lower"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "width S = 0.55 * 2 pi / log(T / 2 pi) at T = 5000",
+     "from": {
+      "json": "results/triples_rt_T5000_N360_k4.json",
+      "path": "S"
+     },
+     "check": {
+      "close": [
+       0.5173810992431814,
+       1e-12
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "gram_regen_long1000",
+   "what": "Regeneration of the Lean instance of the stretch of 360 wheels at t = 1000 (blocks on 3 wheels) from the published triples (export_long.py, proto_long.py, gen_long_lean.py): byte-identical to the module T12_27_BandStretch360T1000 of proof/",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/74_Band_squares/04_Observation_7_4_b",
+   "run": [
+    "python",
+    "-c",
+    "import subprocess, sys; py = [sys.executable, '-I', '-X', 'utf8']; [subprocess.run(py + a, check=True) for a in (['export_long.py', 'results/triples_rt_T1000_N360.json'], ['proto_long.py', 'results/export_long_T1000_N360.json', '3'], ['gen_long_lean.py', 'T1000_N360', 'T12_27_BandStretch360T1000.lean'])]"
+   ],
+   "produces": [
+    "T12_27_BandStretch360T1000.lean"
+   ],
+   "same_as": [
+    {
+     "produced": "T12_27_BandStretch360T1000.lean",
+     "committed": "proof/Proof/7_The_E_cycle/74_Band_squares/T12_27_BandStretch360T1000.lean"
+    }
+   ],
+   "timeout": 3600,
+   "not_committed": [
+    "T12_27_BandStretch360T1000.lean"
+   ]
+  },
+  {
+   "id": "gram_regen_long5000",
+   "what": "Regeneration of the Lean instance of the stretch of 360 wheels at t = 5000 (blocks on 4 wheels) from the published triples (export_long.py, proto_long.py, gen_long_lean.py): byte-identical to the module T12_28_BandStretch360T5000 of proof/",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/74_Band_squares/04_Observation_7_4_b",
+   "run": [
+    "python",
+    "-c",
+    "import subprocess, sys; py = [sys.executable, '-I', '-X', 'utf8']; [subprocess.run(py + a, check=True) for a in (['export_long.py', 'results/triples_rt_T5000_N360_k4.json'], ['proto_long.py', 'results/export_long_T5000_N360.json', '4'], ['gen_long_lean.py', 'T5000_N360', 'T12_28_BandStretch360T5000.lean'])]"
+   ],
+   "produces": [
+    "T12_28_BandStretch360T5000.lean",
+    "results/export_long_T5000_N360.json"
+   ],
+   "same_as": [
+    {
+     "produced": "T12_28_BandStretch360T5000.lean",
+     "committed": "proof/Proof/7_The_E_cycle/74_Band_squares/T12_28_BandStretch360T5000.lean"
+    }
+   ],
+   "timeout": 3600,
+   "not_committed": [
+    "T12_28_BandStretch360T5000.lean"
+   ]
+  },
+  {
+   "id": "band_squares_rt_windows",
+   "what": "Squares of three, windows (cert_triples.py windows)",
+   "group": "slow",
+   "cwd": "check/7_The_E_cycle/74_Band_squares/04_Observation_7_4_b",
+   "run": [
+    "python",
+    "cert_triples.py",
+    "windows"
+   ],
+   "produces": [
+    "results/cert_triples_rt_windows.json"
+   ],
+   "tol": 1e-06,
+   "admitted": [
+    {
+     "path_regex": "/rows\\[\\d+\\]/(?!ok|pd|certified$)",
+     "rel": 0.0001,
+     "reason": "output of an SDP solver: lower bounds in double rounded differently; the decision (sign) is read separately"
+    }
+   ],
+   "timeout": 10800
+  },
+  {
+   "id": "band_squares_rt_stretches",
+   "what": "Squares of three, stretches (cert_triples.py stretches)",
+   "group": "slow",
+   "cwd": "check/7_The_E_cycle/74_Band_squares/04_Observation_7_4_b",
+   "run": [
+    "python",
+    "cert_triples.py",
+    "stretches"
+   ],
+   "produces": [
+    "results/cert_triples_rt_stretches.json"
+   ],
+   "tol": 1e-06,
+   "admitted": [
+    {
+     "path_regex": "/rows\\[\\d+\\]/(?!ok|pd|certified$)",
+     "rel": 0.0001,
+     "reason": "output of an SDP solver: lower bounds in double rounded differently; the decision (sign) is read separately"
+    }
+   ],
+   "timeout": 10800
+  },
+  {
+   "id": "band",
+   "what": "Best squares on a band, 24 wheels (band.py -> band.json; Figure 34)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/74_Band_squares/04_Observation_7_4_b",
+   "run": [
+    "python",
+    "band.py"
+   ],
+   "produces": [
+    "results/band.json"
+   ],
+   "tol": 0.0001,
+   "tol_abs": 1e-08
+  },
+  {
+   "id": "band_high",
+   "what": "Triples higher up, zeros side (high.py -> high.json; Figure 34)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/74_Band_squares/04_Observation_7_4_b",
+   "run": [
+    "python",
+    "high.py"
+   ],
+   "produces": [
+    "results/high.json"
+   ],
+   "tol": 0.001,
+   "tol_abs": 1e-08,
+   "admitted": [
+    {
+     "path_regex": "/(pairs|triples|quads|lam)$",
+     "rel": 0.01,
+     "reason": "output of an SDP solver (clarabel) or a double-precision eigenvalue: only the signs matter, checked by the expected entries"
+    }
+   ],
+   "expected": [
+    {
+     "label": "point 0: q = 2 negative",
+     "from": {
+      "json": "results/high.json",
+      "path": "0/pairs"
+     },
+     "check": {
+      "prefix": "-"
+     }
+    },
+    {
+     "label": "point 0: q = 3 positive",
+     "from": {
+      "json": "results/high.json",
+      "path": "0/triples"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "point 1: q = 2 negative",
+     "from": {
+      "json": "results/high.json",
+      "path": "1/pairs"
+     },
+     "check": {
+      "prefix": "-"
+     }
+    },
+    {
+     "label": "point 1: q = 3 positive",
+     "from": {
+      "json": "results/high.json",
+      "path": "1/triples"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "point 2: q = 2 negative",
+     "from": {
+      "json": "results/high.json",
+      "path": "2/pairs"
+     },
+     "check": {
+      "prefix": "-"
+     }
+    },
+    {
+     "label": "point 2: q = 3 positive",
+     "from": {
+      "json": "results/high.json",
+      "path": "2/triples"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "point 3: q = 2 negative",
+     "from": {
+      "json": "results/high.json",
+      "path": "3/pairs"
+     },
+     "check": {
+      "prefix": "-"
+     }
+    },
+    {
+     "label": "point 3: q = 3 positive",
+     "from": {
+      "json": "results/high.json",
+      "path": "3/triples"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "point 4: q = 2 negative",
+     "from": {
+      "json": "results/high.json",
+      "path": "4/pairs"
+     },
+     "check": {
+      "prefix": "-"
+     }
+    },
+    {
+     "label": "point 4: q = 3 positive",
+     "from": {
+      "json": "results/high.json",
+      "path": "4/triples"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "5 points (the last one is present; the count itself is checked by the file comparison)",
+     "from": {
+      "json": "results/high.json",
+      "path": "4/zeros"
+     },
+     "check": {
+      "positive": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "band_high2",
+   "what": "Triples higher up, zeros side (high2.py -> high2.json; Figure 34)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/74_Band_squares/04_Observation_7_4_b",
+   "run": [
+    "python",
+    "high2.py"
+   ],
+   "produces": [
+    "results/high2.json"
+   ],
+   "tol": 0.001,
+   "tol_abs": 1e-08,
+   "admitted": [
+    {
+     "path_regex": "/(pairs|triples|quads|lam)$",
+     "rel": 0.01,
+     "reason": "output of an SDP solver (clarabel) or a double-precision eigenvalue: only the signs matter, checked by the expected entries"
+    }
+   ],
+   "expected": [
+    {
+     "label": "point 0: q = 2 negative",
+     "from": {
+      "json": "results/high2.json",
+      "path": "0/pairs"
+     },
+     "check": {
+      "prefix": "-"
+     }
+    },
+    {
+     "label": "point 0: q = 3 positive",
+     "from": {
+      "json": "results/high2.json",
+      "path": "0/triples"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "point 1: q = 2 negative",
+     "from": {
+      "json": "results/high2.json",
+      "path": "1/pairs"
+     },
+     "check": {
+      "prefix": "-"
+     }
+    },
+    {
+     "label": "point 1: q = 3 positive",
+     "from": {
+      "json": "results/high2.json",
+      "path": "1/triples"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "point 2: q = 2 negative",
+     "from": {
+      "json": "results/high2.json",
+      "path": "2/pairs"
+     },
+     "check": {
+      "prefix": "-"
+     }
+    },
+    {
+     "label": "point 2: q = 3 positive",
+     "from": {
+      "json": "results/high2.json",
+      "path": "2/triples"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "point 3: q = 2 negative",
+     "from": {
+      "json": "results/high2.json",
+      "path": "3/pairs"
+     },
+     "check": {
+      "prefix": "-"
+     }
+    },
+    {
+     "label": "point 3: q = 3 positive",
+     "from": {
+      "json": "results/high2.json",
+      "path": "3/triples"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "point 4: q = 2 negative",
+     "from": {
+      "json": "results/high2.json",
+      "path": "4/pairs"
+     },
+     "check": {
+      "prefix": "-"
+     }
+    },
+    {
+     "label": "point 4: q = 3 positive",
+     "from": {
+      "json": "results/high2.json",
+      "path": "4/triples"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "point 5: q = 2 negative",
+     "from": {
+      "json": "results/high2.json",
+      "path": "5/pairs"
+     },
+     "check": {
+      "prefix": "-"
+     }
+    },
+    {
+     "label": "point 5: q = 3 positive",
+     "from": {
+      "json": "results/high2.json",
+      "path": "5/triples"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "point 6: q = 2 negative",
+     "from": {
+      "json": "results/high2.json",
+      "path": "6/pairs"
+     },
+     "check": {
+      "prefix": "-"
+     }
+    },
+    {
+     "label": "point 6: q = 3 positive",
+     "from": {
+      "json": "results/high2.json",
+      "path": "6/triples"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "point 7: q = 2 negative",
+     "from": {
+      "json": "results/high2.json",
+      "path": "7/pairs"
+     },
+     "check": {
+      "prefix": "-"
+     }
+    },
+    {
+     "label": "point 7: q = 3 positive",
+     "from": {
+      "json": "results/high2.json",
+      "path": "7/triples"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "point 8: q = 2 negative",
+     "from": {
+      "json": "results/high2.json",
+      "path": "8/pairs"
+     },
+     "check": {
+      "prefix": "-"
+     }
+    },
+    {
+     "label": "point 8: q = 3 positive",
+     "from": {
+      "json": "results/high2.json",
+      "path": "8/triples"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "point 9: q = 2 negative",
+     "from": {
+      "json": "results/high2.json",
+      "path": "9/pairs"
+     },
+     "check": {
+      "prefix": "-"
+     }
+    },
+    {
+     "label": "point 9: q = 3 positive",
+     "from": {
+      "json": "results/high2.json",
+      "path": "9/triples"
+     },
+     "check": {
+      "positive": true
+     }
+    },
+    {
+     "label": "10 points (the last one is present; the count itself is checked by the file comparison)",
+     "from": {
+      "json": "results/high2.json",
+      "path": "9/zeros"
+     },
+     "check": {
+      "positive": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "imposed_request",
+   "what": "Imposed request: replay of the receipt (verify.py)",
+   "group": "fast",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/14_An_arithmetic_request_for_the_Hand",
+   "run": [
+    "python",
+    "verify.py"
+   ],
+   "compare_stdout_with": "check/7_The_E_cycle/72_Alicias_Hand/14_An_arithmetic_request_for_the_Hand/results/receipt.json"
+  },
+  {
+   "id": "cohomology_transmission",
+   "what": "Tate cohomology of the transmission on finite involutions (cohomology_transmission_check.py)",
+   "group": "fast",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/14_An_arithmetic_request_for_the_Hand",
+   "run": [
+    "python",
+    "cohomology_transmission_check.py"
+   ],
+   "expected": [
+    {
+     "label": "120 involutions",
+     "from": {
+      "stdout_regex": "\"involutions\": (\\d+)"
+     },
+     "check": {
+      "equal": "120"
+     }
+    },
+    {
+     "label": "10222 stable extensions",
+     "from": {
+      "stdout_regex": "\"stable_extensions\": (\\d+)"
+     },
+     "check": {
+      "equal": "10222"
+     }
+    },
+    {
+     "label": "6123 maximal increments",
+     "from": {
+      "stdout_regex": "\"maximal_increments\": (\\d+)"
+     },
+     "check": {
+      "equal": "6123"
+     }
+    },
+    {
+     "label": "4099 negative extensions",
+     "from": {
+      "stdout_regex": "\"negative_extensions\": (\\d+)"
+     },
+     "check": {
+      "equal": "4099"
+     }
+    }
+   ]
+  },
+  {
+   "id": "replay_cell_13_23",
+   "what": "Double cell [13,23]: count 2, certified discriminant 32.894 <= Delta_C <= 61.976, hence K >= 16.447 (cohomology_transmission_check.py --zeta-double; inventory: ../../../9_Conclusion/90_Theorem_of_Topimatics/02_The_converse/06_Relay_and_moments/replay_inventory/cell13_23.json)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/14_An_arithmetic_request_for_the_Hand",
+   "run": [
+    "python",
+    "cohomology_transmission_check.py",
+    "--zeta-double"
+   ],
+   "expected": [
+    {
+     "label": "Delta_C low",
+     "from": {
+      "stdout_regex": "\"discriminant\": \\[\\s*(-?\\d+)"
+     },
+     "check": {
+      "equal": "32894"
+     }
+    },
+    {
+     "label": "Delta_C high",
+     "from": {
+      "stdout_regex": "\"discriminant\": \\[\\s*-?\\d+,\\s*(-?\\d+)"
+     },
+     "check": {
+      "equal": "61976"
+     }
+    }
+   ],
+   "compare_stdout_json_with": "check/9_Conclusion/90_Theorem_of_Topimatics/02_The_converse/06_Relay_and_moments/replay_inventory/cell13_23.json#output"
+  },
+  {
+   "id": "replay_disk_2533_25",
+   "what": "Non-symmetric disc 9/16 + (2533/25)i, radius 1/8: count in [692,1308]/1000 (--zeta-disk)",
+   "group": "fast",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/14_An_arithmetic_request_for_the_Hand",
+   "run": [
+    "python",
+    "cohomology_transmission_check.py",
+    "--zeta-disk",
+    "9/16",
+    "2533/25",
+    "1/8"
+   ],
+   "expected": [
+    {
+     "label": "count low",
+     "from": {
+      "stdout_regex": "\"count_interval\": \\[\\s*(-?\\d+)"
+     },
+     "check": {
+      "equal": "692"
+     }
+    },
+    {
+     "label": "count high",
+     "from": {
+      "stdout_regex": "\"count_interval\": \\[\\s*-?\\d+,\\s*(-?\\d+)"
+     },
+     "check": {
+      "equal": "1308"
+     }
+    }
+   ],
+   "compare_stdout_json_with": "check/9_Conclusion/90_Theorem_of_Topimatics/02_The_converse/06_Relay_and_moments/replay_inventory/disk_2533_25.json#output"
+  },
+  {
+   "id": "replay_disk_101_82",
+   "what": "Stable disc 1/2 + 101.82i, radius 3/4: one occurrence, fixed by the mirror (--zeta-disk)",
+   "group": "fast",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/14_An_arithmetic_request_for_the_Hand",
+   "run": [
+    "python",
+    "cohomology_transmission_check.py",
+    "--zeta-disk",
+    "1/2",
+    "5091/50",
+    "3/4"
+   ],
+   "expected": [
+    {
+     "label": "zero count",
+     "from": {
+      "stdout_regex": "\"zero_count\": (\\d+)"
+     },
+     "check": {
+      "equal": "1"
+     }
+    },
+    {
+     "label": "mirror stable",
+     "from": {
+      "stdout_regex": "\"mirror_stable\": (\\w+)"
+     },
+     "check": {
+      "equal": "true"
+     }
+    },
+    {
+     "label": "fixed lower bound",
+     "from": {
+      "stdout_regex": "\"fixed_lower_bound\": (\\d+)"
+     },
+     "check": {
+      "equal": "1"
+     }
+    }
+   ],
+   "compare_stdout_json_with": "check/9_Conclusion/90_Theorem_of_Topimatics/02_The_converse/06_Relay_and_moments/replay_inventory/disk_101_82.json#output"
+  },
+  {
+   "id": "replay_signed_midpoint_99_105",
+   "what": "Double cell [99,105]: midpoint 102 + [1602,2672]/4096, signed reading [1222,1993]/1024 (--signed-midpoint-103)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/14_An_arithmetic_request_for_the_Hand",
+   "run": [
+    "python",
+    "cohomology_transmission_check.py",
+    "--signed-midpoint-103"
+   ],
+   "expected": [
+    {
+     "label": "midpoint low",
+     "from": {
+      "stdout_regex": "\"midpoint_offsets_4096\": \\[\\s*(-?\\d+)"
+     },
+     "check": {
+      "equal": "1602"
+     }
+    },
+    {
+     "label": "midpoint high",
+     "from": {
+      "stdout_regex": "\"midpoint_offsets_4096\": \\[\\s*-?\\d+,\\s*(-?\\d+)"
+     },
+     "check": {
+      "equal": "2672"
+     }
+    },
+    {
+     "label": "reading low",
+     "from": {
+      "stdout_regex": "\"weighted_real_1024\": \\[\\s*(-?\\d+)"
+     },
+     "check": {
+      "equal": "1222"
+     }
+    },
+    {
+     "label": "reading high",
+     "from": {
+      "stdout_regex": "\"weighted_real_1024\": \\[\\s*-?\\d+,\\s*(-?\\d+)"
+     },
+     "check": {
+      "equal": "1993"
+     }
+    }
+   ],
+   "compare_stdout_json_with": "check/9_Conclusion/90_Theorem_of_Topimatics/02_The_converse/06_Relay_and_moments/replay_inventory/sign99_105.json#output"
+  },
+  {
+   "id": "replay_cut_103",
+   "what": "Cut at 103 on [99,105]: one occurrence on each side (--zeta-cut 99 103 105)",
+   "group": "fast",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/14_An_arithmetic_request_for_the_Hand",
+   "run": [
+    "python",
+    "cohomology_transmission_check.py",
+    "--zeta-cut",
+    "99",
+    "103",
+    "105"
+   ],
+   "expected": [
+    {
+     "label": "passed",
+     "from": {
+      "stdout_regex": "\"passed\": (\\w+)"
+     },
+     "check": {
+      "equal": "true"
+     }
+    }
+   ],
+   "compare_stdout_json_with": "check/9_Conclusion/90_Theorem_of_Topimatics/02_The_converse/06_Relay_and_moments/replay_inventory/cut103.json#output"
+  },
+  {
+   "id": "replay_cut_6_22",
+   "what": "Height cut searched on [6,22]: 14 then 18 (--zeta-search 6 22)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/14_An_arithmetic_request_for_the_Hand",
+   "run": [
+    "python",
+    "cohomology_transmission_check.py",
+    "--zeta-search",
+    "6",
+    "22"
+   ],
+   "expected": [
+    {
+     "label": "status",
+     "from": {
+      "stdout_regex": "\"status\": \"(\\w+)\""
+     },
+     "check": {
+      "equal": "split"
+     }
+    },
+    {
+     "label": "passed",
+     "from": {
+      "stdout_regex": "\"passed\": (\\w+)"
+     },
+     "check": {
+      "equal": "true"
+     }
+    }
+   ],
+   "compare_stdout_json_with": "check/9_Conclusion/90_Theorem_of_Topimatics/02_The_converse/06_Relay_and_moments/replay_inventory/cut6_22.json#output"
+  },
+  {
+   "id": "replay_cut_54_60",
+   "what": "Cut at 173/3 on [54,60]: counting integrals [770,1230] and [803,1197] (--zeta-cut 54 173/3 60)",
+   "group": "fast",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/14_An_arithmetic_request_for_the_Hand",
+   "run": [
+    "python",
+    "cohomology_transmission_check.py",
+    "--zeta-cut",
+    "54",
+    "173/3",
+    "60"
+   ],
+   "expected": [
+    {
+     "label": "lower side low",
+     "from": {
+      "stdout_regex": "\"count_interval\": \\[\\s*(-?\\d+)"
+     },
+     "check": {
+      "equal": "770"
+     }
+    },
+    {
+     "label": "lower side high",
+     "from": {
+      "stdout_regex": "\"count_interval\": \\[\\s*-?\\d+,\\s*(-?\\d+)"
+     },
+     "check": {
+      "equal": "1230"
+     }
+    },
+    {
+     "label": "upper side",
+     "from": {
+      "stdout_regex": "\"count_interval\": \\[\\s*-?\\d+,\\s*-?\\d+\\s*\\][\\s\\S]*?\"count_interval\": \\[\\s*(\\d+)"
+     },
+     "check": {
+      "equal": "803"
+     }
+    },
+    {
+     "label": "passed",
+     "from": {
+      "stdout_regex": "\"passed\": (\\w+)"
+     },
+     "check": {
+      "equal": "true"
+     }
+    }
+   ],
+   "compare_stdout_json_with": "check/9_Conclusion/90_Theorem_of_Topimatics/02_The_converse/06_Relay_and_moments/replay_inventory/cut173_3.json#output"
+  },
+  {
+   "id": "replay_pivots_1024",
+   "what": "Sum of the mirror pivots on [99,105], 1024 subdivisions: [-6.521, 0] (--double-pivots)",
+   "group": "fast",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/14_An_arithmetic_request_for_the_Hand",
+   "run": [
+    "python",
+    "cohomology_transmission_check.py",
+    "--double-pivots",
+    "99",
+    "105",
+    "--pivot-pieces",
+    "1024"
+   ],
+   "expected": [
+    {
+     "label": "sum low",
+     "from": {
+      "stdout_regex": "\"mirror_pivot_sum\": \\[\\s*(-?\\d+)"
+     },
+     "check": {
+      "equal": "-6521"
+     }
+    },
+    {
+     "label": "sum high",
+     "from": {
+      "stdout_regex": "\"mirror_pivot_sum\": \\[\\s*-?\\d+,\\s*(-?\\d+)"
+     },
+     "check": {
+      "equal": "0"
+     }
+    }
+   ],
+   "compare_stdout_json_with": "check/9_Conclusion/90_Theorem_of_Topimatics/02_The_converse/06_Relay_and_moments/replay_inventory/pivot1024.json#output"
+  },
+  {
+   "id": "replay_pivots_4096",
+   "what": "Sum of the mirror pivots on [99,105], 4096 subdivisions: [0, 0] (--double-pivots)",
+   "group": "fast",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/14_An_arithmetic_request_for_the_Hand",
+   "run": [
+    "python",
+    "cohomology_transmission_check.py",
+    "--double-pivots",
+    "99",
+    "105",
+    "--pivot-pieces",
+    "4096"
+   ],
+   "expected": [
+    {
+     "label": "sum low",
+     "from": {
+      "stdout_regex": "\"mirror_pivot_sum\": \\[\\s*(-?\\d+)"
+     },
+     "check": {
+      "equal": "0"
+     }
+    },
+    {
+     "label": "sum high",
+     "from": {
+      "stdout_regex": "\"mirror_pivot_sum\": \\[\\s*-?\\d+,\\s*(-?\\d+)"
+     },
+     "check": {
+      "equal": "0"
+     }
+    }
+   ],
+   "compare_stdout_json_with": "check/9_Conclusion/90_Theorem_of_Topimatics/02_The_converse/06_Relay_and_moments/replay_inventory/pivot4096.json#output"
+  },
+  {
+   "id": "replay_schur_99_107",
+   "what": "Moments block [99,107], three occurrences: second Schur pivot [504,572]/1000 (--moment-block)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/14_An_arithmetic_request_for_the_Hand",
+   "run": [
+    "python",
+    "cohomology_transmission_check.py",
+    "--moment-block",
+    "99",
+    "107",
+    "3"
+   ],
+   "expected": [
+    {
+     "label": "second pivot low",
+     "from": {
+      "stdout_regex": "\"pivot_enclosures_1000\": \\[\\s*\\[\\s*-?\\d+,\\s*-?\\d+\\s*\\],\\s*\\[\\s*(\\d+)"
+     },
+     "check": {
+      "equal": "504"
+     }
+    },
+    {
+     "label": "second pivot high",
+     "from": {
+      "stdout_regex": "\"pivot_enclosures_1000\": \\[\\s*\\[\\s*-?\\d+,\\s*-?\\d+\\s*\\],\\s*\\[\\s*\\d+,\\s*(\\d+)"
+     },
+     "check": {
+      "equal": "572"
+     }
+    },
+    {
+     "label": "status",
+     "from": {
+      "stdout_regex": "\"status\": \"(\\w+)\""
+     },
+     "check": {
+      "equal": "positive_definite"
+     }
+    }
+   ],
+   "compare_stdout_json_with": "check/9_Conclusion/90_Theorem_of_Topimatics/02_The_converse/06_Relay_and_moments/replay_inventory/schur99_107.json#output"
+  },
+  {
+   "id": "replay_cubic_99_107",
+   "what": "Cubic on [99,107]: three real simple roots in w, heights 103 + 4w in (101.25;101.5), (103.5;104), (105.25;105.75) (--moment-block --newton-roots)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/14_An_arithmetic_request_for_the_Hand",
+   "run": [
+    "python",
+    "cohomology_transmission_check.py",
+    "--moment-block",
+    "99",
+    "107",
+    "3",
+    "--newton-roots"
+   ],
+   "expected": [
+    {
+     "label": "status",
+     "from": {
+      "stdout_regex": "\"status\": \"(\\w+)\""
+     },
+     "check": {
+      "equal": "all_real_simple"
+     }
+    },
+    {
+     "label": "first bracket",
+     "from": {
+      "stdout_regex": "\"real_brackets\": \\[\\s*\\[\\s*\"([^\"]+)\""
+     },
+     "check": {
+      "equal": "-7/16"
+     }
+    },
+    {
+     "label": "last bracket",
+     "from": {
+      "stdout_regex": "\"(11/16)\"\\s*\\]\\s*\\]"
+     },
+     "check": {
+      "equal": "11/16"
+     }
+    }
+   ],
+   "compare_stdout_json_with": "check/9_Conclusion/90_Theorem_of_Topimatics/02_The_converse/06_Relay_and_moments/replay_inventory/cubic99_107.json#output"
+  },
+  {
+   "id": "replay_control_window_99_105",
+   "what": "Control window at the anchors 102 and 103, centre 205/2: radii 3/2 and 5/4 keep the two occurrences (--zeta-heart)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/14_An_arithmetic_request_for_the_Hand",
+   "run": [
+    "python",
+    "cohomology_transmission_check.py",
+    "--zeta-heart",
+    "99",
+    "105",
+    "102",
+    "103",
+    "205/2",
+    "1/1024",
+    "--radius",
+    "3/2",
+    "--radius",
+    "5/4",
+    "--radius",
+    "6/5"
+   ],
+   "expected": [
+    {
+     "label": "radius 3/2",
+     "from": {
+      "stdout_regex": "\"radius\": \"3/2\"[^{]*?\\}\\s*,\\s*\"status\": \"(\\w+)\""
+     },
+     "check": {
+      "equal": "both_retained"
+     }
+    },
+    {
+     "label": "radius 5/4",
+     "from": {
+      "stdout_regex": "\"radius\": \"5/4\"[^{]*?\\}\\s*,\\s*\"status\": \"(\\w+)\""
+     },
+     "check": {
+      "equal": "both_retained"
+     }
+    }
+   ],
+   "compare_stdout_json_with": "check/9_Conclusion/90_Theorem_of_Topimatics/02_The_converse/06_Relay_and_moments/replay_inventory/disks_99_105.json#output"
+  },
+  {
+   "id": "replay_anchored_moments_102_103",
+   "what": "Recentring by the moments at the anchors 102 and 103: c = 419929/4096, w = 5013/4096, E = 45663417/4194304, gap >= 2441/1024, excess > 10957649/1048576 (--zeta-heart --moments)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/14_An_arithmetic_request_for_the_Hand",
+   "run": [
+    "python",
+    "cohomology_transmission_check.py",
+    "--zeta-heart",
+    "99",
+    "105",
+    "102",
+    "103",
+    "102",
+    "11",
+    "--cut-depth",
+    "0",
+    "--moments"
+   ],
+   "expected": [
+    {
+     "label": "centre",
+     "from": {
+      "stdout_regex": "(419929/4096)"
+     },
+     "check": {
+      "equal": "419929/4096"
+     }
+    },
+    {
+     "label": "width",
+     "from": {
+      "stdout_regex": "(5013/4096)"
+     },
+     "check": {
+      "equal": "5013/4096"
+     }
+    },
+    {
+     "label": "excess",
+     "from": {
+      "stdout_regex": "(45663417/4194304)"
+     },
+     "check": {
+      "equal": "45663417/4194304"
+     }
+    },
+    {
+     "label": "gap",
+     "from": {
+      "stdout_regex": "(2441/1024)"
+     },
+     "check": {
+      "equal": "2441/1024"
+     }
+    },
+    {
+     "label": "excess bound",
+     "from": {
+      "stdout_regex": "(10957649/1048576)"
+     },
+     "check": {
+      "equal": "10957649/1048576"
+     }
+    }
+   ],
+   "compare_stdout_json_with": "check/9_Conclusion/90_Theorem_of_Topimatics/02_The_converse/06_Relay_and_moments/replay_inventory/anchors_102_103.json#output"
+  },
+  {
+   "id": "replay_refinement_13_29",
+   "what": "Refinement on [13,29]: parent 3, a fresh disc 1/2 + 21i after the one at 14i, undecided 2 -> 1 (--zeta-refine)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/14_An_arithmetic_request_for_the_Hand",
+   "run": [
+    "python",
+    "cohomology_transmission_check.py",
+    "--zeta-refine",
+    "13",
+    "29",
+    "--known-disk",
+    "14",
+    "1/4"
+   ],
+   "expected": [
+    {
+     "label": "status",
+     "from": {
+      "stdout_regex": "\"status\": \"(\\w+)\""
+     },
+     "check": {
+      "equal": "fresh"
+     }
+    },
+    {
+     "label": "undecided before",
+     "from": {
+      "stdout_regex": "\"undecided_before\": (\\d+)"
+     },
+     "check": {
+      "equal": "2"
+     }
+    },
+    {
+     "label": "undecided after",
+     "from": {
+      "stdout_regex": "\"undecided_after\": (\\d+)"
+     },
+     "check": {
+      "equal": "1"
+     }
+    }
+   ],
+   "compare_stdout_json_with": "check/9_Conclusion/90_Theorem_of_Topimatics/02_The_converse/06_Relay_and_moments/replay_inventory/refinement13_29.json#output"
+  },
+  {
+   "id": "replay_tile_171",
+   "what": "Tile 171 of [99,105]: the request 508/1024 on the left passes with the prime powers up to 4096 (--right171-primes)",
+   "group": "fast",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/14_An_arithmetic_request_for_the_Hand",
+   "run": [
+    "python",
+    "cohomology_transmission_check.py",
+    "--right171-primes",
+    "../21_Test_on_the_entire_contour/contour103_second_edges.json"
+   ],
+   "expected": [
+    {
+     "label": "passed",
+     "from": {
+      "stdout_regex": "\"passed\": (\\w+)"
+     },
+     "check": {
+      "equal": "true"
+     }
+    }
+   ],
+   "compare_stdout_json_with": "check/9_Conclusion/90_Theorem_of_Topimatics/02_The_converse/06_Relay_and_moments/replay_inventory/tile171.json#output"
+  },
+  {
+   "id": "witness_73",
+   "what": "Witness at precision rank 73 (verify.py)",
+   "group": "fast",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/01_The_verdict_on_zeta",
+   "run": [
+    "python",
+    "verify.py"
+   ],
+   "compare_stdout_with": "check/7_The_E_cycle/72_Alicias_Hand/01_The_verdict_on_zeta/results/result.json",
+   "expected": [
+    {
+     "label": "verdict Conjunction at rank 73",
+     "from": {
+      "stdout_regex": "\"verdict_at_step\": \"(\\w+)\""
+     },
+     "check": {
+      "equal": "positive"
+     }
+    }
+   ]
+  },
+  {
+   "id": "thresholds_37_73",
+   "what": "Thresholds of the calendar, ranks 36/37 and 73 (thresholds_37_73.py verify.py)",
+   "group": "fast",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/01_The_verdict_on_zeta",
+   "run": [
+    "python",
+    "thresholds_37_73.py",
+    "verify.py"
+   ],
+   "compare_stdout_with": "check/7_The_E_cycle/72_Alicias_Hand/01_The_verdict_on_zeta/results/thresholds_37_73_output.txt",
+   "expected": [
+    {
+     "label": "first rank with Q > 2 r_m is 73",
+     "from": {
+      "stdout_regex": "first step with Q > 2 r_m[^:]*: (\\d+)"
+     },
+     "check": {
+      "equal": "73"
+     }
+    }
+   ]
+  },
+  {
+   "id": "radius_boundary",
+   "what": "Exact real centre of contact and its Farey neighbours (radius_boundary.py)",
+   "group": "fast",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/01_The_verdict_on_zeta",
+   "run": [
+    "python",
+    "radius_boundary.py"
+   ],
+   "compare_stdout_with": "check/7_The_E_cycle/72_Alicias_Hand/01_The_verdict_on_zeta/results/receipt_radius_boundary.json"
+  },
+  {
+   "id": "named_centre_radius",
+   "what": "Radius of the 26i ball at step 73 of the calendar, before and after naming the centre 1000 with coefficient zero (named_centre_radius.py)",
+   "group": "fast",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/01_The_verdict_on_zeta",
+   "run": [
+    "python",
+    "named_centre_radius.py"
+   ],
+   "compare_stdout_with": "check/7_The_E_cycle/72_Alicias_Hand/01_The_verdict_on_zeta/results/named_centre_radius.txt"
+  },
+  {
+   "id": "verdict_at_step",
+   "what": "Certified verdict of the request S = 2, centres 14 and 21, coefficients +1 and -1 at its own step, from the definitions of proof/ (verdict_at_step.py, steps 35 to 38): Undecided at 36, Positive at 37",
+   "group": "fast",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/01_The_verdict_on_zeta",
+   "run": [
+    "python",
+    "verdict_at_step.py"
+   ],
+   "compare_stdout_with": "check/7_The_E_cycle/72_Alicias_Hand/01_The_verdict_on_zeta/results/verdict_at_step_output.txt",
+   "expected": [
+    {
+     "label": "Undecided at 36",
+     "from": {
+      "stdout_regex": "^36: (\\w+)"
+     },
+     "check": {
+      "equal": "Undecided"
+     }
+    },
+    {
+     "label": "Positive at 37",
+     "from": {
+      "stdout_regex": "^37: (\\w+)"
+     },
+     "check": {
+      "equal": "Positive"
+     }
+    }
+   ]
+  },
+  {
+   "id": "probe_replay",
+   "what": "Signs of the probes on the finite spectra, Arb at 160 bits (verify_spectra.py)",
+   "group": "fast",
+   "cwd": "check/7_The_E_cycle/73_Convergence/07_False_world",
+   "run": [
+    "python",
+    "verify_spectra.py",
+    "finite_spectra.json"
+   ],
+   "expected": [
+    {
+     "label": "900 signs checked",
+     "from": {
+      "stdout_regex": "\"verified_signs\": (\\d+)"
+     },
+     "check": {
+      "equal": "900"
+     }
+    },
+    {
+     "label": "47 negative volumes with the history received",
+     "from": {
+      "stdout_regex": "\"correct\": (\\d+)"
+     },
+     "check": {
+      "equal": "47"
+     }
+    },
+    {
+     "label": "41 cold",
+     "from": {
+      "stdout_regex": "\"fresh\": (\\d+)"
+     },
+     "check": {
+      "equal": "41"
+     }
+    },
+    {
+     "label": "36 with both organs permuted",
+     "from": {
+      "stdout_regex": "\"permuted\": (\\d+)"
+     },
+     "check": {
+      "equal": "36"
+     }
+    },
+    {
+     "label": "47 with only the return permuted",
+     "from": {
+      "stdout_regex": "\"return_permuted\": (\\d+)"
+     },
+     "check": {
+      "equal": "47"
+     }
+    },
+    {
+     "label": "53 by the nearest precedent",
+     "from": {
+      "stdout_regex": "\"raw\": (\\d+)"
+     },
+     "check": {
+      "equal": "53"
+     }
+    },
+    {
+     "label": "41 by the best constant shift",
+     "from": {
+      "stdout_regex": "\"constant\": (\\d+)"
+     },
+     "check": {
+      "equal": "41"
+     }
+    }
+   ]
+  },
+  {
+   "id": "arithmetic_extension",
+   "what": "Prime-side extension certificate: seed and three Schur extensions, 256 bits, X = 200000 (arithmetic_extension.py)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/73_Convergence/08_Reading",
+   "run": [
+    "python",
+    "arithmetic_extension.py",
+    "--bits",
+    "256",
+    "--cutoff",
+    "200000"
+   ],
+   "produces": [
+    "arithmetic_extension.json"
+   ],
+   "expected": [
+    {
+     "label": "first Schur reserve about 1.81764e-7",
+     "from": {
+      "json": "arithmetic_extension.json",
+      "path": "extensions/0/schur_lower"
+     },
+     "check": {
+      "prefix": "[1.817638772"
+     }
+    },
+    {
+     "label": "second Schur reserve about 1.57001e-3",
+     "from": {
+      "json": "arithmetic_extension.json",
+      "path": "extensions/1/schur_lower"
+     },
+     "check": {
+      "prefix": "[0.0015700135"
+     }
+    },
+    {
+     "label": "last enclosure [6.8580482e-15 +/- 3.91e-23]",
+     "from": {
+      "json": "arithmetic_extension.json",
+      "path": "extensions/2/schur_lower"
+     },
+     "check": {
+      "prefix": "[6.8580482e-15"
+     }
+    }
+   ],
+   "timeout": 3600
+  },
+  {
+   "id": "jet_extension",
+   "what": "First jets and Taylor remainders at the centres 14 and 21 (jet_extension.py)",
+   "group": "moderate",
+   "cwd": "check/7_The_E_cycle/73_Convergence/08_Reading",
+   "run": [
+    "python",
+    "jet_extension.py"
+   ],
+   "produces": [
+    "jet_extension.json"
+   ],
+   "expected": [
+    {
+     "label": "J_14 about 4.46465084847e-12",
+     "from": {
+      "json": "jet_extension.json",
+      "path": "records/0/residual_jet"
+     },
+     "check": {
+      "prefix": "[4.4646508484"
+     }
+    },
+    {
+     "label": "guaranteed radius at 14: 1.7430e-17",
+     "from": {
+      "json": "jet_extension.json",
+      "path": "records/0/radius"
+     },
+     "check": {
+      "prefix": "[1.7430"
+     }
+    },
+    {
+     "label": "J_21 about 0.00493068905819",
+     "from": {
+      "json": "jet_extension.json",
+      "path": "records/1/residual_jet"
+     },
+     "check": {
+      "prefix": "[0.0049306890581"
+     }
+    },
+    {
+     "label": "guaranteed radius at 21: 1.9249e-8",
+     "from": {
+      "json": "jet_extension.json",
+      "path": "records/1/radius"
+     },
+     "check": {
+      "prefix": "[1.9249"
+     }
+    }
+   ],
+   "timeout": 3600
+  },
+  {
+   "id": "gram_negative_bandwin",
+   "what": "Negative control: NegBandWin, one entry altered, is refused by the kernel",
+   "group": "slow",
+   "cwd": "check/7_The_E_cycle/74_Band_squares/04_Observation_7_4_b",
+   "run": [
+    "lean_check",
+    "lean/NegBandWin.lean"
+   ],
+   "expect_exit": 1,
+   "timeout": 1800,
+   "expected": [
+    {
+     "label": "exactly one error line (the refused decide +kernel)",
+     "from": {
+      "stdout_regex": "(?s)\\A(?:(?!: error).)*?(: error)(?:(?!: error).)*\\Z"
+     },
+     "check": {
+      "equal": ": error"
+     }
+    },
+    {
+     "label": "sorryAx in the axioms line of the head (band0_weil)",
+     "from": {
+      "stdout_regex": "band0_weil' depends on axioms: \\[[^\\]]*(sorryAx)"
+     },
+     "check": {
+      "equal": "sorryAx"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gram_negative_long1000",
+   "what": "Negative control: NegLong1000, one entry altered, is refused by the kernel",
+   "group": "slow",
+   "cwd": "check/7_The_E_cycle/74_Band_squares/04_Observation_7_4_b",
+   "run": [
+    "lean_check",
+    "lean/NegLong1000.lean"
+   ],
+   "expect_exit": 1,
+   "timeout": 1800,
+   "expected": [
+    {
+     "label": "exactly one error line (the refused decide +kernel)",
+     "from": {
+      "stdout_regex": "(?s)\\A(?:(?!: error).)*?(: error)(?:(?!: error).)*\\Z"
+     },
+     "check": {
+      "equal": ": error"
+     }
+    },
+    {
+     "label": "sorryAx in the axioms line of the head (long_weil)",
+     "from": {
+      "stdout_regex": "long_weil' depends on axioms: \\[[^\\]]*(sorryAx)"
+     },
+     "check": {
+      "equal": "sorryAx"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gram_negative_long5000",
+   "what": "Negative control: NegLong5000, one entry altered, is refused by the kernel",
+   "group": "slow",
+   "cwd": "check/7_The_E_cycle/74_Band_squares/04_Observation_7_4_b",
+   "run": [
+    "lean_check",
+    "lean/NegLong5000.lean"
+   ],
+   "expect_exit": 1,
+   "timeout": 1800,
+   "expected": [
+    {
+     "label": "exactly one error line (the refused decide +kernel)",
+     "from": {
+      "stdout_regex": "(?s)\\A(?:(?!: error).)*?(: error)(?:(?!: error).)*\\Z"
+     },
+     "check": {
+      "equal": ": error"
+     }
+    },
+    {
+     "label": "sorryAx in the axioms line of the head (long_weil)",
+     "from": {
+      "stdout_regex": "long_weil' depends on axioms: \\[[^\\]]*(sorryAx)"
+     },
+     "check": {
+      "equal": "sorryAx"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gram_negative_str120t1000",
+   "what": "Negative control: NegStr120T1000, one entry altered, is refused by the kernel",
+   "group": "slow",
+   "cwd": "check/7_The_E_cycle/74_Band_squares/04_Observation_7_4_b",
+   "run": [
+    "lean_check",
+    "lean/NegStr120T1000.lean"
+   ],
+   "expect_exit": 1,
+   "timeout": 1800,
+   "expected": [
+    {
+     "label": "exactly one error line (the refused decide +kernel)",
+     "from": {
+      "stdout_regex": "(?s)\\A(?:(?!: error).)*?(: error)(?:(?!: error).)*\\Z"
+     },
+     "check": {
+      "equal": ": error"
+     }
+    },
+    {
+     "label": "sorryAx in the axioms line of the head (long_weil)",
+     "from": {
+      "stdout_regex": "long_weil' depends on axioms: \\[[^\\]]*(sorryAx)"
+     },
+     "check": {
+      "equal": "sorryAx"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gram_negative_str120t5000",
+   "what": "Negative control: NegStr120T5000, one entry altered, is refused by the kernel",
+   "group": "slow",
+   "cwd": "check/7_The_E_cycle/74_Band_squares/04_Observation_7_4_b",
+   "run": [
+    "lean_check",
+    "lean/NegStr120T5000.lean"
+   ],
+   "expect_exit": 1,
+   "timeout": 1800,
+   "expected": [
+    {
+     "label": "exactly one error line (the refused decide +kernel)",
+     "from": {
+      "stdout_regex": "(?s)\\A(?:(?!: error).)*?(: error)(?:(?!: error).)*\\Z"
+     },
+     "check": {
+      "equal": ": error"
+     }
+    },
+    {
+     "label": "sorryAx in the axioms line of the head (long_weil)",
+     "from": {
+      "stdout_regex": "long_weil' depends on axioms: \\[[^\\]]*(sorryAx)"
+     },
+     "check": {
+      "equal": "sorryAx"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hand_from_primes_numbers",
+   "what": "Hypotheses S2BCert (S^2 B > 2 on (0, 2.9]) and S0At1000Cert (S0W(10^3) <= 21/20) of T15_38, in balls (cert.py)",
+   "group": "fast",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/38_Hand_from_primes",
+   "run": [
+    "python",
+    "cert.py"
+   ],
+   "produces": [
+    "results/cert.json"
+   ],
+   "tol": 1e-09,
+   "timeout": 1800,
+   "expected": [
+    {
+     "label": "S2BCert holds",
+     "from": {
+      "json": "results/cert.json",
+      "path": "S2BCert/holds"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "S0At1000Cert holds",
+     "from": {
+      "json": "results/cert.json",
+      "path": "S0At1000Cert/holds"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "Phi(21/20, 10^3) > 0",
+     "from": {
+      "json": "results/cert.json",
+      "path": "S0At1000Cert/Phi_lower"
+     },
+     "check": {
+      "positive": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "band_positivity_numbers",
+   "what": "Hypotheses S2BGoldenCert (S^2 B > (7 + 3 sqrt 5)/4 on (0, 0.61499]) and S0At5e8Cert (S0W(5e8) <= 0.61499) of T15_39, in balls (cert.py)",
+   "group": "fast",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/39_Band_positivity",
+   "run": [
+    "python",
+    "cert.py"
+   ],
+   "produces": [
+    "results/cert.json"
+   ],
+   "tol": 1e-09,
+   "timeout": 1800,
+   "expected": [
+    {
+     "label": "S2BGoldenCert holds",
+     "from": {
+      "json": "results/cert.json",
+      "path": "S2BGoldenCert/holds"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "S0At5e8Cert holds",
+     "from": {
+      "json": "results/cert.json",
+      "path": "S0At5e8Cert/holds"
+     },
+     "check": {
+      "equal": true
+     }
+    },
+    {
+     "label": "Phi(0.61499, 5e8) > 0",
+     "from": {
+      "json": "results/cert.json",
+      "path": "S0At5e8Cert/Phi_lower"
+     },
+     "check": {
+      "positive": true
+     }
+    }
+   ]
+  }
+ ]
+}

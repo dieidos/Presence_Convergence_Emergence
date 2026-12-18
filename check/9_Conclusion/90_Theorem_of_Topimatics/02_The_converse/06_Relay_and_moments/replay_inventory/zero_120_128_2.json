@@ -1,0 +1,46 @@
+{
+  "arguments": [
+    "zero_in_band.py",
+    "120",
+    "128",
+    "2"
+  ],
+  "exit": 0,
+  "seconds": 0.481,
+  "identical_to_archive": true,
+  "output": {
+    "band": [
+      "120",
+      "128"
+    ],
+    "relative_zero_number": 2,
+    "budget_per_step": 16384,
+    "count": 4,
+    "contour_nodes": 562,
+    "line_readings": 5,
+    "intervals": [
+      [
+        "120",
+        "122"
+      ],
+      [
+        "122",
+        "124"
+      ],
+      [
+        "124",
+        "126"
+      ],
+      [
+        "126",
+        "128"
+      ]
+    ],
+    "state": "received",
+    "disk": {
+      "sigma": "1/2",
+      "height": "123",
+      "radius": "1"
+    }
+  }
+}

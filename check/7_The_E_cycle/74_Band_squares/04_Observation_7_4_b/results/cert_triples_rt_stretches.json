@@ -1,0 +1,32 @@
+{
+ "k": 3,
+ "X": 10000000,
+ "hypothesis": "none on the libm (rtrig, log in balls, theta_X)",
+ "rows": [
+  {
+   "T": 1000,
+   "S": 0.6816242469846422,
+   "wheels": 120,
+   "blocks_pd": true,
+   "tau": 0.047128111858432534,
+   "frob": 0.023640746232592918,
+   "certified_lower": 0.023487365625839616,
+   "lambda_min_float": 0.04657757331030168,
+   "agree_float": 9.2148511043888e-15,
+   "max_rad": 3.522675744854764e-10
+  },
+  {
+   "T": 5000,
+   "S": 0.5173810992431814,
+   "wheels": 120,
+   "blocks_pd": true,
+   "tau": 0.03415358394477891,
+   "frob": 0.019449120119299005,
+   "certified_lower": 0.014704463825479902,
+   "lambda_min_float": 0.03410077112814977,
+   "agree_float": 1.509903313490213e-14,
+   "max_rad": 0.00011450431838966324
+  }
+ ],
+ "seconds": 1450
+}

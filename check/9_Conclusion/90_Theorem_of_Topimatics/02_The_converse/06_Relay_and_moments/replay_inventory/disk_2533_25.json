@@ -1,0 +1,27 @@
+{
+  "arguments": [
+    "--zeta-disk",
+    "9/16",
+    "2533/25",
+    "1/8"
+  ],
+  "seconds": 0.18,
+  "exit": 0,
+  "output": {
+    "centre": [
+      "9/16",
+      "2533/25"
+    ],
+    "radius": "1/8",
+    "pieces": 256,
+    "prime_log_cutoff": 32,
+    "zero_count": 1,
+    "denominator": 1000,
+    "count_interval": [
+      692,
+      1308
+    ],
+    "mirror_stable": false,
+    "fixed_lower_bound": 0
+  }
+}

@@ -1,0 +1,3 @@
+parent: 512 panels, interval [383560531250033/281474976710656, 799487532145417/281474976710656], integer 2
+lower: 128 panels, interval [16314495855051/35184372088832, 522649094837905/281474976710656], integer 1
+arithmetic verified; pointwise analytic value and derivative enclosures required

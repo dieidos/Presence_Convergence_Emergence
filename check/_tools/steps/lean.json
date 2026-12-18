@@ -1,0 +1,679 @@
+{
+ "steps": [
+  {
+   "id": "lean_build_cone",
+   "what": "Build of the cone of the head statements and of the small Gram instances read by the short check (lake build of the two roots 000_RiemannHypothesisPractice and 008_Topimatics, and of T10_06, T05_11, T12_23, T12_24, and of A10_14_RequestCalendar for the two readers of the verdict on zeta), without the heavy instances",
+   "group": "lean",
+   "cwd": "check",
+   "run": [
+    "lake_build",
+    "Proof.\u00ab000_RiemannHypothesisPractice\u00bb",
+    "Proof.\u00ab9_Conclusion\u00bb.\u00ab008_Topimatics\u00bb",
+    "Proof.\u00ab6_The_C_cycle\u00bb.\u00ab64_Collective_reception\u00bb.T10_06_SignedGluingGram",
+    "Proof.\u00ab5_The_P_cycle\u00bb.\u00ab52_Certified_window\u00bb.T05_11_Wheels385Gram",
+    "Proof.\u00ab7_The_E_cycle\u00bb.\u00ab74_Band_squares\u00bb.T12_23_BandStretch120T1000",
+    "Proof.\u00ab7_The_E_cycle\u00bb.\u00ab74_Band_squares\u00bb.T12_24_Margin74_S040234375_X1e6",
+    "Proof.\u00ab6_The_C_cycle\u00bb.\u00ab64_Collective_reception\u00bb.A10_14_RequestCalendar"
+   ],
+   "timeout": 14400,
+   "expected": [
+    {
+     "label": "build completed",
+     "from": {
+      "stdout_regex": "(Build completed successfully)"
+     },
+     "check": {
+      "equal": "Build completed successfully"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lean_build_heavy_U1",
+   "what": "Build of the heavy Gram instances (one U module at a time, the others by at most five): the Lean kernel checks each certificate W >= mu I here; their axioms are read by lean_instances_axioms",
+   "group": "slow",
+   "cwd": "check",
+   "run": [
+    "lake_build",
+    "Proof.\u00ab7_The_E_cycle\u00bb.\u00ab74_Band_squares\u00bb.T12_29_Margin74U_S051953125_X1e5"
+   ],
+   "timeout": 7200,
+   "expected": [
+    {
+     "label": "build completed",
+     "from": {
+      "stdout_regex": "(Build completed successfully)"
+     },
+     "check": {
+      "equal": "Build completed successfully"
+     }
+    }
+   ],
+   "thesis": "emergence"
+  },
+  {
+   "id": "lean_build_heavy_U2",
+   "what": "Build of the heavy Gram instances (one U module at a time, the others by at most five): the Lean kernel checks each certificate W >= mu I here; their axioms are read by lean_instances_axioms",
+   "group": "slow",
+   "cwd": "check",
+   "run": [
+    "lake_build",
+    "Proof.\u00ab7_The_E_cycle\u00bb.\u00ab74_Band_squares\u00bb.T12_30_Margin74U_S047265625_X1e6"
+   ],
+   "timeout": 7200,
+   "expected": [
+    {
+     "label": "build completed",
+     "from": {
+      "stdout_regex": "(Build completed successfully)"
+     },
+     "check": {
+      "equal": "Build completed successfully"
+     }
+    }
+   ],
+   "thesis": "emergence"
+  },
+  {
+   "id": "lean_build_heavy_U3",
+   "what": "Build of the heavy Gram instances (one U module at a time, the others by at most five): the Lean kernel checks each certificate W >= mu I here; their axioms are read by lean_instances_axioms",
+   "group": "slow",
+   "cwd": "check",
+   "run": [
+    "lake_build",
+    "Proof.\u00ab7_The_E_cycle\u00bb.\u00ab74_Band_squares\u00bb.T12_31_Margin74U_S04375_X1e7"
+   ],
+   "timeout": 7200,
+   "expected": [
+    {
+     "label": "build completed",
+     "from": {
+      "stdout_regex": "(Build completed successfully)"
+     },
+     "check": {
+      "equal": "Build completed successfully"
+     }
+    }
+   ],
+   "thesis": "emergence"
+  },
+  {
+   "id": "lean_build_heavy_U4",
+   "what": "Build of the heavy Gram instances (one U module at a time, the others by at most five): the Lean kernel checks each certificate W >= mu I here; their axioms are read by lean_instances_axioms",
+   "group": "slow",
+   "cwd": "check",
+   "run": [
+    "lake_build",
+    "Proof.\u00ab7_The_E_cycle\u00bb.\u00ab74_Band_squares\u00bb.T12_32_Margin74U_S041015625_X1e8"
+   ],
+   "timeout": 7200,
+   "expected": [
+    {
+     "label": "build completed",
+     "from": {
+      "stdout_regex": "(Build completed successfully)"
+     },
+     "check": {
+      "equal": "Build completed successfully"
+     }
+    }
+   ],
+   "thesis": "emergence"
+  },
+  {
+   "id": "lean_build_heavy_1",
+   "what": "Build of the heavy Gram instances (one U module at a time, the others by at most five): the Lean kernel checks each certificate W >= mu I here; their axioms are read by lean_instances_axioms",
+   "group": "slow",
+   "cwd": "check",
+   "run": [
+    "lake_build",
+    "Proof.\u00ab7_The_E_cycle\u00bb.\u00ab74_Band_squares\u00bb.T12_25_BandWindows24",
+    "Proof.\u00ab7_The_E_cycle\u00bb.\u00ab74_Band_squares\u00bb.T12_26_BandStretch120T5000",
+    "Proof.\u00ab7_The_E_cycle\u00bb.\u00ab74_Band_squares\u00bb.T12_27_BandStretch360T1000",
+    "Proof.\u00ab7_The_E_cycle\u00bb.\u00ab74_Band_squares\u00bb.T12_28_BandStretch360T5000",
+    "Proof.\u00ab7_The_E_cycle\u00bb.\u00ab74_Band_squares\u00bb.T12_33_Margin74_S04375_X1e6"
+   ],
+   "timeout": 7200,
+   "expected": [
+    {
+     "label": "build completed",
+     "from": {
+      "stdout_regex": "(Build completed successfully)"
+     },
+     "check": {
+      "equal": "Build completed successfully"
+     }
+    }
+   ],
+   "thesis": "emergence"
+  },
+  {
+   "id": "lean_build_heavy_2",
+   "what": "Build of the heavy Gram instances (one U module at a time, the others by at most five): the Lean kernel checks each certificate W >= mu I here; their axioms are read by lean_instances_axioms",
+   "group": "slow",
+   "cwd": "check",
+   "run": [
+    "lake_build",
+    "Proof.\u00ab7_The_E_cycle\u00bb.\u00ab74_Band_squares\u00bb.T12_34_Margin74_S042578125_X1e6",
+    "Proof.\u00ab7_The_E_cycle\u00bb.\u00ab74_Band_squares\u00bb.T12_35_Margin74_S040625_X1e7",
+    "Proof.\u00ab7_The_E_cycle\u00bb.\u00ab74_Band_squares\u00bb.T12_36_Margin74_S039453125_X1e7",
+    "Proof.\u00ab7_The_E_cycle\u00bb.\u00ab74_Band_squares\u00bb.T12_37_Margin74_S037109375_X1e7",
+    "Proof.\u00ab7_The_E_cycle\u00bb.\u00ab74_Band_squares\u00bb.T12_38_Margin74_S037890625_X1e8"
+   ],
+   "timeout": 7200,
+   "expected": [
+    {
+     "label": "build completed",
+     "from": {
+      "stdout_regex": "(Build completed successfully)"
+     },
+     "check": {
+      "equal": "Build completed successfully"
+     }
+    }
+   ],
+   "thesis": "emergence"
+  },
+  {
+   "id": "lean_build_heavy_3",
+   "what": "Build of the heavy Gram instances (one U module at a time, the others by at most five): the Lean kernel checks each certificate W >= mu I here; their axioms are read by lean_instances_axioms",
+   "group": "slow",
+   "cwd": "check",
+   "run": [
+    "lake_build",
+    "Proof.\u00ab7_The_E_cycle\u00bb.\u00ab74_Band_squares\u00bb.T12_39_Margin74_S0375_X1e8",
+    "Proof.\u00ab7_The_E_cycle\u00bb.\u00ab74_Band_squares\u00bb.T12_40_Margin74_S034765625_X1e8"
+   ],
+   "timeout": 7200,
+   "expected": [
+    {
+     "label": "build completed",
+     "from": {
+      "stdout_regex": "(Build completed successfully)"
+     },
+     "check": {
+      "equal": "Build completed successfully"
+     }
+    }
+   ],
+   "thesis": "emergence"
+  },
+  {
+   "id": "lean_build_all",
+   "what": "Build of all of proof/ (lake build, defaultTargets Proof), after the heavy Gram instances built by the steps before",
+   "group": "slow",
+   "cwd": "check",
+   "run": [
+    "lake_build"
+   ],
+   "timeout": 21600,
+   "expected": [
+    {
+     "label": "build completed",
+     "from": {
+      "stdout_regex": "(Build completed successfully)"
+     },
+     "check": {
+      "equal": "Build completed successfully"
+     }
+    }
+   ],
+   "thesis": "emergence"
+  },
+  {
+   "id": "lean_instances_axioms",
+   "what": "Lean prints the axioms of every theorem of proof/ whose axioms its files printed, chapter by chapter, the heavy Gram instances included (CheckAllAxioms_<chapter>.lean); they must match the logs: propext, Classical.choice and Quot.sound only",
+   "group": "slow",
+   "thesis": "emergence",
+   "cwd": "check/_tools/lean",
+   "run": [
+    "lean_check",
+    "CheckAllAxioms_1_Framework.lean",
+    "CheckAllAxioms_2_Emergence.lean",
+    "CheckAllAxioms_4_Entry_before_P.lean",
+    "CheckAllAxioms_5_The_P_cycle.lean",
+    "CheckAllAxioms_6_The_C_cycle.lean",
+    "CheckAllAxioms_7_The_E_cycle.lean",
+    "CheckAllAxioms_8_AF.lean",
+    "CheckAllAxioms_9_Conclusion.lean"
+   ],
+   "timeout": 7200,
+   "compare_stdout_with": [
+    "check/_tools/results/CheckAllAxioms_1_Framework.log",
+    "check/_tools/results/CheckAllAxioms_2_Emergence.log",
+    "check/_tools/results/CheckAllAxioms_4_Entry_before_P.log",
+    "check/_tools/results/CheckAllAxioms_5_The_P_cycle.log",
+    "check/_tools/results/CheckAllAxioms_6_The_C_cycle.log",
+    "check/_tools/results/CheckAllAxioms_7_The_E_cycle.log",
+    "check/_tools/results/CheckAllAxioms_8_AF.log",
+    "check/_tools/results/CheckAllAxioms_9_Conclusion.log"
+   ]
+  },
+  {
+   "id": "lean_hundred_receipts",
+   "what": "Lean reads the 100 pieces for f and their 100 twins for f' (CheckHundredReceipts)",
+   "group": "lean",
+   "cwd": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness",
+   "run": [
+    "lean",
+    "lean/CheckHundredReceipts.lean",
+    "../01_The_receipt_theorem/hundred",
+    "../02_The_converse/02_Verified_height_238/up_to_238",
+    "../01_The_receipt_theorem/data/f_pieces_in_up_to_238.json"
+   ],
+   "compare_stdout_with": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness/results/run_hundred_receipts.log",
+   "expected": [
+    {
+     "label": "100/100 for f and for f'",
+     "from": {
+      "stdout_regex": "summary: (f accepted \\d+/100, f' accepted \\d+/100)"
+     },
+     "check": {
+      "equal": "f accepted 100/100, f' accepted 100/100"
+     }
+    }
+   ],
+   "sized": {
+    "by": "zero_numbers",
+    "run": [
+     "lean",
+     "lean/CheckHundredReceipts.lean",
+     "../01_The_receipt_theorem/hundred_{a}_{b}",
+     "../02_The_converse/02_Verified_height_238/up_to_238",
+     "../01_The_receipt_theorem/data/f_pieces_in_up_to_238.json",
+     "{a}",
+     "{b}"
+    ],
+    "what": "Lean reads the pieces for f of the zero numbers {a} to {b} and their twins for f' (CheckHundredReceipts)",
+    "reduced": {
+     "1_10": {
+      "what": "Lean reads the 10 pieces for f of the zero numbers 1 to 10 and their 10 twins for f' (CheckHundredReceipts)",
+      "compare_stdout_with": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness/results/run_hundred_receipts_1_10.log",
+      "expected": [
+       {
+        "label": "10/10 for f and for f'",
+        "from": {
+         "stdout_regex": "summary: (f accepted \\d+/\\d+, f' accepted \\d+/\\d+)"
+        },
+        "check": {
+         "equal": "f accepted 10/10, f' accepted 10/10"
+        }
+       }
+      ]
+     },
+     "1_38": {
+      "what": "Lean reads the 38 pieces for f of the zero numbers 1 to 38 and their 38 twins for f' (CheckHundredReceipts)",
+      "compare_stdout_with": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness/results/run_hundred_receipts_1_38.log",
+      "expected": [
+       {
+        "label": "38/38 for f and for f'",
+        "from": {
+         "stdout_regex": "summary: (f accepted \\d+/\\d+, f' accepted \\d+/\\d+)"
+        },
+        "check": {
+         "equal": "f accepted 38/38, f' accepted 38/38"
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "lean_binary_receipts",
+   "what": "Lean reads the 100 binary pieces (CheckBinaryReceipts)",
+   "group": "lean",
+   "cwd": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness",
+   "run": [
+    "lean",
+    "lean/CheckBinaryReceipts.lean",
+    "../02_The_converse/02_Verified_height_238/up_to_238_binary",
+    "../01_The_receipt_theorem/data/f_pieces_in_up_to_238.json"
+   ],
+   "compare_stdout_with": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness/results/run_binary_receipts.log",
+   "expected": [
+    {
+     "label": "100/100",
+     "from": {
+      "stdout_regex": "binary receipts accepted (\\d+/\\d+)"
+     },
+     "check": {
+      "equal": "100/100"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lean_verified_height",
+   "what": "Lean reads the 281 band pieces up to height 238 (CheckVerifiedHeight)",
+   "group": "lean",
+   "cwd": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness",
+   "run": [
+    "lean",
+    "lean/CheckVerifiedHeight.lean",
+    "../02_The_converse/02_Verified_height_238/up_to_238"
+   ],
+   "compare_stdout_with": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness/results/run_verified_height.log",
+   "expected": [
+    {
+     "label": "281 cuts, 57 wide, 224 thin",
+     "from": {
+      "stdout_regex": "pieces read: (\\d+ cuts \\(\\d+ wide, \\d+ thin\\))"
+     },
+     "check": {
+      "equal": "281 cuts (57 wide, 224 thin)"
+     }
+    },
+    {
+     "label": "up to 238",
+     "from": {
+      "stdout_regex": "height in \\(1/2, (\\d+)\\) is on the critical line"
+     },
+     "check": {
+      "equal": "238"
+     }
+    }
+   ],
+   "sized": {
+    "by": "isolation_height",
+    "run": [
+     "lean",
+     "lean/CheckVerifiedHeight.lean",
+     "../02_The_converse/02_Verified_height_238/up_to_{T}"
+    ],
+    "what": "Lean reads the band pieces up to height {T} (CheckVerifiedHeight)",
+    "reduced": {
+     "50": {
+      "what": "Lean reads the 35 band pieces up to height 50 (CheckVerifiedHeight)",
+      "compare_stdout_with": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness/results/run_verified_height_50.log",
+      "expected": [
+       {
+        "label": "35 cuts, 10 wide, 25 thin",
+        "from": {
+         "stdout_regex": "pieces read: (\\d+ cuts \\(\\d+ wide, \\d+ thin\\))"
+        },
+        "check": {
+         "equal": "35 cuts (10 wide, 25 thin)"
+        }
+       },
+       {
+        "label": "up to 50",
+        "from": {
+         "stdout_regex": "height in \\(1/2, (\\d+)\\) is on the critical line"
+        },
+        "check": {
+         "equal": "50"
+        }
+       }
+      ]
+     },
+     "120": {
+      "what": "Lean reads the 102 band pieces up to height 120 (CheckVerifiedHeight)",
+      "compare_stdout_with": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness/results/run_verified_height_120.log",
+      "expected": [
+       {
+        "label": "102 cuts, 28 wide, 74 thin",
+        "from": {
+         "stdout_regex": "pieces read: (\\d+ cuts \\(\\d+ wide, \\d+ thin\\))"
+        },
+        "check": {
+         "equal": "102 cuts (28 wide, 74 thin)"
+        }
+       },
+       {
+        "label": "up to 120",
+        "from": {
+         "stdout_regex": "height in \\(1/2, (\\d+)\\) is on the critical line"
+        },
+        "check": {
+         "equal": "120"
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "lean_verification_rectangle_20_26_generic",
+   "what": "Lean reads the verification-rectangle piece cell_20_26/generic_piece.json (CheckVerificationRectanglePiece)",
+   "group": "lean",
+   "cwd": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness",
+   "run": [
+    "lean",
+    "lean/CheckVerificationRectanglePiece.lean",
+    "../03_The_practice_accumulates/cell_20_26/generic_piece.json"
+   ],
+   "compare_stdout_with": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness/results/run_verification_rectangle_20_26_generic.log",
+   "expected": [
+    {
+     "label": "piece accepted",
+     "from": {
+      "stdout_regex": ": (accepted);"
+     },
+     "check": {
+      "equal": "accepted"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lean_verification_rectangle_20_26",
+   "what": "Lean reads the verification-rectangle piece cell_20_26/piece.json (CheckVerificationRectanglePiece)",
+   "group": "lean",
+   "cwd": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness",
+   "run": [
+    "lean",
+    "lean/CheckVerificationRectanglePiece.lean",
+    "../03_The_practice_accumulates/cell_20_26/piece.json"
+   ],
+   "compare_stdout_with": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness/results/run_verification_rectangle_20_26.log",
+   "expected": [
+    {
+     "label": "piece accepted",
+     "from": {
+      "stdout_regex": ": (accepted);"
+     },
+     "check": {
+      "equal": "accepted"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lean_verification_rectangle_26_34",
+   "what": "Lean reads the verification-rectangle piece cell_26_34/piece.json (CheckVerificationRectanglePiece)",
+   "group": "moderate",
+   "cwd": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness",
+   "run": [
+    "lean",
+    "lean/CheckVerificationRectanglePiece.lean",
+    "../03_The_practice_accumulates/cell_26_34/piece.json"
+   ],
+   "compare_stdout_with": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness/results/run_verification_rectangle_26_34.log",
+   "expected": [
+    {
+     "label": "piece accepted",
+     "from": {
+      "stdout_regex": ": (accepted);"
+     },
+     "check": {
+      "equal": "accepted"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lean_verification_rectangle_20_34",
+   "what": "Lean reads the verification-rectangle piece cell_20_34/piece.json (CheckVerificationRectanglePiece)",
+   "group": "lean",
+   "cwd": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness",
+   "run": [
+    "lean",
+    "lean/CheckVerificationRectanglePiece.lean",
+    "../03_The_practice_accumulates/cell_20_34/piece.json"
+   ],
+   "compare_stdout_with": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness/results/run_verification_rectangle_20_34.log",
+   "expected": [
+    {
+     "label": "piece accepted",
+     "from": {
+      "stdout_regex": ": (accepted);"
+     },
+     "check": {
+      "equal": "accepted"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lean_palindrome_receipt",
+   "what": "Lean reads the palindrome receipt of cell 20-26 (CheckPalindromeReceipt)",
+   "group": "lean",
+   "cwd": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness",
+   "run": [
+    "lean",
+    "lean/CheckPalindromeReceipt.lean",
+    "../03_The_practice_accumulates/cell_20_26/palindrome_receipt.json"
+   ],
+   "compare_stdout_with": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness/results/run_palindrome_receipt.log",
+   "expected": [
+    {
+     "label": "parent 2, lower 1",
+     "from": {
+      "stdout_regex": "(accepted parent=\\d+ lower=\\d+)"
+     },
+     "check": {
+      "equal": "accepted parent=2 lower=1"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lean_contour_piece",
+   "what": "Lean reads the contour supplement of cell 20-26 against its receipt (CheckContourPiece)",
+   "group": "lean",
+   "cwd": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness",
+   "run": [
+    "lean",
+    "lean/CheckContourPiece.lean",
+    "../03_The_practice_accumulates/cell_20_26/palindrome_receipt.json",
+    "../03_The_practice_accumulates/cell_20_26/piece.json"
+   ],
+   "compare_stdout_with": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness/results/run_contour_piece.log",
+   "expected": [
+    {
+     "label": "arithmetic verified",
+     "from": {
+      "stdout_regex": "(?m)^(arithmetic verified)"
+     },
+     "check": {
+      "equal": "arithmetic verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lean_power_copies_21",
+   "what": "Lean checks the replay journal of the cube copies at height 21 (PowerCopies)",
+   "group": "lean",
+   "cwd": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness",
+   "run": [
+    "lean",
+    "lean/PowerCopies.lean",
+    "../02_The_converse/04_Order_and_copies/results/disc_21_composition_journal.json"
+   ],
+   "compare_stdout_with": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness/results/run_power_copies_21.log"
+  },
+  {
+   "id": "lean_power_copies_25",
+   "what": "Lean checks the Euclidean return of the cube copies at height 25 (PowerCopies --return)",
+   "group": "lean",
+   "cwd": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness",
+   "run": [
+    "lean",
+    "lean/PowerCopies.lean",
+    "../02_The_converse/04_Order_and_copies/results/disc_25_return_journal.json",
+    "--return"
+   ],
+   "compare_stdout_with": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness/results/run_power_copies_25.log"
+  },
+  {
+   "id": "lean_compile_CalendarAgreement",
+   "what": "Lean compiles CalendarAgreement.lean; its printed axioms must match the log",
+   "group": "lean",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/01_The_verdict_on_zeta",
+   "run": [
+    "lean_check",
+    "lean/CalendarAgreement.lean"
+   ],
+   "compare_stdout_with": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness/results/compile_CalendarAgreement.log"
+  },
+  {
+   "id": "lean_compile_VerdictAgreement",
+   "what": "Lean compiles VerdictAgreement.lean; its printed axioms must match the log",
+   "group": "lean",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/01_The_verdict_on_zeta",
+   "run": [
+    "lean_check",
+    "lean/VerdictAgreement.lean"
+   ],
+   "compare_stdout_with": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness/results/compile_VerdictAgreement.log"
+  },
+  {
+   "id": "lean_compile_ZeroVerdictAgreement",
+   "what": "Lean compiles ZeroVerdictAgreement.lean; its printed axioms must match the log",
+   "group": "lean",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/01_The_verdict_on_zeta",
+   "run": [
+    "lean_check",
+    "lean/ZeroVerdictAgreement.lean"
+   ],
+   "compare_stdout_with": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness/results/compile_ZeroVerdictAgreement.log"
+  },
+  {
+   "id": "lean_prefix26i",
+   "what": "Lean reads the prefix of the visits 0 to 31 of the closed verdict by the decoder of the active file, and the three larger visits (Prefix26i.lean); its output must match the deposited one",
+   "group": "lean",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/01_The_verdict_on_zeta",
+   "run": [
+    "lean_check",
+    "lean/Prefix26i.lean"
+   ],
+   "compare_stdout_with": "check/7_The_E_cycle/72_Alicias_Hand/01_The_verdict_on_zeta/results/prefix26i_output.txt"
+  },
+  {
+   "id": "lean_compile_NamedCentreVerdict",
+   "what": "Lean compiles NamedCentreVerdict.lean; its printed axioms must match the log",
+   "group": "lean",
+   "cwd": "check/7_The_E_cycle/72_Alicias_Hand/01_The_verdict_on_zeta",
+   "run": [
+    "lean_check",
+    "lean/NamedCentreVerdict.lean"
+   ],
+   "compare_stdout_with": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness/results/compile_NamedCentreVerdict.log"
+  },
+  {
+   "id": "lean_compile_CountRemainder",
+   "what": "Lean compiles CountRemainder.lean; its printed axioms must match the log",
+   "group": "lean",
+   "cwd": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness",
+   "run": [
+    "lean_check",
+    "lean/CountRemainder.lean"
+   ],
+   "compare_stdout_with": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness/results/compile_CountRemainder.log"
+  },
+  {
+   "id": "lean_heads_axioms",
+   "what": "Lean prints the axioms of the 30 head statements (CheckHeadAxioms); they must match the log: propext, Classical.choice and Quot.sound only",
+   "group": "lean",
+   "cwd": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness",
+   "run": [
+    "lean_check",
+    "lean/CheckHeadAxioms.lean"
+   ],
+   "compare_stdout_with": "check/9_Conclusion/90_Theorem_of_Topimatics/04_Soundness/results/compile_HeadAxioms.log"
+  }
+ ]
+}

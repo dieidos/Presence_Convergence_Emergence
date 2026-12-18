@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" role="img" aria-labelledby="t d">
+<title id="t">Running the check: once, then one level</title>
+<desc id="d">From the root of the deposit, once: install, in a virtual environment with Python 3.13, python -m pip install -r check/requirements.txt and python -m pip install risen-learning; sign in to the SDK with Google or Microsoft, a code to type: risen-learning login; prepare Lean: cd proof, lake exe cache get. Then, from check/, one level: short, under an hour, the SDK verifies the receipt (python check.py short); medium, about 2 h, the SDK verifies the receipt (python check.py medium); long, about half a day, the SDK verifies the receipt and re-demonstrates the engine (python check.py long). Without the SDK: python check.py short --no-sdk. At the end: risen-learning logout.</desc>
+<rect width="1000" height="560" rx="18" fill="#FAF8FB"/>
+<defs><marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5C5364"/></marker><marker id="mp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6B4A88"/></marker><marker id="mb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2F4E85"/></marker><marker id="ma" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7A5A00"/></marker><marker id="mv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3C6B2A"/></marker></defs>
+<text x="40" y="38" text-anchor="start" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#241A2E">Running the check: once, then one level</text>
+<rect x="40" y="64" width="390" height="156" rx="14" fill="#FFFFFF" stroke="#E3DCE9" stroke-width="1.5"/>
+<path d="M54 64 H416" stroke="#2F4E85" stroke-width="5" stroke-linecap="round"/>
+<text x="60" y="90" text-anchor="start" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#2F4E85">STEP 1 · ONCE</text>
+<text x="60" y="116" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="18" font-weight="600" fill="#241A2E">Install</text>
+<text x="60" y="136" text-anchor="start" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5C5364">Python 3.13, in a virtual environment</text>
+<rect x="60" y="148" width="354.40000000000003" height="24" rx="6" fill="#F1EEF3"/>
+<text x="68" y="164" text-anchor="start" font-family="ui-monospace, 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" fill="#241A2E">python -m pip install -r check/requirements.txt</text>
+<rect x="60" y="178" width="275.2" height="24" rx="6" fill="#F1EEF3"/>
+<text x="68" y="194" text-anchor="start" font-family="ui-monospace, 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" fill="#241A2E">python -m pip install risen-learning</text>
+<rect x="465" y="64" width="240" height="156" rx="14" fill="#FFFFFF" stroke="#E3DCE9" stroke-width="1.5"/>
+<path d="M479 64 H691" stroke="#6B4A88" stroke-width="5" stroke-linecap="round"/>
+<text x="485" y="90" text-anchor="start" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#6B4A88">STEP 2 · ONCE</text>
+<text x="485" y="116" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="18" font-weight="600" fill="#241A2E">Sign in to the SDK</text>
+<text x="485" y="136" text-anchor="start" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5C5364">Google or Microsoft, a code</text>
+<rect x="485" y="148" width="160.0" height="24" rx="6" fill="#F1EEF3"/>
+<text x="493" y="164" text-anchor="start" font-family="ui-monospace, 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" fill="#241A2E">risen-learning login</text>
+<rect x="740" y="64" width="220" height="156" rx="14" fill="#FFFFFF" stroke="#E3DCE9" stroke-width="1.5"/>
+<path d="M754 64 H946" stroke="#3C6B2A" stroke-width="5" stroke-linecap="round"/>
+<text x="760" y="90" text-anchor="start" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#3C6B2A">STEP 3 · ONCE</text>
+<text x="760" y="116" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="18" font-weight="600" fill="#241A2E">Prepare Lean</text>
+<rect x="760" y="130" width="73.6" height="24" rx="6" fill="#F1EEF3"/>
+<text x="768" y="146" text-anchor="start" font-family="ui-monospace, 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" fill="#241A2E">cd proof</text>
+<rect x="760" y="160" width="145.6" height="24" rx="6" fill="#F1EEF3"/>
+<text x="768" y="176" text-anchor="start" font-family="ui-monospace, 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" fill="#241A2E">lake exe cache get</text>
+<path d="M430 142 H457" stroke="#2F4E85" stroke-width="2.4" fill="none" marker-end="url(#mb)"/>
+<path d="M705 142 H732" stroke="#6B4A88" stroke-width="2.4" fill="none" marker-end="url(#mp)"/>
+<path d="M850 220 V236 H500 V254" stroke="#7A5A00" stroke-width="2.4" fill="none" marker-end="url(#ma)"/>
+<text x="488" y="246" text-anchor="end" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#7A5A00">cd ../check · choose one level</text>
+<rect x="40.0" y="262" width="293.3" height="140" rx="14" fill="#FFFFFF" stroke="#E3DCE9" stroke-width="1.5"/>
+<path d="M54.0 262 H319.3" stroke="#7A5A00" stroke-width="5" stroke-linecap="round"/>
+<text x="60.0" y="288" text-anchor="start" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#7A5A00">SHORT</text>
+<text x="60.0" y="314" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="18" font-weight="600" fill="#241A2E">under an hour</text>
+<text x="60.0" y="334" text-anchor="start" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5C5364">SDK: receipt verified</text>
+<rect x="60.0" y="346" width="167.20000000000002" height="24" rx="6" fill="#F1EEF3"/>
+<text x="68.0" y="362" text-anchor="start" font-family="ui-monospace, 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" fill="#241A2E">python check.py short</text>
+<rect x="353.3" y="262" width="293.3" height="140" rx="14" fill="#FFFFFF" stroke="#E3DCE9" stroke-width="1.5"/>
+<path d="M367.3 262 H632.6" stroke="#7A5A00" stroke-width="5" stroke-linecap="round"/>
+<text x="373.3" y="288" text-anchor="start" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#7A5A00">MEDIUM</text>
+<text x="373.3" y="314" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="18" font-weight="600" fill="#241A2E">about 2 h</text>
+<text x="373.3" y="334" text-anchor="start" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5C5364">SDK: receipt verified</text>
+<rect x="373.3" y="346" width="174.4" height="24" rx="6" fill="#F1EEF3"/>
+<text x="381.3" y="362" text-anchor="start" font-family="ui-monospace, 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" fill="#241A2E">python check.py medium</text>
+<rect x="666.6" y="262" width="293.3" height="140" rx="14" fill="#FFFFFF" stroke="#E3DCE9" stroke-width="1.5"/>
+<path d="M680.6 262 H945.9000000000001" stroke="#7A5A00" stroke-width="5" stroke-linecap="round"/>
+<text x="686.6" y="288" text-anchor="start" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#7A5A00">LONG</text>
+<text x="686.6" y="314" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="18" font-weight="600" fill="#241A2E">about half a day</text>
+<text x="686.6" y="334" text-anchor="start" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5C5364">SDK: receipt, re-demonstration</text>
+<rect x="686.6" y="346" width="160.0" height="24" rx="6" fill="#F1EEF3"/>
+<text x="694.6" y="362" text-anchor="start" font-family="ui-monospace, 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" fill="#241A2E">python check.py long</text>
+<rect x="40" y="426" width="450" height="108" rx="14" fill="#FFFFFF" stroke="#5C5364" stroke-width="1.5" stroke-dasharray="7 6"/>
+<text x="60" y="452" text-anchor="start" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#5C5364">SKIP SDK STEPS</text>
+<text x="60" y="478" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="18" font-weight="600" fill="#241A2E">Without the SDK</text>
+<rect x="60" y="492" width="232.0" height="24" rx="6" fill="#F1EEF3"/>
+<text x="68" y="508" text-anchor="start" font-family="ui-monospace, 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" fill="#241A2E">python check.py short --no-sdk</text>
+<rect x="510" y="426" width="450" height="108" rx="14" fill="#FFFFFF" stroke="#5C5364" stroke-width="1.5" stroke-dasharray="7 6"/>
+<text x="530" y="452" text-anchor="start" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#5C5364">AT THE END</text>
+<text x="530" y="478" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="18" font-weight="600" fill="#241A2E">Sign out</text>
+<rect x="530" y="492" width="167.20000000000002" height="24" rx="6" fill="#F1EEF3"/>
+<text x="538" y="508" text-anchor="start" font-family="ui-monospace, 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" fill="#241A2E">risen-learning logout</text>
+</svg>

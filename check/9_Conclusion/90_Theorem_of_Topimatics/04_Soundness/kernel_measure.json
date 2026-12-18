@@ -1,0 +1,61 @@
+{
+  "what": "Kernel replay of binary pieces above 100 KiB, measured once with tools/kernel_boxes.py (decide +kernel, no native evaluation)",
+  "date": "2026-12-01",
+  "time": "02:56-03:04, local time (UTC+1)",
+  "machine": {
+    "processor": "AMD Ryzen 9 6900HS, 8 cores",
+    "memory_gib": 31.2,
+    "system": "Windows 11"
+  },
+  "lean": "4.29.1",
+  "guard": "a run is stopped when available memory falls below 3 GiB",
+  "pieces": [
+    {
+      "file": "fine_093.bin",
+      "folder": "../02_The_converse/02_Verified_height_238/up_to_238_binary",
+      "bytes": 192345,
+      "sha256": "8425d421524e8204a4e7a8ad285d4f4e098914e66767260cbede3099aa98ad71"
+    },
+    {
+      "file": "wide_0146.0_0150.0.bin",
+      "folder": "../02_The_converse/02_Verified_height_238/up_to_238_binary",
+      "bytes": 745792,
+      "sha256": "74999d8780f9918d10d5f605f782193f80b9e192ac3c96f99404d1fd649981df"
+    }
+  ],
+  "runs": [
+    {
+      "piece": "fine_093.bin",
+      "test": "one panel",
+      "panel": 1722,
+      "result": "accepted by the kernel",
+      "seconds_wall_command": 97.2,
+      "seconds_lean_process": 92.5,
+      "peak_memory_gib": 10.08
+    },
+    {
+      "piece": "fine_093.bin",
+      "test": "one slice of 16 panels",
+      "result": "stopped before the end: available memory fell below 3 GiB",
+      "seconds_wall_command": 115.5,
+      "peak_memory_gib": 11.29
+    },
+    {
+      "piece": "wide_0146.0_0150.0.bin",
+      "test": "one panel",
+      "panel": 6890,
+      "result": "stopped before the end: available memory fell below 3 GiB",
+      "seconds_wall_command": 106.4,
+      "peak_memory_gib": 12.09
+    },
+    {
+      "piece": "wide_0146.0_0150.0.bin",
+      "test": "one slice of 16 panels",
+      "result": "stopped before the end: available memory fell below 3 GiB",
+      "seconds_wall_command": 136.7,
+      "peak_memory_gib": 12.02
+    }
+  ],
+  "times": "seconds_wall_command: the whole command, by the clock; seconds_lean_process: the Lean process alone (imports, elaboration, decide +kernel), as printed by kernel_boxes.py",
+  "memory": "peak_memory_gib: highest total resident memory of the process tree, read every second; for a stopped run, a lower bound"
+}

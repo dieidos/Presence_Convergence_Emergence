@@ -1,0 +1,5 @@
+'Topimatic.OccurrenceCount.blessed_of_count_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.OccurrenceCount.blessed_of_singleton_lens' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.OccurrenceCount.unique_copy_of_singleton_lens' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.OccurrenceCount.respond_to_count_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Topimatic.OccurrenceCount.two_remaining_can_obstruct' depends on axioms: [propext, Classical.choice, Quot.sound]

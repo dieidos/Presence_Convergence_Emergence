@@ -1,0 +1,86 @@
+{
+  "arguments": [
+    "certify_cell_by_euler.py",
+    "2533/25",
+    "9/16,2533/25,1/8",
+    "3/4,2533/25,1/16"
+  ],
+  "seconds": 1.99,
+  "exit": 0,
+  "identical_to_archive": true,
+  "output": {
+    "anchor": [
+      "20",
+      "2533/25"
+    ],
+    "degree": 120,
+    "cutoff": 200000,
+    "bits": 384,
+    "prime_powers": 18120,
+    "psi_at_cutoff": "[200026.938798 +/- 2.94e-7]",
+    "log_tail": "[4.67904777018e-55 +/- 3.71e-67]",
+    "disks": [
+      {
+        "request": {
+          "center": [
+            "9/16",
+            "2533/25"
+          ],
+          "radius": "1/8",
+          "count_with_multiplicity": 1,
+          "count_zero_margin": "[-21.8058392822 +/- 4.38e-11]",
+          "count_one_margin": "[8.62081228994 +/- 3.95e-12]",
+          "euler_error": "[3.1089787e-12 +/- 3.10e-20]",
+          "taylor_error": "[4.3317689e-5 +/- 2.61e-13]"
+        },
+        "generated_cover": {
+          "center": [
+            "1/2",
+            "2533/25"
+          ],
+          "radius": "3/16",
+          "count_with_multiplicity": 1,
+          "count_zero_margin": "[-77.9039769124 +/- 1.11e-11]",
+          "count_one_margin": "[40.5407459262 +/- 2.25e-11]",
+          "euler_error": "[6.6408015e-12 +/- 4.63e-20]",
+          "taylor_error": "[9.4572374e-5 +/- 2.12e-13]"
+        },
+        "chord_signs": [
+          -1,
+          1
+        ],
+        "chord_verdict": "fixed",
+        "verdict": "fixed"
+      },
+      {
+        "request": {
+          "center": [
+            "3/4",
+            "2533/25"
+          ],
+          "radius": "1/16",
+          "count_with_multiplicity": 0,
+          "count_zero_margin": "[46.6485503167 +/- 3.51e-11]",
+          "count_one_margin": "[-48.5146002879 +/- 9.60e-12]",
+          "euler_error": "[6.7163245e-13 +/- 1.47e-21]",
+          "taylor_error": "[8.9564000e-6 +/- 1.74e-14]"
+        },
+        "generated_cover": {
+          "center": [
+            "1/2",
+            "2533/25"
+          ],
+          "radius": "5/16",
+          "count_with_multiplicity": 1,
+          "count_zero_margin": "[-158.066043595 +/- 3.61e-10]",
+          "count_one_margin": "[40.2575003133 +/- 2.96e-11]",
+          "euler_error": "[1.4117709e-11 +/- 1.06e-19]",
+          "taylor_error": "[0.00020548950 +/- 4.17e-12]"
+        },
+        "chord_signs": [],
+        "chord_verdict": "undecided",
+        "verdict": "empty"
+      }
+    ]
+  }
+}

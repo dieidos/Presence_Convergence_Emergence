@@ -1,0 +1,10 @@
+{
+ "verification_rectangle": {"half_width": "1/8", "bottom": "230", "top": "234", "cuts": ["232", "234"]},
+ "trials": [
+  {"settings": {"degree": 120, "primes": 200000, "bits": 384, "scale": "2^48"}, "outcome": "undecided at budget 1024 for the cut 232", "jet_error_bound": ["3.2e-09", "4.4e+02"]},
+  {"settings": {"degree": 160, "primes": 200000, "bits": 512, "scale": "2^64"}, "outcome": "undecided at budget 1024 for the cut 232", "jet_error_bound": ["6.1e+05", "7.8e-06"]},
+  {"settings": {"degree": 150, "primes": 1000000, "bits": 512, "scale": "2^64", "pi_decimals": 6}, "outcome": "accepted", "counts": [2, 3], "piece": "certified_150_scale_64.json", "sha256": "1832d9a5695265e9d2cba0a46c63449d2efec46e93c6637f1ed16bc233b2d869"},
+  {"settings": {"degree": 150, "primes": 1000000, "bits": 512, "scale": "2^48"}, "outcome": "accepted", "counts": [2, 3], "piece": "certified_150_scale_48.json", "sha256": "9e5ad248f9e3908d18f9f90862e7562feb315e6cab6590aa16e56dccdd57cbba"}
+ ],
+ "note": "jet_error_bound: [error of the primes, analytic error] from truncation_errors on the rectangle widened by 1/2."
+}
